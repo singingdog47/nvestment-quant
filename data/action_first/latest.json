@@ -1,16 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-27T21:27:54.856279+00:00",
-  "risk_level": "CAUTION",
-  "market_decision": "NO_FORCED_TRADE",
-  "risk_drivers": [
-    "VIXが20以上"
-  ],
-  "verified_feeds": [
-    "NASDAQ",
-    "SP500",
-    "VIX"
-  ],
+  "generated_at_utc": "2026-11-29T22:12:29.758455+00:00",
+  "risk_level": "UNVERIFIED",
+  "market_decision": "VERIFY_DATA",
+  "risk_drivers": [],
+  "verified_feeds": [],
   "feeds": {
     "NIKKEI_FUT": {
       "name": "NIKKEI_FUT",
@@ -18,46 +12,40 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-11-27T18:14:56+00:00",
-      "age_minutes": 193.0,
+      "age_minutes": 3117.6,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
+      "status": "UNVERIFIED",
       "as_of_utc": "2026-11-27T19:15:59+00:00",
-      "age_minutes": 131.9,
-      "price": 24129.5,
-      "previous_close": 23879.2,
-      "change_pct": 1.048
+      "age_minutes": 3056.5,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
+      "status": "UNVERIFIED",
       "as_of_utc": "2026-11-27T18:38:39+00:00",
-      "age_minutes": 169.3,
-      "price": 7297.49,
-      "previous_close": 7175.83,
-      "change_pct": 1.695
+      "age_minutes": 3093.8,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
+      "status": "UNVERIFIED",
       "as_of_utc": "2026-11-27T18:15:00+00:00",
-      "age_minutes": 192.9,
-      "price": 23.81,
-      "previous_close": 26.62,
-      "change_pct": -10.556
+      "age_minutes": 3117.5,
+      "reason": "stale or future timestamp; excluded from decisions"
     }
   },
   "recommended_actions": [
-    "新規買いは期待値とリスクを再検討",
-    "保有銘柄の損失制限条件を点検"
+    "データ未確認。安全と断定しない",
+    "板・取引所の先物・信頼できる現在値で照合"
   ],
   "execution": "ADVISORY_ONLY",
   "private_portfolio_used": false,
