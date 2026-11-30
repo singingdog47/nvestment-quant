@@ -1,17 +1,17 @@
 {
   "version": "1.0.0",
-  "generated_at_utc": "2026-11-27T17:30:11+00:00",
-  "as_of_jst": "2026-11-28",
+  "generated_at_utc": "2026-11-30T20:17:57+00:00",
+  "as_of_jst": "2026-12-01",
   "mode": "RESEARCH_ONLY",
   "source_status": {
     "regime_fresh": true,
     "supply_fresh": true,
     "regime": "DEFENSIVE",
-    "regime_score": 33.69,
+    "regime_score": 37.74,
     "treasury_volatility_shock": true,
     "supply_coverage": {
       "free_float_ratio": 0.75,
-      "short_interest": 0.2692307692307692,
+      "short_interest": 0.28846153846153844,
       "current_vs_average_volume": 0.7692307692307693
     },
     "public_watchlist_only": true,

@@ -1,90 +1,98 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-11-30T03:28:43+00:00
+Generated: 2026-11-30T20:17:57+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 7
-- WATCH: 33
+- WARNING: 13
+- WATCH: 31
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [水戸証券]: 水戸証券[8622]：自己株式の取得状況および取得終了に関するお知らせ 2026年11月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for 水戸証券.
-- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [水戸証券]: 水戸証券(8622)、4期連続となる「増配」を発表し、配当利回り5.9％に！ 年間配当は4年で3.0倍に増加、2026年3月期は前期比13円増の｢1株あたり43円｣に！ - ダイヤモンド・オンライン
-  - New company event detected for 水戸証券.
-- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ、金利上昇で28年3月期純利益目標を840億円に上方修正 - Tokyo Brief
+- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ[8377]：自己株式の取得状況に関するお知らせ 2026年9月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
   - New company event detected for ほくほくフィナンシャルグループ.
-- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [浜松ホトニクス]: 減益決算でも株価上昇、浜松ホトニクスを買うプロの視点 生成AI需要が生む「未来の上方修正」 - BigGo ファイナンス
-  - New company event detected for 浜松ホトニクス.
-- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [浜松ホトニクス]: 決算:浜松ホトニクス、26年9月期の純利益23%増 半導体関連伸び上方修正 - 日本経済新聞
-  - New company event detected for 浜松ホトニクス.
-- **WARNING** LIQUIDITY/THIN_LIQUIDITY: Thin liquidity flag active
-  - Market Regime Engine reports thin_liquidity_flag=true.
+- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [東京海上ホールディングス]: 日経平均が全面安の日に、なぜ東京海上（8766）は大商いで急反発したのか？発行済み9.6%の自社株買い、バフェット提携、業界初のAIロボット保険…“王者”に資金が殺到した本当の理由｜日本個別株デューデリジェンスセンター - note
+  - New company event detected for 東京海上ホールディングス.
+- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [水戸証券]: 水戸証券[8622]：自己株式の取得状況に関するお知らせ 2026年11月2日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for 水戸証券.
+- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [水戸証券]: 水戸証券、株主優待を新設して、配当＋優待利回り＝6.4％に！ 3月末に1000株以上の保有で地域特産品がもらえるが、来期以降は｢1年以上の継続保有｣が必須に - ダイヤモンド・オンライン
+  - New company event detected for 水戸証券.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [CMB.TECH NV Ordinary Shares]: SEC 6-K filing
+  - New company event detected for CMB.TECH NV Ordinary Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [CMB.TECH NV Ordinary Shares]: SEC 6-K filing
+  - New company event detected for CMB.TECH NV Ordinary Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [CMB.TECH NV Ordinary Shares]: SEC 6-K filing
+  - New company event detected for CMB.TECH NV Ordinary Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [ZERIA PHARMACEUTICAL CO.,LTD.]: 訂正半期報告書－第73期(2026/04/01－2027/03/31)
+  - New company event detected for ZERIA PHARMACEUTICAL CO.,LTD..
+- **WARNING** COMPANY_EVENT/EVENT_FILING [ZERIA PHARMACEUTICAL CO.,LTD.]: 訂正確認書
+  - New company event detected for ZERIA PHARMACEUTICAL CO.,LTD..
+- **WARNING** COMPANY_EVENT/EVENT_FILING [ZERIA PHARMACEUTICAL CO.,LTD.]: 確認書
+  - New company event detected for ZERIA PHARMACEUTICAL CO.,LTD..
+- **WARNING** COMPANY_EVENT/EVENT_FILING [コーエーテクモホールディングス]: 臨時報告書
+  - New company event detected for コーエーテクモホールディングス.
+- **WARNING** COMPANY_EVENT/EVENT_FINANCING [コーエーテクモホールディングス]: コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for コーエーテクモホールディングス.
 - **WARNING** VOLATILITY/TREASURY_VOLATILITY_SHOCK: Treasury yield volatility is unusually high
   - The official-Treasury realized-yield-volatility proxy is at or above its 90th percentile. It is not ICE MOVE.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLORデザイン部座談会 ライバーの「デビュー」と「新衣装」を支える妥協なきチームワーク - ANYCOLOR MAGAZINE
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLORが大幅反発､底堅い1Q決算や自己株買いを評価 - 四季報オンライン
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLOR（5032）、「にじさんじ」中心にVTuber事業を展開 売上高は1Q見通し上振れ、2Q前年比42.1％増を見込む - ログミーFinance
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ROF-MAOの進化と不変を体現した“お休み期間” ランニング練習と番組収録現場をレポート - ANYCOLOR MAGAZINE
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：株主優待 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 【決算速報】Ｆ＆ＬＣ---26年9月期は増益、経常利益は45.3％増(フィスコ) - Yahoo!ファイナンス
   - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ＦＯＯＤ＆ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ[3563]：第12期定時株主総会招集ご通知 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: お値段そのまま、“50％増量！”ネタも勢揃い！冬もやっぱりスシロー！『スシロー腹一杯まつり』開催！さらに、“とらふぐ”の4種の贅沢味比べに、平日ランチのお得メニューまで登場！ | 株式会社FOOD & LIFE COMPANIESのプレスリリース - PR TIMES
   - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ（Ｆ＆ＬＣ）【3563】のバリュエーション推移・日次データ｜株探（かぶたん） - 株探
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: FOOD＆LIFE（3563）FY2027 月次情報（10月期） - 四季報オンライン
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: au携帯電話「W52CA」、「EXILIM ケータイ W53CA」、「Mobile Hi-Vision CAM Wooo」をご利用のお客さまへ（電池パック交換受付終了のお知らせ） - KDDI
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 人のように働くロボットに、AIによる電話対応まで！ 「KDDI SUMMIT 2026」注目の展示をレポート - Spark Journal by KDDI
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDIテクノロジー、フィジカルAI向けエゴセントリックデータ収集ツールをXR Kaigi 2026で展示 - ロボスタ
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、ローソンのAIデータ拠点化「検討」 処理の独立性確保へ - 日本経済新聞
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: イベント担当者に聞く「KDDI SUMMIT」 グループ最大級のビジネスイベントの設計と工夫 - イベスル
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: デジタルツインRANが開く自律運用への道 - 株式会社KDDI総合研究所
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI絡むモンゴル草原火災、暫定損失額1470億円 - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、クマ出没を衛星通信で通知 ドローンが現場確認 - 日刊工業新聞
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 2027年度内定選手のお知らせ | ニュース - NECレッドロケッツ川崎公式サイト
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDIがauとUQで「つながる大感謝祭」を12月1日に開始――月1650円やNetflix最大5カ月無料など - ケータイ Watch
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: ネスレ日本公式チャンネルにて、当社の導入事例が紹介されました - NEC
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC、Oracle AI Databaseのセキュリティ強化に向け月次パッチ適用を継続するプロセスを策定 - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 【バレー】NEC川崎 2027年度新加入選手として順大・武田麗華と東女体大・佐藤彩夏。ともに主将として1日開幕の全日本インカレに出場 SV女子（バレーボールマガジン） - Yahoo!ニュース
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 住友ゴムとNECのAI共創が深化、材料探索10倍／部門調整9割減へ：マテリアルズインフォマティクス（1/3 ページ） - MONOist
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 「SIerは絶対なくならない」 NEC、人と共存へセンサー駆使 - 日本経済新聞
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 『遙かなる時空の中で 龍宮の神子』1周年記念くじ販売開始！ - コーエーテクモゲームス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: ほくほくＦＧ - 日本経済新聞
+  - New company event detected for ほくほくフィナンシャルグループ.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: (株)コーエーテクモホールディングス【3635】：決算情報 - Yahoo!ファイナンス
   - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 列伝イベント「奥州に立つ麒麟児」開催！群雄リーグや『戦国武将EXPO 3rd「参陣」』とのコラボイベントも開催 - コーエーテクモゲームス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 『遙かなる時空の中で 龍宮の神子』1周年記念特番 - コーエーテクモゲームス
   - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: (株)ライフドリンクカンパニー【2585】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンクカンパニー株価ストップ高 営業益の高進捗評価 - 日本経済新聞
   - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンク カンパニー（2585）｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
-  - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: 三菱UFJ信託銀行株式会社と三菱UFJアセットマネジメント株式会社が株式会社ライフドリンク　カンパニー＜2585＞株式の変更報告書を提出（保有増加） - ｄメニューニュース
-  - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: Lifedrink Company, Inc.株価予想：今日、明日、来週 (2585/JPY) - Traders Union
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンクカンパニー（2585）、2027年3月期は増産+20％、増収+37％、営業増益+22％を目指す - ログミーFinance
   - New company event detected for ライフドリンク カンパニー.
 - **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: Ｌドリンク - 日本経済新聞
   - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス[3099]：2027年3月期 第2四半期（中間期）決算説明資料 2026年11月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス FY2026 Q2 決算説明会 - BigGo ファイナンス
   - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: (株)三越伊勢丹ホールディングス【3099】：株主優待 - Yahoo!ファイナンス
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス[3099]：第18回定時株主総会招集ご通知および株主総会資料 2026年5月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 株式会社三越伊勢丹ホールディングスが、クラウドサービスのセキュリティ信用評価「Assuredクラウド評価」を導入 - Assured（アシュアード）
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス、ホテル開発へ 2032年開業 - TRAICY（トライシー）
   - New company event detected for 三越伊勢丹ホールディングス.
 - **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業(株)【4063】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
   - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングスが自己株買い好感し4日ぶり反発 - 四季報オンライン
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業（4063）｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
+  - New company event detected for 信越化学工業.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 【新NISAの残り枠】東京海上は分割で100株89万円台→「5万9570円」に。NTTなど10万円以下の大型株4銘柄（LIMO） - Yahoo!ニュース
   - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス | 8766.T 株価動向とリアルタイム相場 - BigGo ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス(株)【8766】：決算情報 - Yahoo!ファイナンス
   - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券が上げ幅拡大､4～6月期大幅増益を好感 - 四季報オンライン
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス[8766]の株価・株主優待など。 - 日本経済新聞
+  - New company event detected for 東京海上ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上HD、株主優待を新設！ 3月末に100株を3年以上保有で2027年3月は7500円分、2028年以降も継続保有すると2500円分の電子マネーなどがもらえる！ - ダイヤモンド・オンライン
+  - New company event detected for 東京海上ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券株式会社 | 導入事例 | 法人のお客さま - ソフトバンク
   - New company event detected for 水戸証券.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 理研と浜松ホトニクスが連携・協力に関する基本協定書を締結 - 理化学研究所
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券(株)【8622】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for 水戸証券.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス---大幅反発、株価の割高感薄れたとして国内証券では投資判断格上げ(フィスコ) - Yahoo!ファイナンス
   - New company event detected for 浜松ホトニクス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス(株)【6965】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス(株)【6965】：決算情報 - Yahoo!ファイナンス
   - New company event detected for 浜松ホトニクス.
 - **WATCH** LIQUIDITY/LIQUIDITY_SOFT: Market liquidity is soft
   - Liquidity component fell below 40/100.
