@@ -1,6 +1,6 @@
 # Supply / Demand Context v1.0
 
-Generated (UTC): 2026-11-27T17:30:11+00:00
+Generated (UTC): 2026-11-30T03:28:43+00:00
 Data status: **partial**
 Scope: public watchlist plus screening leaders; private portfolio excluded
 
@@ -16,16 +16,16 @@ Scope: public watchlist plus screening leaders; private portfolio excluded
 
 ## Notable contexts
 
-- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING (float=98.0%, float turnover=1.2%, volume ratio=0.2482045039561777)
-- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.3%, float turnover=1.0%, volume ratio=0.1757830914785271)
-- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=89.4%, float turnover=3.3%, volume ratio=0.28569709573335733)
-- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.1433995255513219)
-- [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: SHORT_CROWDING (float=82.2%, float turnover=1.7%, volume ratio=0.5676623728418744)
-- [US] Radian Group Inc. Common Stock: SHORT_CROWDING (float=98.2%, float turnover=1.2%, volume ratio=0.0991552260404627)
-- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=0.9973899276881606)
-- [US] Scorpio Tankers Inc. Common Shares: HIGH_FLOAT_TURNOVER (float=77.0%, float turnover=2.6%, volume ratio=0.11337369125888691)
-- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_INTEREST_FALLING (float=99.3%, float turnover=1.6%, volume ratio=0.10731425592691735)
-- [US] Tsakos Energy Navigation Ltd Common Shares: HIGH_FLOAT_TURNOVER|SHORT_INTEREST_FALLING (float=71.9%, float turnover=2.0%, volume ratio=0.1913629602294342)
+- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING (float=98.0%, float turnover=1.2%, volume ratio=0.4616370856732163)
+- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.3%, float turnover=1.0%, volume ratio=0.333578286120659)
+- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=89.4%, float turnover=3.3%, volume ratio=0.44298770453618386)
+- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.3169101120523239)
+- [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: SHORT_CROWDING (float=82.2%, float turnover=1.7%, volume ratio=0.8152597219679151)
+- [US] Radian Group Inc. Common Stock: SHORT_CROWDING (float=98.2%, float turnover=1.2%, volume ratio=0.32317694408838943)
+- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=0.2957974771568673)
+- [US] Scorpio Tankers Inc. Common Shares: HIGH_FLOAT_TURNOVER (float=77.0%, float turnover=2.5%, volume ratio=0.2114963665609926)
+- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_INTEREST_FALLING (float=99.3%, float turnover=1.6%, volume ratio=0.17939063908178693)
+- [US] Tsakos Energy Navigation Ltd Common Shares: HIGH_FLOAT_TURNOVER|SHORT_INTEREST_FALLING (float=71.8%, float turnover=2.0%, volume ratio=0.326565066721955)
 
 ## Governance
 
