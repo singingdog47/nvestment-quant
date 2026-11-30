@@ -1,19 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-29T22:12:29.758455+00:00",
+  "generated_at_utc": "2026-11-30T03:36:58.122094+00:00",
   "risk_level": "UNVERIFIED",
   "market_decision": "VERIFY_DATA",
   "risk_drivers": [],
-  "verified_feeds": [],
+  "verified_feeds": [
+    "NIKKEI_FUT"
+  ],
   "feeds": {
     "NIKKEI_FUT": {
       "name": "NIKKEI_FUT",
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-11-27T18:14:56+00:00",
-      "age_minutes": 3117.6,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-11-30T03:26:48+00:00",
+      "age_minutes": 10.2,
+      "price": 59655.0,
+      "previous_close": 57960.0,
+      "change_pct": 2.924
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -21,7 +25,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-11-27T19:15:59+00:00",
-      "age_minutes": 3056.5,
+      "age_minutes": 3381.0,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
@@ -30,7 +34,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-11-27T18:38:39+00:00",
-      "age_minutes": 3093.8,
+      "age_minutes": 3418.3,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
@@ -39,7 +43,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-11-27T18:15:00+00:00",
-      "age_minutes": 3117.5,
+      "age_minutes": 3442.0,
       "reason": "stale or future timestamp; excluded from decisions"
     }
   },
