@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-27T22:18:22.405850+00:00",
+  "generated_at_utc": "2026-11-30T03:29:01.222582+00:00",
   "mode": "OBSERVATION_ONLY",
   "overall_status": "ACTION_REQUIRED",
   "incident_signature": "2ae1d1f42e9c27e9",
@@ -61,7 +61,7 @@
     },
     "regime": {
       "status": "HEALTHY",
-      "as_of_date": "2026-11-28",
+      "as_of_date": "2026-11-30",
       "blockers": [],
       "mode": null
     },
