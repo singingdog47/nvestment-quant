@@ -6,12 +6,12 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-11-30T20:16:44+00:00",
-  "generated_at_utc": "2026-11-30T20:16:44+00:00",
+  "generated_at": "2026-12-01T10:56:28+00:00",
+  "generated_at_utc": "2026-12-01T10:56:28+00:00",
   "date_jst": "2026-12-01",
   "data_status": "ok",
-  "regime_label": "DEFENSIVE",
-  "regime_score": 37.74,
+  "regime_label": "NEUTRAL",
+  "regime_score": 44.46,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -30,28 +30,28 @@ Generated quality score: **0.830** / actionable=True
     "TREASURY_VOLATILITY_SHOCK"
   ],
   "components": {
-    "trend": 6.334811145507555,
-    "stress": 67.1100006866455,
+    "trend": 16.214937304826876,
+    "stress": 68.02249988555909,
     "participation": 36.036479444122755,
-    "liquidity": 37.139355516974625,
-    "positioning": 62.86284683617225
+    "liquidity": 57.26589273602025,
+    "positioning": 67.90888122832621
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 21.959999084472656,
+    "vix": 20.84000015258789,
     "hy_oas": 3.68,
     "ig_oas": 0.97,
-    "treasury_volatility_proxy": 104.238,
-    "treasury_volatility_percentile_rank": 0.9762,
-    "treasury_volatility_stress_score": 26.79,
-    "treasury_volatility_as_of_date": "2026-11-27",
+    "treasury_volatility_proxy": 102.281,
+    "treasury_volatility_percentile_rank": 0.9722,
+    "treasury_volatility_stress_score": 27.08,
+    "treasury_volatility_as_of_date": "2026-11-30",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9521,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-11-30T20:16:41.751569+00:00",
     "nfci": -0.444,
-    "volume_ratio20_mean": 0.6007838879243655,
+    "volume_ratio20_mean": 1.1039473184005062,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -71,8 +71,8 @@ Generated quality score: **0.830** / actionable=True
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-11-30",
-    "jpx_official_turnover_million_jpy": 11521492.0,
+    "jpx_official_turnover_date": "2026-12-01",
+    "jpx_official_turnover_million_jpy": 8869909.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -94,7 +94,7 @@ Generated quality score: **0.830** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 58711.109375,
+        "spot": 60355.8515625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -134,11 +134,11 @@ Generated quality score: **0.830** / actionable=True
 
 ## Policy guardrails
 {
-  "regime_label": "defensive",
+  "regime_label": "neutral",
   "absolute_defense_cash_jpy": 500000,
   "cash_target_range": [
-    0.15,
-    0.18
+    0.08,
+    0.12
   ],
   "max_single_stock_weight": 0.05,
   "lifestyle_bucket_max_weight": 0.05,
@@ -150,7 +150,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-11-30T20:17:56+00:00",
+  "generated_at": "2026-12-01T10:57:28+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -194,8 +194,8 @@ Generated quality score: **0.830** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=8 / tier=primary
-- SEC: partial / records=40 / tier=primary / TOWN:CIK missing
+- EDINET: ok / records=10 / tier=primary
+- SEC: partial / records=39 / tier=primary / TOWN:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
 - NewsRSS: ok / records=54 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
@@ -273,10 +273,6 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 ## Critical / high company events
 - [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
-- [CRITICAL] 6965 浜松ホトニクス | Sat, 06 Jun 2026 | guidance | 減益決算でも株価上昇、浜松ホトニクスを買うプロの視点 生成AI需要が生む「未来の上方修正」 - BigGo ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3ZkppeFRFZHcyd2NXd0lGSzlIcTNqSWJPRS1MRWxfbkptd3YzSVNDbVpOWVF3cXJJM1Q0NTRKdWhkMmNhR1lpTTZkT0ZvMHo0ZWdnZmhaOGhtbC1PN29F?oc=5
-- [CRITICAL] 6965 浜松ホトニクス | Thu, 06 Aug 2026 | guidance | 決算:浜松ホトニクス、26年9月期の純利益23%増 半導体関連伸び上方修正 - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMibEFVX3lxTFBmVEVJUmoxbkY1S2IwUEVSY1BFMVVLa1pDalQ1NXNZTHhPSnN0UlZ6dHlfSzNFOEZpWjkxVW0xRUNDSTBSS1FMQllsdnAtR0pkOW84T3VxbmR2ZlRmVWFERm5fVTlZeFktSi10NA?oc=5
-- [CRITICAL] 4063 信越化学工業 | Tue, 27 Oct 2026 | earnings | 信越化学工業[4063]：2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年10月27日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcDR4STR3TU1xeG02UW10bGtTVjVjQ2Qzbmw3ZkFIQWhadTdhRFI4aTFHYXR0bVlyYmFmc0R0SXgySE01WGNyenJPT0hVNTIxZGtDcVJaSmF3UzViVDNuZkdNTmJCUWQ0dkE?oc=5
-- [HIGH] IRWD Ironwood Pharmaceuticals, Inc. - Class A Common Stock | 2026-10-16 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1446847/000110465926116423/tm2627624d1_8k.htm
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-19 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026066288/stng6k-10192026.htm
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-10-27 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526432747/ck0002017206-20261026.htm
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-28 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/stng6k-q32026epr.htm
@@ -322,6 +318,10 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] 9433 KDDI | 2026-11-25 | filing | 発行登録追補書類（株券､社債券等） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJQO
 - [HIGH] 4559 ZERIA PHARMACEUTICAL CO.,LTD. | 2026-11-25 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJKE
 - [HIGH] 2802 味の素 | 2026-11-26 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJ24
+- [HIGH] 2802 味の素 | 2026-11-26 | filing | 訂正発行登録書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJ28
+- [HIGH] 3635 コーエーテクモホールディングス | 2026-11-30 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZKRJ
+- [HIGH] 5032 ANYCOLOR | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL3W
+- [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL6Z
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.

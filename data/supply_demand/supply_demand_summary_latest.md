@@ -1,6 +1,6 @@
 # Supply / Demand Context v1.0
 
-Generated (UTC): 2026-11-30T20:17:56+00:00
+Generated (UTC): 2026-12-01T10:57:29+00:00
 Data status: **partial**
 Scope: public watchlist plus screening leaders; private portfolio excluded
 
@@ -16,16 +16,16 @@ Scope: public watchlist plus screening leaders; private portfolio excluded
 
 ## Notable contexts
 
-- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.3%, float turnover=1.0%, volume ratio=0.490965983169373)
-- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING (float=98.0%, float turnover=1.2%, volume ratio=0.45198316502418046)
-- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=89.4%, float turnover=3.3%, volume ratio=0.5263865043168252)
-- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.5432979148096095)
-- [US] Radian Group Inc. Common Stock: SHORT_CROWDING (float=98.2%, float turnover=1.2%, volume ratio=0.21827651100114426)
-- [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: SHORT_CROWDING (float=82.2%, float turnover=1.7%, volume ratio=1.0502405843744278)
-- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=1.018289845735352)
-- [JP] 信越化学工業: VOLUME_EXPANSION|PRICE_UP_ON_VOLUME_EXPANSION (float=100.0%, float turnover=0.4%, volume ratio=1.9994622461815916)
-- [JP] KDDI: VOLUME_EXPANSION (float=79.2%, float turnover=0.3%, volume ratio=3.174549878083457)
-- [JP] 東京海上ホールディングス: VOLUME_EXPANSION (float=99.0%, float turnover=0.3%, volume ratio=1.931804401282865)
+- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.3%, float turnover=1.0%, volume ratio=0.9594999762797096)
+- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING (float=98.0%, float turnover=1.2%, volume ratio=1.1474323527803265)
+- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=89.4%, float turnover=3.3%, volume ratio=0.8153490713394587)
+- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=1.448969175720654)
+- [US] Radian Group Inc. Common Stock: SHORT_CROWDING (float=98.2%, float turnover=1.2%, volume ratio=0.8732694722578545)
+- [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: SHORT_CROWDING|VOLUME_EXPANSION (float=82.2%, float turnover=1.7%, volume ratio=1.8214121570020965)
+- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=1.2938364076892408)
+- [US] Scorpio Tankers Inc. Common Shares: HIGH_FLOAT_TURNOVER (float=77.0%, float turnover=2.5%, volume ratio=0.8116507515145817)
+- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_INTEREST_FALLING (float=99.3%, float turnover=1.6%, volume ratio=0.8171106418223827)
+- [US] Tsakos Energy Navigation Ltd Common Shares: HIGH_FLOAT_TURNOVER|SHORT_INTEREST_FALLING (float=71.8%, float turnover=2.0%, volume ratio=0.6717487146014406)
 
 ## Governance
 
