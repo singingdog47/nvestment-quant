@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-30T08:42:19.260236+00:00",
+  "generated_at_utc": "2026-12-01T02:36:14.669424+00:00",
   "risk_level": "CAUTION",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [
@@ -8,6 +8,8 @@
   ],
   "verified_feeds": [
     "NIKKEI_FUT",
+    "NASDAQ",
+    "SP500",
     "VIX"
   ],
   "feeds": {
@@ -16,40 +18,44 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-11-30T08:32:14+00:00",
+      "as_of_utc": "2026-12-01T02:26:10+00:00",
       "age_minutes": 10.1,
-      "price": 60120.0,
+      "price": 60485.0,
       "previous_close": 57405.0,
-      "change_pct": 4.73
+      "change_pct": 5.365
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-11-27T19:15:59+00:00",
-      "age_minutes": 3686.3,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-11-30T22:15:59+00:00",
+      "age_minutes": 260.3,
+      "price": 24479.207,
+      "previous_close": 22617.73,
+      "change_pct": 8.23
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-11-27T18:38:39+00:00",
-      "age_minutes": 3723.7,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-11-30T21:41:30+00:00",
+      "age_minutes": 294.7,
+      "price": 7344.73,
+      "previous_close": 6910.39,
+      "change_pct": 6.285
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-11-30T08:27:16+00:00",
-      "age_minutes": 15.1,
-      "price": 23.25,
+      "as_of_utc": "2026-11-30T21:15:01+00:00",
+      "age_minutes": 321.2,
+      "price": 21.96,
       "previous_close": 26.36,
-      "change_pct": -11.798
+      "change_pct": -16.692
     }
   },
   "recommended_actions": [
