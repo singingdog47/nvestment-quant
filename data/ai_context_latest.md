@@ -6,13 +6,13 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-01T10:56:28+00:00",
-  "generated_at_utc": "2026-12-01T10:56:28+00:00",
-  "date_jst": "2026-12-01",
+  "generated_at": "2026-12-02T04:31:27+00:00",
+  "generated_at_utc": "2026-12-02T04:31:27+00:00",
+  "date_jst": "2026-12-02",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 44.46,
-  "confidence": 1.0,
+  "regime_score": 52.11,
+  "confidence": 0.938,
   "actionable": true,
   "actionability": {
     "minimum_confidence": 0.6,
@@ -24,41 +24,39 @@ Generated quality score: **0.830** / actionable=True
   "overheated_flag": false,
   "stress_flag": false,
   "thin_liquidity_flag": false,
-  "treasury_volatility_shock_flag": true,
+  "treasury_volatility_shock_flag": false,
   "sq_execution_caution_flag": false,
-  "regime_flags": [
-    "TREASURY_VOLATILITY_SHOCK"
-  ],
+  "regime_flags": [],
   "components": {
-    "trend": 16.214937304826876,
-    "stress": 68.02249988555909,
-    "participation": 36.036479444122755,
-    "liquidity": 57.26589273602025,
+    "trend": 34.279746544013456,
+    "stress": 83.73999977111816,
+    "participation": 37.53186558516802,
+    "liquidity": 43.9413470464092,
     "positioning": 67.90888122832621
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 20.84000015258789,
-    "hy_oas": 3.68,
-    "ig_oas": 0.97,
+    "vix": 19.260000228881836,
+    "hy_oas": 3.6,
+    "ig_oas": 0.96,
     "treasury_volatility_proxy": 102.281,
     "treasury_volatility_percentile_rank": 0.9722,
-    "treasury_volatility_stress_score": 27.08,
+    "treasury_volatility_stress_score": null,
     "treasury_volatility_as_of_date": "2026-11-30",
-    "treasury_volatility_status": "ok",
+    "treasury_volatility_status": "stale",
     "treasury_volatility_is_ice_move": false,
-    "breadth_n": 9521,
+    "breadth_n": 9515,
     "breadth_status": "ok",
-    "breadth_source_as_of_utc": "2026-11-30T20:16:41.751569+00:00",
+    "breadth_source_as_of_utc": "2026-12-02T04:31:25.506463+00:00",
     "nfci": -0.444,
-    "volume_ratio20_mean": 1.1039473184005062,
+    "volume_ratio20_mean": 0.7708336761602299,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
     },
     "component_coverage": {
       "trend": 1.0,
-      "stress": 1.0,
+      "stress": 0.75,
       "participation": 1.0,
       "liquidity": 1.0,
       "positioning": 1.0
@@ -69,7 +67,7 @@ Generated quality score: **0.830** / actionable=True
       "expected": 3,
       "multiplier": 1.0
     },
-    "base_weighted_coverage": 1.0,
+    "base_weighted_coverage": 0.938,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
     "jpx_official_turnover_date": "2026-12-01",
     "jpx_official_turnover_million_jpy": 8869909.0,
@@ -80,9 +78,9 @@ Generated quality score: **0.830** / actionable=True
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-01",
+      "as_of_date": "2026-12-02",
       "next_major_sq_date": "2026-12-11",
-      "days_to_sq": 10,
+      "days_to_sq": 9,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -94,7 +92,7 @@ Generated quality score: **0.830** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60355.8515625,
+        "spot": 60865.12890625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -150,7 +148,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-01T10:57:28+00:00",
+  "generated_at": "2026-12-02T04:32:37+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -194,16 +192,16 @@ Generated quality score: **0.830** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=10 / tier=primary
-- SEC: partial / records=39 / tier=primary / TOWN:CIK missing
+- EDINET: ok / records=5 / tier=primary
+- SEC: partial / records=41 / tier=primary / TOWN:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=54 / tier=secondary
+- NewsRSS: ok / records=57 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-11-30T20:16:41.751569+00:00
+- Data retrieved (UTC): 2026-12-02T04:31:25.506463+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -231,34 +229,34 @@ Generated quality score: **0.830** / actionable=True
 |---|---|---:|
 | JP | Financials | 6 |
 | JP | Other | 14 |
-| US | Financials | 10 |
-| US | Other | 5 |
+| US | Financials | 11 |
+| US | Other | 4 |
 | US | Shipping | 5 |
 
 ## Research candidates
 
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
-| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 80.5 | 100.0 | unchanged |
-| JP | 2 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 75.0 | 100.0 | unchanged |
-| JP | 3 | 6196.T | Strike Group Co.,Ltd. | Other | 74.5 | 99.9 | unchanged |
-| JP | 4 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 73.8 | 99.9 | unchanged |
-| JP | 5 | 8622.T | Mito Securities Co.,Ltd. | Financials | 73.6 | 99.8 | unchanged |
-| JP | 6 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.4 | 99.8 | unchanged |
-| JP | 7 | 6750.T | ELECOM CO.,LTD. | Other | 73.0 | 99.7 | unchanged |
-| JP | 8 | 8739.T | SPARX Group Co.,Ltd. | Other | 72.0 | 99.7 | unchanged |
-| JP | 9 | 2121.T | MIXI,Inc. | Other | 72.0 | 99.6 | unchanged |
-| JP | 10 | 3252.T | JINUSHI Co.,Ltd. | Other | 71.9 | 99.6 | unchanged |
-| US | 1 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 84.4 | 100.0 | unchanged |
-| US | 2 | LTC | LTC Properties, Inc. Common Stock | Other | 83.5 | 100.0 | unchanged |
-| US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.3 | 99.9 | unchanged |
-| US | 4 | DHT | DHT Holdings, Inc. | Shipping | 81.9 | 99.9 | unchanged |
-| US | 6 | TOWN | Towne Bank - Common Stock | Financials | 80.8 | 99.8 | new_entry |
-| US | 10 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 80.5 | 99.7 | unchanged |
-| US | 11 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.0 | 99.7 | unchanged |
-| US | 18 | NHI | National Health Investors, Inc. Common Stock | Other | 78.8 | 99.5 | unchanged |
-| US | 20 | TRMD | TORM plc - Class A Common Stock | Other | 78.6 | 99.4 | unchanged |
-| US | 22 | SD | SandRidge Energy, Inc. Common Stock | Other | 78.1 | 99.4 | unchanged |
+| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 80.1 | 100.0 | unchanged |
+| JP | 2 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 74.5 | 100.0 | unchanged |
+| JP | 3 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.4 | 99.9 | unchanged |
+| JP | 4 | 6196.T | Strike Group Co.,Ltd. | Other | 74.1 | 99.9 | unchanged |
+| JP | 5 | 8622.T | Mito Securities Co.,Ltd. | Financials | 74.0 | 99.8 | unchanged |
+| JP | 6 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.6 | 99.8 | unchanged |
+| JP | 8 | 6750.T | ELECOM CO.,LTD. | Other | 72.3 | 99.7 | unchanged |
+| JP | 9 | 8739.T | SPARX Group Co.,Ltd. | Other | 71.9 | 99.6 | unchanged |
+| JP | 10 | 2121.T | MIXI,Inc. | Other | 71.5 | 99.6 | unchanged |
+| JP | 11 | 3635.T | KOEI TECMO HOLDINGS CO.,LTD. | Other | 71.4 | 99.5 | unchanged |
+| US | 1 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 84.6 | 100.0 | unchanged |
+| US | 2 | LTC | LTC Properties, Inc. Common Stock | Other | 82.6 | 100.0 | unchanged |
+| US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.5 | 99.9 | unchanged |
+| US | 4 | DHT | DHT Holdings, Inc. | Shipping | 82.0 | 99.9 | unchanged |
+| US | 7 | TOWN | Towne Bank - Common Stock | Financials | 80.6 | 99.8 | unchanged |
+| US | 10 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.2 | 99.7 | unchanged |
+| US | 12 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 80.1 | 99.7 | unchanged |
+| US | 18 | TRMD | TORM plc - Class A Common Stock | Other | 78.6 | 99.5 | unchanged |
+| US | 21 | FRO | Frontline Plc Ordinary Shares | Other | 78.4 | 99.4 | unchanged |
+| US | 22 | SD | SandRidge Energy, Inc. Common Stock | Other | 78.3 | 99.4 | unchanged |
 
 ## Required manual checks before an order
 
@@ -272,7 +270,10 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
+- [CRITICAL] 6965 浜松ホトニクス | Fri, 15 May 2026 | guidance | 浜松ホトニクス---ストップ高、1-3月期増益転換で通期予想を上方修正 - 株探 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XTHM1aVlfSFZ6NzBMUFN1ZEZCZWNpd3lYRUFDdkdrU3M4d1gxRGN4aFk5eml1dTAwMnpxOFhsVzNsN2wzOTN1QlQ5dURqNHZEZDJxSkhlQ0UwcTZ0M2tIaw?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
+- [CRITICAL] 6965 浜松ホトニクス | Sat, 06 Jun 2026 | guidance | 減益決算でも株価上昇、浜松ホトニクスを買うプロの視点 生成AI需要が生む「未来の上方修正」 - BigGo ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3ZkppeFRFZHcyd2NXd0lGSzlIcTNqSWJPRS1MRWxfbkptd3YzSVNDbVpOWVF3cXJJM1Q0NTRKdWhkMmNhR1lpTTZkT0ZvMHo0ZWdnZmhaOGhtbC1PN29F?oc=5
+- [CRITICAL] 8622 水戸証券 | Tue, 28 Apr 2026 | earnings | 水戸証券[8622]：2026年３月期決算短信〔日本基準〕(非連結) 2026年4月28日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UWpSZ2ZPQk5zd0k2Y0lfMzZuZUx3TTVLT2kxY000UElhaEc2MmViNEc2Zl9SZ2hIYVVHTmtfSTd3Uk9DVmdmM050WlJhcUFpVktoYjk2c1FSM3VmcWV5bklLQXg4OFFVX2c?oc=5
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-19 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026066288/stng6k-10192026.htm
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-10-27 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526432747/ck0002017206-20261026.htm
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-28 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/stng6k-q32026epr.htm
@@ -288,12 +289,12 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] SD SandRidge Energy, Inc. Common Stock | 2026-11-04 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1349436/000162828026070276/sd-20261103.htm
 - [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-11-05 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000097/care-20260930.htm
 - [HIGH] SD SandRidge Energy, Inc. Common Stock | 2026-11-05 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1349436/000162828026071179/sd-20260930.htm
-- [HIGH] RDN Radian Group Inc. Common Stock | 2026-11-05 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526448639/rdn-20261104.htm
 - [HIGH] IRWD Ironwood Pharmaceuticals, Inc. - Class A Common Stock | 2026-11-05 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1446847/000110465926123319/irwd-20260930x10q.htm
 - [HIGH] IRWD Ironwood Pharmaceuticals, Inc. - Class A Common Stock | 2026-11-05 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1446847/000110465926123029/tm2629044d1_8k.htm
+- [HIGH] RDN Radian Group Inc. Common Stock | 2026-11-05 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526448639/rdn-20261104.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-06 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426007482/p15147800_6-k.htm
-- [HIGH] EQBK Equity Bancshares, Inc. Class A Common Stock | 2026-11-06 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1227500/000119312526451860/eqbk-20260930.htm
 - [HIGH] RDN Radian Group Inc. Common Stock | 2026-11-06 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526451985/rdn-20260930.htm
+- [HIGH] EQBK Equity Bancshares, Inc. Class A Common Stock | 2026-11-06 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1227500/000119312526451860/eqbk-20260930.htm
 - [HIGH] DHT DHT Holdings, Inc. | 2026-11-09 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_6k.htm
 - [HIGH] NHI National Health Investors, Inc. Common Stock | 2026-11-09 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/877860/000087786026000226/nhi-20261109.htm
 - [HIGH] NHI National Health Investors, Inc. Common Stock | 2026-11-09 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/877860/000087786026000223/nhi-20261109.htm
@@ -312,16 +313,13 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] FRO Frontline Plc Ordinary Shares | 2026-11-20 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_6-k.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008240/p15165454_6-k.htm
 - [HIGH] CMBT CMB.TECH NV Ordinary Shares | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_6-k.htm
-- [HIGH] 4559 ZERIA PHARMACEUTICAL CO.,LTD. | 2026-11-25 | filing | 訂正半期報告書－第73期(2026/04/01－2027/03/31) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJK9
-- [HIGH] 4559 ZERIA PHARMACEUTICAL CO.,LTD. | 2026-11-25 | filing | 訂正確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJKE
-- [HIGH] 9433 KDDI | 2026-11-25 | filing | 発行登録追補書類（株券､社債券等） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJQK
-- [HIGH] 9433 KDDI | 2026-11-25 | filing | 発行登録追補書類（株券､社債券等） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJQO
-- [HIGH] 4559 ZERIA PHARMACEUTICAL CO.,LTD. | 2026-11-25 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJKE
 - [HIGH] 2802 味の素 | 2026-11-26 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJ24
 - [HIGH] 2802 味の素 | 2026-11-26 | filing | 訂正発行登録書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZJ28
 - [HIGH] 3635 コーエーテクモホールディングス | 2026-11-30 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZKRJ
 - [HIGH] 5032 ANYCOLOR | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL3W
 - [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL6Z
+- [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-01 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008317/p15170042_6-k.htm
+- [HIGH] EQBK Equity Bancshares, Inc. Class A Common Stock | 2026-12-01 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1227500/000119312526482888/d180805d8k.htm
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.
