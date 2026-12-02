@@ -1,17 +1,17 @@
 # Market Regime v1.5
 
 - Label: **NEUTRAL**
-- Score: **52.11**
+- Score: **53.06**
 - Confidence: **0.938**
 - Actionable: **True**
 - Data status: **ok**
 - Flags: none
 
 ## Components
-- trend: 34.279746544013456
+- trend: 33.68012145769012
 - stress: 83.73999977111816
-- participation: 37.53186558516802
-- liquidity: 43.9413470464092
+- participation: 37.49710312862109
+- liquidity: 51.56990465005748
 - positioning: 67.90888122832621
 
 ## SQ execution overlay
@@ -39,9 +39,9 @@
   "treasury_volatility_is_ice_move": false,
   "breadth_n": 9515,
   "breadth_status": "ok",
-  "breadth_source_as_of_utc": "2026-12-02T04:31:25.506463+00:00",
+  "breadth_source_as_of_utc": "2026-12-02T06:48:00.026456+00:00",
   "nfci": -0.444,
-  "volume_ratio20_mean": 0.7708336761602299,
+  "volume_ratio20_mean": 0.9615476162514369,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22

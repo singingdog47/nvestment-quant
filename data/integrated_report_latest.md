@@ -1,6 +1,6 @@
 # Investment Quant Daily Integrated Report v2.13
 
-Generated (UTC): 2026-12-02T04:33:49+00:00
+Generated (UTC): 2026-12-02T06:50:06+00:00
 
 ## 1. 結論 / 今日の優先アクション
 - **RISK REVIEW BEFORE NEW ACTION**
@@ -11,7 +11,7 @@ Generated (UTC): 2026-12-02T04:33:49+00:00
 
 ## 2. 市場レジーム
 - Regime: **NEUTRAL**
-- Score: 52.11
+- Score: 53.06
 - Confidence: 0.938
 - Data status: ok
 - Actionability reasons: none
@@ -42,24 +42,24 @@ Generated (UTC): 2026-12-02T04:33:49+00:00
 
 ## 4. 例外検知 / アラート
 - Highest severity: **WARNING**
-- Counts: {'INFO': 0, 'WATCH': 33, 'WARNING': 7, 'CRITICAL': 0}
-- [WARNING] COMPANY_EVENT / 水戸証券、株主優待を新設して、配当＋優待利回り＝6.4％に！ 3月末に1000株以上の保有で地域特産品がもらえるが、来期以降は｢1年以上の継続保有｣が必須に - ダイヤモンド・オンライン
-- [WARNING] COMPANY_EVENT / 水戸証券[8622]：2026年３月期決算短信〔日本基準〕(非連結) 2026年4月28日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-- [WARNING] COMPANY_EVENT / SEC 8-K filing
-- [WARNING] COMPANY_EVENT / SEC 6-K filing
-- [WARNING] COMPANY_EVENT / 浜松ホトニクス---ストップ高、1-3月期増益転換で通期予想を上方修正 - 株探
-- [WARNING] COMPANY_EVENT / 減益決算でも株価上昇、浜松ホトニクスを買うプロの視点 生成AI需要が生む「未来の上方修正」 - BigGo ファイナンス
+- Counts: {'INFO': 0, 'WATCH': 10, 'WARNING': 6, 'CRITICAL': 0}
+- [WARNING] COMPANY_EVENT / 東京海上ホールディングス[8766]：自己株式の取得状況および取得終了に関するお知らせ 2026年11月17日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- [WARNING] COMPANY_EVENT / 水戸証券[8622]：自己株式の取得状況および取得終了に関するお知らせ 2026年11月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- [WARNING] COMPANY_EVENT / 水戸証券(8622)、4期連続となる「増配」を発表し、配当利回り5.9％に！ 年間配当は4年で3.0倍に増加、2026年3月期は前期比13円増の｢1株あたり43円｣に！ - ダイヤモンド・オンライン
+- [WARNING] COMPANY_EVENT / コーエーテクモホールディングス[3635]：令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年10月26日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- [WARNING] COMPANY_EVENT / ほくほくフィナンシャルグループ、金利上昇で28年3月期純利益目標を840億円に上方修正 - Tokyo Brief
 - [WARNING] VOLATILITY / Treasury yield volatility is unusually high
-- [WATCH] COMPANY_EVENT / ＡＮＹＣＯＬＯＲ(株)【5032】：決算説明会書き起こし - Yahoo!ファイナンス
+- [WATCH] COMPANY_EVENT / 【にじさんじ】フレン・E・ルスタリオ 1st Mini Album『FACETS』本日発売&デジタルリリース開始！フレン・E・ルスタリオ&楽曲クリエイターコメント公開&デジタル配信キャンペーンも開始！ - PR TIMES
+- [WATCH] COMPANY_EVENT / 観葉植物の復活・カフェの接客…NECグループが拓く障がい者雇用の新しい形 : NEC Stories - NEC
 
 ## 5. スクリーニング上位候補
 
 ### 日本株（市場内順位）
-- 1. MAEZAWA Holdings CO.,LTD. 575A.T | market_rank=1.0 | raw=80.09700858343746 | cross_pct=100.0
-- 2. MIZUHO MEDY CO.,LTD. 4595.T | market_rank=2.0 | raw=74.53377209025753 | cross_pct=99.95032290114257
-- 3. TRADERS HOLDINGS CO.,LTD. 8704.T | market_rank=3.0 | raw=74.35698566980352 | cross_pct=99.90064580228515
-- 4. Strike Group Co.,Ltd. 6196.T | market_rank=4.0 | raw=74.0577853744083 | cross_pct=99.85096870342772
-- 5. Mito Securities Co.,Ltd. 8622.T | market_rank=5.0 | raw=74.04207928173878 | cross_pct=99.8012916045703
+- 1. MAEZAWA Holdings CO.,LTD. 575A.T | market_rank=1.0 | raw=80.09865123605518 | cross_pct=100.0
+- 2. MIZUHO MEDY CO.,LTD. 4595.T | market_rank=2.0 | raw=74.59728515007946 | cross_pct=99.95034756703079
+- 3. TRADERS HOLDINGS CO.,LTD. 8704.T | market_rank=3.0 | raw=74.20279424719554 | cross_pct=99.90069513406156
+- 4. Strike Group Co.,Ltd. 6196.T | market_rank=4.0 | raw=74.08377690566154 | cross_pct=99.85104270109235
+- 5. Mito Securities Co.,Ltd. 8622.T | market_rank=5.0 | raw=74.03056330575275 | cross_pct=99.80139026812313
 
 ### 米国株（市場内順位）
 - 1. Carter Bankshares, Inc. - Common Stock CARE | market_rank=1.0 | raw=84.63885385784846 | cross_pct=100.0
@@ -70,15 +70,15 @@ Generated (UTC): 2026-12-02T04:33:49+00:00
 
 ### 市場横断リサーチ候補（市場内パーセンタイル比較）
 - 1. [US] Carter Bankshares, Inc. - Common Stock | cross_pct=100.0 | raw=84.63885385784846
-- 2. [JP] MAEZAWA Holdings CO.,LTD. | cross_pct=100.0 | raw=80.09700858343746
+- 2. [JP] MAEZAWA Holdings CO.,LTD. | cross_pct=100.0 | raw=80.09865123605518
 - 3. [US] LTC Properties, Inc. Common Stock | cross_pct=99.96931574102486 | raw=82.59543359922255
-- 4. [JP] MIZUHO MEDY CO.,LTD. | cross_pct=99.95032290114257 | raw=74.53377209025753
+- 4. [JP] MIZUHO MEDY CO.,LTD. | cross_pct=99.95034756703079 | raw=74.59728515007946
 - 5. [US] Scorpio Tankers Inc. Common Shares | cross_pct=99.93863148204971 | raw=82.46027884606593
 - 6. [US] DHT Holdings, Inc. | cross_pct=99.90794722307457 | raw=82.04448170623121
-- 7. [JP] TRADERS HOLDINGS CO.,LTD. | cross_pct=99.90064580228515 | raw=74.35698566980352
-- 8. [JP] Strike Group Co.,Ltd. | cross_pct=99.85096870342772 | raw=74.0577853744083
+- 7. [JP] TRADERS HOLDINGS CO.,LTD. | cross_pct=99.90069513406156 | raw=74.20279424719554
+- 8. [JP] Strike Group Co.,Ltd. | cross_pct=99.85104270109235 | raw=74.08377690566154
 - 9. [US] Towne Bank - Common Stock | cross_pct=99.81589444614912 | raw=80.63117526362834
-- 10. [JP] Mito Securities Co.,Ltd. | cross_pct=99.8012916045703 | raw=74.04207928173878
+- 10. [JP] Mito Securities Co.,Ltd. | cross_pct=99.80139026812313 | raw=74.03056330575275
 - 注: cross_pct は各市場内での相対順位。日米の絶対的な割安度・事業品質が同一尺度という意味ではありません。
 
 ## 6. 過去判断の検証 / 学習
@@ -109,7 +109,7 @@ Generated (UTC): 2026-12-02T04:33:49+00:00
 ## PayPay Swing
 
 - 監視判定: **WAIT_RESEARCH** — 首位スタンダードは59.0点だが確認閾値未達
-- 上位: スタンダード 59.0 / テクノロジー 44.1 / 金（ゴールド） 28.5
+- 上位: スタンダード 59.0 / テクノロジー 44.2 / 金（ゴールド） 28.6
 - 数か月スイングのため日次は監視、週次でまとめて再評価。WAITを常に有効な選択肢とします。
 - 暗号資産コースはスプレッド負担をコストスコアに反映しています。
 <!-- PAYPAY_SWING_END -->

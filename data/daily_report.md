@@ -1,6 +1,6 @@
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-12-02T04:31:25.506463+00:00
+- Data retrieved (UTC): 2026-12-02T06:48:00.026456+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -37,15 +37,15 @@
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
 | JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 80.1 | 100.0 | unchanged |
-| JP | 2 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 74.5 | 100.0 | unchanged |
-| JP | 3 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.4 | 99.9 | unchanged |
+| JP | 2 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 74.6 | 100.0 | unchanged |
+| JP | 3 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.2 | 99.9 | unchanged |
 | JP | 4 | 6196.T | Strike Group Co.,Ltd. | Other | 74.1 | 99.9 | unchanged |
 | JP | 5 | 8622.T | Mito Securities Co.,Ltd. | Financials | 74.0 | 99.8 | unchanged |
-| JP | 6 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.6 | 99.8 | unchanged |
-| JP | 8 | 6750.T | ELECOM CO.,LTD. | Other | 72.3 | 99.7 | unchanged |
-| JP | 9 | 8739.T | SPARX Group Co.,Ltd. | Other | 71.9 | 99.6 | unchanged |
-| JP | 10 | 2121.T | MIXI,Inc. | Other | 71.5 | 99.6 | unchanged |
-| JP | 11 | 3635.T | KOEI TECMO HOLDINGS CO.,LTD. | Other | 71.4 | 99.5 | unchanged |
+| JP | 6 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.5 | 99.8 | unchanged |
+| JP | 7 | 6750.T | ELECOM CO.,LTD. | Other | 72.4 | 99.7 | unchanged |
+| JP | 9 | 8739.T | SPARX Group Co.,Ltd. | Other | 71.6 | 99.6 | unchanged |
+| JP | 10 | 2121.T | MIXI,Inc. | Other | 71.6 | 99.6 | unchanged |
+| JP | 11 | 3252.T | JINUSHI Co.,Ltd. | Other | 71.5 | 99.5 | unchanged |
 | US | 1 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 84.6 | 100.0 | unchanged |
 | US | 2 | LTC | LTC Properties, Inc. Common Stock | Other | 82.6 | 100.0 | unchanged |
 | US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.5 | 99.9 | unchanged |
