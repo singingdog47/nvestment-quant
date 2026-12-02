@@ -1,12 +1,12 @@
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-02T06:48:01+00:00",
-  "generated_at_utc": "2026-12-02T06:48:01+00:00",
-  "date_jst": "2026-12-02",
+  "generated_at": "2026-12-02T17:27:54+00:00",
+  "generated_at_utc": "2026-12-02T17:27:54+00:00",
+  "date_jst": "2026-12-03",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 53.06,
+  "regime_score": 49.88,
   "confidence": 0.938,
   "actionable": true,
   "actionability": {
@@ -18,22 +18,24 @@
   },
   "overheated_flag": false,
   "stress_flag": false,
-  "thin_liquidity_flag": false,
+  "thin_liquidity_flag": true,
   "treasury_volatility_shock_flag": false,
   "sq_execution_caution_flag": false,
-  "regime_flags": [],
+  "regime_flags": [
+    "THIN_LIQUIDITY"
+  ],
   "components": {
-    "trend": 33.68012145769012,
-    "stress": 83.73999977111816,
+    "trend": 32.33402166447304,
+    "stress": 84.766666208903,
     "participation": 37.49710312862109,
-    "liquidity": 51.56990465005748,
+    "liquidity": 31.311787792220134,
     "positioning": 67.90888122832621
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 19.260000228881836,
-    "hy_oas": 3.6,
-    "ig_oas": 0.96,
+    "vix": 18.770000457763672,
+    "hy_oas": 3.51,
+    "ig_oas": 0.95,
     "treasury_volatility_proxy": 102.281,
     "treasury_volatility_percentile_rank": 0.9722,
     "treasury_volatility_stress_score": null,
@@ -43,8 +45,8 @@
     "breadth_n": 9515,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-02T06:48:00.026456+00:00",
-    "nfci": -0.444,
-    "volume_ratio20_mean": 0.9615476162514369,
+    "nfci": -0.407,
+    "volume_ratio20_mean": 0.46156969480550325,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -64,8 +66,8 @@
     },
     "base_weighted_coverage": 0.938,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-01",
-    "jpx_official_turnover_million_jpy": 8869909.0,
+    "jpx_official_turnover_date": "2026-12-02",
+    "jpx_official_turnover_million_jpy": 9378998.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -73,9 +75,9 @@
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-02",
+      "as_of_date": "2026-12-03",
       "next_major_sq_date": "2026-12-11",
-      "days_to_sq": 9,
+      "days_to_sq": 8,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -87,7 +89,7 @@
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60632.73046875,
+        "spot": 60355.8515625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
