@@ -6,12 +6,12 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-03T09:05:13+00:00",
-  "generated_at_utc": "2026-12-03T09:05:13+00:00",
-  "date_jst": "2026-12-03",
+  "generated_at": "2026-12-03T21:34:10+00:00",
+  "generated_at_utc": "2026-12-03T21:34:10+00:00",
+  "date_jst": "2026-12-04",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 55.95,
+  "regime_score": 53.99,
   "confidence": 0.938,
   "actionable": true,
   "actionability": {
@@ -28,17 +28,17 @@ Generated quality score: **0.830** / actionable=True
   "sq_execution_caution_flag": false,
   "regime_flags": [],
   "components": {
-    "trend": 43.84352471431701,
-    "stress": 84.37666681925457,
+    "trend": 40.14258487467066,
+    "stress": 85.33333424886068,
     "participation": 38.8303416328894,
-    "liquidity": 47.65117135887103,
+    "liquidity": 40.376423955806494,
     "positioning": 67.90888122832621
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 19.15999984741211,
-    "hy_oas": 3.51,
-    "ig_oas": 0.95,
+    "vix": 18.459999084472656,
+    "hy_oas": 3.48,
+    "ig_oas": 0.94,
     "treasury_volatility_proxy": 102.281,
     "treasury_volatility_percentile_rank": 0.9722,
     "treasury_volatility_stress_score": null,
@@ -49,7 +49,7 @@ Generated quality score: **0.830** / actionable=True
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-03T09:05:12.052534+00:00",
     "nfci": -0.407,
-    "volume_ratio20_mean": 0.8700542839717758,
+    "volume_ratio20_mean": 0.6881855988951624,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -78,9 +78,9 @@ Generated quality score: **0.830** / actionable=True
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-03",
+      "as_of_date": "2026-12-04",
       "next_major_sq_date": "2026-12-11",
-      "days_to_sq": 8,
+      "days_to_sq": 7,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -92,7 +92,7 @@ Generated quality score: **0.830** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 61609.8984375,
+        "spot": 60632.73046875,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -148,7 +148,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-03T09:06:17+00:00",
+  "generated_at": "2026-12-03T21:35:26+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -159,25 +159,25 @@ Generated quality score: **0.830** / actionable=True
     "v1_3_screening": {
       "status": "ok",
       "path": "data/screening_latest.csv",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_screening_full": {
       "status": "ok",
       "path": "data/screening_full.csv.gz",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_quality": {
       "status": "ok",
       "path": "data/quality_report.json",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_daily_report": {
       "status": "ok",
       "path": "data/daily_report.md",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "fundamentals": {

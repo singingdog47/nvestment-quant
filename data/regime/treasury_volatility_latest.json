@@ -34,5 +34,5 @@
     "Treasury observations are published with calendar and release-time lags."
   ],
   "stale_reason": "HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
-  "cache_reused_at": "2026-12-03T09:05:51+00:00"
+  "cache_reused_at": "2026-12-03T21:34:50+00:00"
 }

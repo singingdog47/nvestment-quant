@@ -1,5 +1,5 @@
 ﻿series,fred_id,date,value,previous,change,source,source_url,fetched_at,data_status,stale_reason,cache_reused_at
-HY_OAS,BAMLH0A0HYM2,2026-12-01,3.51,3.6,-0.0900000000000003,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2,2026-12-03T09:05:15+00:00,ok,,
-IG_OAS,BAMLC0A0CM,2026-12-01,0.95,0.96,-0.010000000000000009,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CM,2026-12-03T09:05:15+00:00,ok,,
-NFCI,NFCI,2026-11-27,-0.407,-0.42,0.013000000000000012,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=NFCI,2026-12-03T09:05:15+00:00,ok,,
-FED_FUNDS,DFF,2026-12-01,3.89,3.89,0.0,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=DFF,2026-12-03T09:05:15+00:00,ok,,
+HY_OAS,BAMLH0A0HYM2,2026-12-02,3.48,3.51,-0.029999999999999805,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2,2026-12-03T21:34:15+00:00,ok,,
+IG_OAS,BAMLC0A0CM,2026-12-02,0.94,0.95,-0.010000000000000009,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CM,2026-12-03T21:34:15+00:00,ok,,
+NFCI,NFCI,2026-11-27,-0.407,-0.42,0.013000000000000012,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=NFCI,2026-12-03T21:34:15+00:00,ok,,
+FED_FUNDS,DFF,2026-12-02,3.89,3.89,0.0,FRED,https://api.stlouisfed.org/fred/series/observations?series_id=DFF,2026-12-03T21:34:15+00:00,ok,,
