@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-03T17:23:40.385030+00:00",
+  "generated_at_utc": "2026-12-03T21:40:07.835151+00:00",
   "risk_level": "NORMAL",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [],
@@ -16,41 +16,41 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-03T17:13:37+00:00",
-      "age_minutes": 10.1,
-      "price": 61750.0,
+      "as_of_utc": "2026-12-03T21:29:40+00:00",
+      "age_minutes": 10.5,
+      "price": 61800.0,
       "previous_close": 59990.0,
-      "change_pct": 2.934
+      "change_pct": 3.017
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-03T17:23:38+00:00",
+      "as_of_utc": "2026-12-03T21:40:07+00:00",
       "age_minutes": 0.0,
-      "price": 24816.932,
+      "price": 24773.02,
       "previous_close": 23585.8,
-      "change_pct": 5.22
+      "change_pct": 5.034
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-03T17:23:39+00:00",
-      "age_minutes": 0.0,
-      "price": 7411.96,
+      "as_of_utc": "2026-12-03T21:39:21+00:00",
+      "age_minutes": 0.8,
+      "price": 7405.98,
       "previous_close": 7182.78,
-      "change_pct": 3.191
+      "change_pct": 3.107
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-03T17:08:31+00:00",
-      "age_minutes": 15.2,
+      "as_of_utc": "2026-12-03T21:15:01+00:00",
+      "age_minutes": 25.1,
       "price": 18.46,
       "previous_close": 23.81,
       "change_pct": -22.47
