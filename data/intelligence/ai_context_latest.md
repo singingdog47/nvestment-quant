@@ -6,13 +6,13 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-03T21:34:10+00:00",
-  "generated_at_utc": "2026-12-03T21:34:10+00:00",
+  "generated_at": "2026-12-04T11:04:04+00:00",
+  "generated_at_utc": "2026-12-04T11:04:04+00:00",
   "date_jst": "2026-12-04",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 53.99,
-  "confidence": 0.938,
+  "regime_score": 49.16,
+  "confidence": 1.0,
   "actionable": true,
   "actionability": {
     "minimum_confidence": 0.6,
@@ -24,39 +24,41 @@ Generated quality score: **0.830** / actionable=True
   "overheated_flag": false,
   "stress_flag": false,
   "thin_liquidity_flag": false,
-  "treasury_volatility_shock_flag": false,
+  "treasury_volatility_shock_flag": true,
   "sq_execution_caution_flag": false,
-  "regime_flags": [],
+  "regime_flags": [
+    "TREASURY_VOLATILITY_SHOCK"
+  ],
   "components": {
-    "trend": 40.14258487467066,
-    "stress": 85.33333424886068,
+    "trend": 34.777314589450995,
+    "stress": 68.9425,
     "participation": 38.8303416328894,
-    "liquidity": 40.376423955806494,
+    "liquidity": 46.213522739424754,
     "positioning": 67.90888122832621
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 18.459999084472656,
+    "vix": 20.5,
     "hy_oas": 3.48,
     "ig_oas": 0.94,
-    "treasury_volatility_proxy": 102.281,
-    "treasury_volatility_percentile_rank": 0.9722,
-    "treasury_volatility_stress_score": null,
-    "treasury_volatility_as_of_date": "2026-11-30",
-    "treasury_volatility_status": "stale",
+    "treasury_volatility_proxy": 107.467,
+    "treasury_volatility_percentile_rank": 0.9881,
+    "treasury_volatility_stress_score": 25.89,
+    "treasury_volatility_as_of_date": "2026-12-03",
+    "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9519,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-03T09:05:12.052534+00:00",
     "nfci": -0.407,
-    "volume_ratio20_mean": 0.6881855988951624,
+    "volume_ratio20_mean": 0.8341130684856187,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
     },
     "component_coverage": {
       "trend": 1.0,
-      "stress": 0.75,
+      "stress": 1.0,
       "participation": 1.0,
       "liquidity": 1.0,
       "positioning": 1.0
@@ -67,10 +69,10 @@ Generated quality score: **0.830** / actionable=True
       "expected": 3,
       "multiplier": 1.0
     },
-    "base_weighted_coverage": 0.938,
+    "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-03",
-    "jpx_official_turnover_million_jpy": 9295052.0,
+    "jpx_official_turnover_date": "2026-12-04",
+    "jpx_official_turnover_million_jpy": 11697427.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -92,7 +94,7 @@ Generated quality score: **0.830** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60632.73046875,
+        "spot": 59944.73046875,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -148,7 +150,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-03T21:35:26+00:00",
+  "generated_at": "2026-12-04T11:05:16+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -192,8 +194,8 @@ Generated quality score: **0.830** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=3 / tier=primary
-- SEC: partial / records=42 / tier=primary / RCBC:CIK missing
+- EDINET: ok / records=6 / tier=primary
+- SEC: partial / records=41 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
 - NewsRSS: ok / records=58 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
@@ -273,9 +275,6 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Mon, 09 Nov 2026 | guidance | ほくほくフィナンシャルグループ[8377]：第6次中期経営計画における経営指標目標の上方修正に関するお知らせ 2026年11月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1hY2RWV3hWNEF0dHRNWUtaeThZUm1wM29renlYc09KaGE4SUlxcThKLU5GOFR6UnhRTm1SNVB3QU8zUmhpbVpiVjhvam9fMXZxR0xUNmJjZ1pOVlpEZ0NwU0hxbzdLU2xUa0E?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 26 Oct 2026 | earnings | コーエーテクモホールディングス[3635]：令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年10月26日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE81MFUxNWxkd1lSOFc0SEQwUnc0LWVpTWZMMWoxTmxFTGZPaW9HYm5hTmQ2bG9zSGNzbndwaUwzbldXTTVLTk9UZ3pXUlM1MURtcl9qaEUwdVlWa2VTV1J1dVZOY0EtM3UzS1E?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
-- [CRITICAL] 6965 浜松ホトニクス | Sat, 06 Jun 2026 | guidance | 減益決算でも株価上昇、浜松ホトニクスを買うプロの視点 生成AI需要が生む「未来の上方修正」 - BigGo ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3ZkppeFRFZHcyd2NXd0lGSzlIcTNqSWJPRS1MRWxfbkptd3YzSVNDbVpOWVF3cXJJM1Q0NTRKdWhkMmNhR1lpTTZkT0ZvMHo0ZWdnZmhaOGhtbC1PN29F?oc=5
-- [CRITICAL] 6965 浜松ホトニクス | Thu, 14 May 2026 | guidance | ホトニクス、今期経常を16％上方修正 - 株探 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE85WmRNb2R1VFhwT2xSM0swTTc4Q3hxOFJMdDNIazFiTUc2bG14ZGd0WFhNRW9XOW9BQXhSZWJtTm1QdXktSVRqREtvU1h4ZGlqREE?oc=5
-- [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-19 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026066288/stng6k-10192026.htm
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-10-27 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526432747/ck0002017206-20261026.htm
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-28 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/stng6k-q32026epr.htm
 - [HIGH] RDN Radian Group Inc. Common Stock | 2026-10-28 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526436266/d100432d8k.htm
@@ -320,6 +319,9 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-01 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008317/p15170042_6-k.htm
 - [HIGH] EQBK Equity Bancshares, Inc. Class A Common Stock | 2026-12-01 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1227500/000119312526482888/d180805d8k.htm
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-12-02 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stng6k-12022026.htm
+- [HIGH] 8622 水戸証券 | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLUY
+- [HIGH] 4063 信越化学工業 | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLYU
+- [HIGH] 9433 KDDI | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLGK
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.

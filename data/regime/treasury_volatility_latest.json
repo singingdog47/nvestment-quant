@@ -2,37 +2,35 @@
   "name": "UST_YIELD_VOLATILITY_PROXY",
   "label": "Treasury Volatility Proxy (not ICE MOVE)",
   "method_version": "1.0.0",
-  "generated_at_utc": "2026-12-01T10:57:05+00:00",
-  "as_of_date": "2026-11-30",
-  "data_status": "stale",
+  "generated_at_utc": "2026-12-04T11:04:44+00:00",
+  "as_of_date": "2026-12-03",
+  "data_status": "ok",
   "source": "U.S. Department of the Treasury",
   "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
   "is_ice_move": false,
   "method": "RMS of annualized 20-observation realized volatility of daily 2Y/5Y/10Y/30Y Treasury yield changes (basis points)",
   "window_observations": 20,
   "percentile_lookback_observations": 252,
-  "curve_realized_vol_20d_bps_ann": 102.281,
+  "curve_realized_vol_20d_bps_ann": 107.467,
   "tenor_realized_vol_20d_bps_ann": {
-    "2Y": 115.542,
-    "5Y": 116.869,
-    "10Y": 94.39,
-    "30Y": 76.993
+    "2Y": 117.996,
+    "5Y": 121.978,
+    "10Y": 102.656,
+    "30Y": 82.807
   },
-  "latest_curve_move_bps_rms": 2.915,
+  "latest_curve_move_bps_rms": 0.707,
   "five_observation_yield_change_bps": {
-    "2Y": 11.0,
-    "5Y": 5.0,
-    "10Y": 1.0,
-    "30Y": 0.0
+    "2Y": 25.0,
+    "5Y": 27.0,
+    "10Y": 23.0,
+    "30Y": 18.0
   },
-  "percentile_rank": 0.9722,
-  "stress_score": 27.08,
+  "percentile_rank": 0.9881,
+  "stress_score": 25.89,
   "interpretation": "Higher percentile means Treasury yields are moving more violently versus their own recent history; stress_score is calm=100, stressed=0.",
   "limitations": [
     "This is not ICE BofA MOVE and is not option-implied volatility.",
     "It does not include swaption prices, option skew, or tenor-specific option weights.",
     "Treasury observations are published with calendar and release-time lags."
-  ],
-  "stale_reason": "HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
-  "cache_reused_at": "2026-12-03T21:34:50+00:00"
+  ]
 }
