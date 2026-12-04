@@ -1,25 +1,25 @@
 # Market Regime v1.5
 
 - Label: **NEUTRAL**
-- Score: **49.16**
+- Score: **45.38**
 - Confidence: **1.0**
 - Actionable: **True**
 - Data status: **ok**
-- Flags: TREASURY_VOLATILITY_SHOCK
+- Flags: THIN_LIQUIDITY, TREASURY_VOLATILITY_SHOCK
 
 ## Components
-- trend: 34.777314589450995
-- stress: 68.9425
-- participation: 38.8303416328894
-- liquidity: 46.213522739424754
+- trend: 31.2743154712607
+- stress: 68.96249988555908
+- participation: 38.467106787120684
+- liquidity: 28.47870573152067
 - positioning: 67.90888122832621
 
 ## SQ execution overlay
-- Active: **False**
+- Active: **True**
 - Next major SQ: **2026-12-11**
-- Days to SQ: **7**
-- Execution caution: **0.0/15.0**
-- Confidence: **0.4**
+- Days to SQ: **6**
+- Execution caution: **0.54/15.0**
+- Confidence: **0.25**
 - Data status: **partial**
 - Directional bias: **UNDETERMINED**
 - Execution stance: **NORMAL**
@@ -28,20 +28,20 @@
 ## Evidence
 {
   "trend_series": 4,
-  "vix": 20.5,
+  "vix": 20.59000015258789,
   "hy_oas": 3.48,
-  "ig_oas": 0.94,
+  "ig_oas": 0.93,
   "treasury_volatility_proxy": 107.467,
   "treasury_volatility_percentile_rank": 0.9881,
   "treasury_volatility_stress_score": 25.89,
   "treasury_volatility_as_of_date": "2026-12-03",
   "treasury_volatility_status": "ok",
   "treasury_volatility_is_ice_move": false,
-  "breadth_n": 9519,
+  "breadth_n": 9517,
   "breadth_status": "ok",
-  "breadth_source_as_of_utc": "2026-12-03T09:05:12.052534+00:00",
+  "breadth_source_as_of_utc": "2026-12-04T15:59:24.959816+00:00",
   "nfci": -0.407,
-  "volume_ratio20_mean": 0.8341130684856187,
+  "volume_ratio20_mean": 0.39074264328801667,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22
