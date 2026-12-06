@@ -1,32 +1,27 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-04T13:48:00.844321+00:00",
+  "generated_at_utc": "2026-12-06T22:25:00.545174+00:00",
   "risk_level": "UNVERIFIED",
   "market_decision": "VERIFY_DATA",
   "risk_drivers": [],
-  "verified_feeds": [
-    "NIKKEI_FUT",
-    "VIX"
-  ],
+  "verified_feeds": [],
   "feeds": {
     "NIKKEI_FUT": {
       "name": "NIKKEI_FUT",
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
-      "as_of_utc": "2026-12-04T13:37:54+00:00",
-      "age_minutes": 10.1,
-      "price": 60720.0,
-      "previous_close": 59990.0,
-      "change_pct": 1.217
+      "status": "UNVERIFIED",
+      "as_of_utc": "2026-12-04T21:59:39+00:00",
+      "age_minutes": 2905.4,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
-      "as_of_utc": "2026-12-03T22:15:59+00:00",
-      "age_minutes": 932.0,
+      "as_of_utc": "2026-12-04T22:15:59+00:00",
+      "age_minutes": 2889.0,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
@@ -34,20 +29,18 @@
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
-      "as_of_utc": "2026-12-03T21:39:21+00:00",
-      "age_minutes": 968.7,
+      "as_of_utc": "2026-12-04T21:45:25+00:00",
+      "age_minutes": 2919.6,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
-      "as_of_utc": "2026-12-04T13:32:46+00:00",
-      "age_minutes": 15.2,
-      "price": 19.37,
-      "previous_close": 21.96,
-      "change_pct": -11.794
+      "status": "UNVERIFIED",
+      "as_of_utc": "2026-12-04T21:15:01+00:00",
+      "age_minutes": 2950.0,
+      "reason": "stale or future timestamp; excluded from decisions"
     }
   },
   "recommended_actions": [
