@@ -6,12 +6,12 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-04T15:59:27+00:00",
-  "generated_at_utc": "2026-12-04T15:59:27+00:00",
-  "date_jst": "2026-12-05",
+  "generated_at": "2026-12-07T03:32:11+00:00",
+  "generated_at_utc": "2026-12-07T03:32:11+00:00",
+  "date_jst": "2026-12-07",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 45.38,
+  "regime_score": 45.98,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -23,23 +23,22 @@ Generated quality score: **0.830** / actionable=True
   },
   "overheated_flag": false,
   "stress_flag": false,
-  "thin_liquidity_flag": true,
+  "thin_liquidity_flag": false,
   "treasury_volatility_shock_flag": true,
   "sq_execution_caution_flag": false,
   "regime_flags": [
-    "THIN_LIQUIDITY",
     "TREASURY_VOLATILITY_SHOCK"
   ],
   "components": {
-    "trend": 31.2743154712607,
-    "stress": 68.96249988555908,
+    "trend": 27.6939563737849,
+    "stress": 68.15249994277954,
     "participation": 38.467106787120684,
-    "liquidity": 28.47870573152067,
-    "positioning": 67.90888122832621
+    "liquidity": 42.99085631224536,
+    "positioning": 64.95997720333634
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 20.59000015258789,
+    "vix": 21.670000076293945,
     "hy_oas": 3.48,
     "ig_oas": 0.93,
     "treasury_volatility_proxy": 107.467,
@@ -52,7 +51,7 @@ Generated quality score: **0.830** / actionable=True
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-04T15:59:24.959816+00:00",
     "nfci": -0.407,
-    "volume_ratio20_mean": 0.39074264328801667,
+    "volume_ratio20_mean": 0.7535464078061341,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -81,21 +80,21 @@ Generated quality score: **0.830** / actionable=True
       "version": "1.0",
       "enabled": true,
       "active": true,
-      "as_of_date": "2026-12-05",
+      "as_of_date": "2026-12-07",
       "next_major_sq_date": "2026-12-11",
-      "days_to_sq": 6,
-      "event_proximity_score": 14.29,
-      "pressure_intensity_score": 14.29,
+      "days_to_sq": 4,
+      "event_proximity_score": 42.86,
+      "pressure_intensity_score": 42.86,
       "confidence": 0.25,
       "data_status": "partial",
       "manual_input_freshness": "missing",
       "manual_input_age_days": null,
-      "execution_caution_points": 0.54,
+      "execution_caution_points": 1.61,
       "caution_cap_points": 15.0,
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 61609.8984375,
+        "spot": 59918.48046875,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -107,7 +106,7 @@ Generated quality score: **0.830** / actionable=True
         "arbitrage_balance_zscore": null,
         "nikkei_vi_percentile": null,
         "component_scores": {
-          "event_proximity": 14.29,
+          "event_proximity": 42.86,
           "option_oi_imbalance": null,
           "front_futures_concentration": null,
           "strike_pin_proximity": null,
@@ -138,8 +137,8 @@ Generated quality score: **0.830** / actionable=True
   "regime_label": "neutral",
   "absolute_defense_cash_jpy": 500000,
   "cash_target_range": [
-    0.15,
-    0.18
+    0.08,
+    0.12
   ],
   "max_single_stock_weight": 0.05,
   "lifestyle_bucket_max_weight": 0.05,
@@ -151,7 +150,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-04T16:00:45+00:00",
+  "generated_at": "2026-12-07T03:33:13+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -195,10 +194,10 @@ Generated quality score: **0.830** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=6 / tier=primary
-- SEC: partial / records=44 / tier=primary / RCBC:CIK missing
+- EDINET: ok / records=5 / tier=primary
+- SEC: partial / records=43 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=58 / tier=secondary
+- NewsRSS: ok / records=50 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
@@ -273,9 +272,9 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
-- [CRITICAL] 8377 ほくほくフィナンシャルグループ | Mon, 09 Nov 2026 | guidance | ほくほくフィナンシャルグループ[8377]：第6次中期経営計画における経営指標目標の上方修正に関するお知らせ 2026年11月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1hY2RWV3hWNEF0dHRNWUtaeThZUm1wM29renlYc09KaGE4SUlxcThKLU5GOFR6UnhRTm1SNVB3QU8zUmhpbVpiVjhvam9fMXZxR0xUNmJjZ1pOVlpEZ0NwU0hxbzdLU2xUa0E?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
-- [HIGH] INSW International Seaways, Inc. Common Stock  | 2026-10-21 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1679049/000110465926117865/tm2628048d1_8k.htm
+- [CRITICAL] 4063 信越化学工業 | Sun, 06 Dec 2026 | mna | 信越化学工業のM&A買収・再編史 米シンテック拡張と半導体材料・機能性化学と資本提携の推移 - RAXUS INC. | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMifkFVX3lxTE9qNnNDVHpRU2llN3dJTUNoTGF5bW1LWExrbGUtM2w3MDc4VjF0WU1uX2kzZTNxdUw4aEZYVlVzR2o0MGE0Rkw4NW0wS2xQWG1oRC1ORXVjR3dCbW8wQkNlSXBBR1p1eWZ2cC1RWTNlVlRFTUdBeFRQdVFxVTVqZw?oc=5
+- [CRITICAL] 8377 ほくほくフィナンシャルグループ | Sun, 06 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
 - [HIGH] INSW International Seaways, Inc. Common Stock  | 2026-10-23 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1679049/000110465926118505/tm2628139d1_8k.htm
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-10-27 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526432747/ck0002017206-20261026.htm
 - [HIGH] RDN Radian Group Inc. Common Stock | 2026-10-28 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526436266/d100432d8k.htm
@@ -318,11 +317,11 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] FRO Frontline Plc Ordinary Shares | 2026-11-20 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_6-k.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008240/p15165454_6-k.htm
 - [HIGH] CMBT CMB.TECH NV Ordinary Shares | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_6-k.htm
-- [HIGH] 3635 コーエーテクモホールディングス | 2026-11-30 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZKRJ
 - [HIGH] 5032 ANYCOLOR | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL3W
 - [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL6Z
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-01 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008317/p15170042_6-k.htm
 - [HIGH] 8622 水戸証券 | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLUY
+- [HIGH] 4063 信越化学工業 | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLYU
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.
