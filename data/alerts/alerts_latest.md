@@ -1,77 +1,89 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-07T03:33:14+00:00
+Generated: 2026-12-07T20:49:40+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 6
-- WATCH: 26
+- WARNING: 9
+- WATCH: 29
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [信越化学工業]: 信越化学工業[4063]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ 2026年12月2日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for 信越化学工業.
-- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [東京海上ホールディングス]: 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース
+- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [HCI Group, Inc. Common Stock]: SEC 10-Q filing
+  - New company event detected for HCI Group, Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [Q32 Bio Inc. - Common Stock]: SEC 10-Q filing
+  - New company event detected for Q32 Bio Inc. - Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [東京海上ホールディングス]: 東京海上ホールディングス[8766]：2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結） 2026年11月19日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
   - New company event detected for 東京海上ホールディングス.
-- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance
-  - New company event detected for ほくほくフィナンシャルグループ.
-- **WARNING** COMPANY_EVENT/EVENT_MNA [信越化学工業]: 信越化学工業のM&A買収・再編史 米シンテック拡張と半導体材料・機能性化学と資本提携の推移 - RAXUS INC.
-  - New company event detected for 信越化学工業.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [HCI Group, Inc. Common Stock]: SEC 8-K filing
+  - New company event detected for HCI Group, Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [HCI Group, Inc. Common Stock]: SEC 8-K filing
+  - New company event detected for HCI Group, Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Q32 Bio Inc. - Common Stock]: SEC 8-K filing
+  - New company event detected for Q32 Bio Inc. - Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Star Bulk Carriers Corp. - Common Shares]: SEC 6-K filing
+  - New company event detected for Star Bulk Carriers Corp. - Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Star Bulk Carriers Corp. - Common Shares]: SEC 6-K filing
+  - New company event detected for Star Bulk Carriers Corp. - Common Shares.
 - **WARNING** VOLATILITY/TREASURY_VOLATILITY_SHOCK: Treasury yield volatility is unusually high
   - The official-Treasury realized-yield-volatility proxy is at or above its 90th percentile. It is not ICE MOVE.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: 【アナリスト予想】ＡＮＹＣＯＬＯＲ、27年4月期経常予想。対前週0.3%上昇。(アイフィス株予報) - Yahoo!ファイナンス
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLOR、新たなプロジェクト「SHICS」始動 12月15日20時にデビュー告知 - Mogura VR
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじ運営のANYCOLOR、新たなプロジェクト「SHICS」を発表 公式サイトやSNSアカウントも公開 - PANORA
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじ運営ANYCOLOR、謎の新プロジェクト「SHICS」発表 ユニット「SKI:PHIX」も登場？ - KAI-YOU
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: FOOD＆LIFE（3563）FY2027 月次情報（11月期） - 四季報オンライン
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
   - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 【2026年版】FOOD & LIFE COMPANIES 企業戦略│売上高5000億円突破へ、海外急成長、京樽譲渡で経営集中 - 流通ニュース
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、山口県で移動型店舗「au SHOP CAR」による出張サポートを実施 - 山陽新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 新作「INFOBAR ZERO」人気 「ご予約数は当社の予想を上回る状況」とKDDI（ITmedia Mobile） - Yahoo!ニュース
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 楽天は反対…ドコモ・KDDI・ソフトバンク、プラン別に端末値引きへ規制見直し要望の狙い - ニュースイッチ by 日刊工業新聞社
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI「INFOBAR ZERO」予約が想定超え 発売日配送に遅れも - BigGo ファイナンス
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: ＫＤＤＩ系、ドローン共用サービス開始／点検、監視など活用へ – - 電気新聞ウェブサイト
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: ドローン活用、石川モデルを ＫＤＤＩ大野氏来社｜経済｜石川のニュース - 北國新聞
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 話題株ピックアップ【昼刊】：ＪＩＮＳＨＤ、キオクシア、ＮＥＣ - 株探
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI Open Innovation Fund V、エンタープライズ向け生成AIプラットフォームを開発・提供するカサナレに出資 | 2026年 | News - KDDI
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、企業向けにドローン貸し出し 28年度までに拠点1000カ所 - 日本経済新聞
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始 - NEC
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECとQuEra、AIと量子の組み合わせで創薬・材料開発を検討 中性原子方式の覚書を締結 - ビジネス+IT
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなど - 日経クロステック
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECとQuEra Computing、量子コンピューティングの産業活用に向けた共同検討に関する覚書を締結 - NEC
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC、光ファイバを使わず屋外の空間光で量子鍵配送、晴天の日中に約340mの光路で暗号鍵を共有 - IT Leaders
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立 - クラウド Watch
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECがAI・セキュリティの最新技術を披露 トークンコスト最適化から量子暗号通信まで - ビジネスネットワーク
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ[8377]：確認書 (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECとQuEra、創薬・材料開発での量子コンピューティング活用を共同検討 - ZDNET Japan
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: (株)ほくほくフィナンシャルグループ【8377】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
   - New company event detected for ほくほくフィナンシャルグループ.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 【KT App】『進撃の巨人３』発売直前プレイレポート！ひとりの調査兵として紡がれる濃密な物語、そして奥行きを増した立体機動アクション（抜粋版） - コーエーテクモゲームス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 『三國志 覇道』12月度公式生放送 #ハドウへの道 - コーエーテクモゲームス
   - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: (株)ライフドリンクカンパニー【2585】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: (株)コーエーテクモホールディングス【3635】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: 三井住友DSアセットマネジメント株式会社が株式会社ライフドリンク　カンパニー＜2585＞株式の大量保有報告書を提出 - ｄメニューニュース
   - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンクカンパニー（2585）、2027年3月期は増産+20％、増収+37％、営業増益+22％を目指す - ログミーFinance
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンク カンパニー（2585）｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
   - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンクカンパニー[2585]：確認書 (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: (株)三越伊勢丹ホールディングス【3099】：株主優待 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 新宿の自社ビル5棟でグループ初のホテル開発 三越伊勢丹ホールディングス - estie
   - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス、ホテル開発へ 2032年開業 - TRAICY（トライシー）
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業(株)【4063】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 宇和島・吉田斎場廃止撤回を 住民ら署名4063人分を市に提出 - 愛媛新聞
   - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業の60代後半、担当部長級の年収は？【1万件の口コミ情報データ】 - ダイヤモンド・オンライン
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス[8766]の株価・株主優待など。 - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス(株)【8766】：決算情報 - Yahoo!ファイナンス
   - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: バフェット銘柄の特性を踏まえた日本株のスクリーニング（2026年4月） 野村證券ストラテジストが解説 - 野村證券
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 【本日の買い売り優勢状況】12/07東京海上ホールディングスの買い優勢金額は49.59億円 - Moomoo
   - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 13：15ごろ～☎水戸証券・野坂晃一さん補足資料｜マーケット・テラス｜マネー・投資 - ラジオNIKKEI
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券が上げ幅拡大､4～6月期大幅増益を好感 - 四季報オンライン
   - New company event detected for 水戸証券.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス(株)【6965】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 先端半導体の後工程向け…浜松ホトニクス、故障解析装置の機能 - ニュースイッチ by 日刊工業新聞社
   - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス主役へ 「光でなければ成り立たない」 - 日本経済新聞
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス、スイスに医療用超短パルスレーザー工場を新設 - optronics-media.com
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス(株)【6965】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** LIQUIDITY/LIQUIDITY_SOFT: Market liquidity is soft
+  - Liquidity component fell below 40/100.
 - **WATCH** VOLATILITY/VIX_WATCH: VIX requires monitoring
   - VIX exceeded the watch threshold.
 

@@ -79,6 +79,55 @@
   "market_regime": "NEUTRAL",
   "model_version": "1.7.0",
   "outcomes": {
+    "1m": {
+      "average_benchmark_return": -0.016698485995054524,
+      "average_excess_return": -0.011938728755441627,
+      "average_return": -0.02863721475049615,
+      "benchmark_coverage_n": 3,
+      "evaluated_at": "2026-12-07T20:49:40+00:00",
+      "n": 3,
+      "symbols": [
+        {
+          "benchmark_return": -0.016698485995054524,
+          "benchmark_symbol": "SPY",
+          "end_price": 37.400001525878906,
+          "evaluated_price_date": "2026-12-07",
+          "excess_return": -0.03670563663950244,
+          "max_down": -0.05340412263455696,
+          "max_up": 0.017970208284796785,
+          "rank": 1.0,
+          "return": -0.05340412263455696,
+          "start_price": 39.5099983215332,
+          "symbol": "FISI"
+        },
+        {
+          "benchmark_return": -0.016698485995054524,
+          "benchmark_symbol": "SPY",
+          "end_price": 27.40999984741211,
+          "evaluated_price_date": "2026-12-07",
+          "excess_return": -0.017505415070808716,
+          "max_down": -0.03420390106586324,
+          "max_up": 0.03873289722619644,
+          "rank": 2.0,
+          "return": -0.03420390106586324,
+          "start_price": 28.3807315826416,
+          "symbol": "CARE"
+        },
+        {
+          "benchmark_return": -0.016698485995054524,
+          "benchmark_symbol": "SPY",
+          "end_price": 80.1500015258789,
+          "evaluated_price_date": "2026-12-07",
+          "excess_return": 0.018394865443986275,
+          "max_down": -0.03742170538052925,
+          "max_up": 0.03768992613202404,
+          "rank": 4.0,
+          "return": 0.0016963794489317507,
+          "start_price": 80.01426696777344,
+          "symbol": "STNG"
+        }
+      ]
+    },
     "1w": {
       "average_benchmark_return": 0.007682121694125266,
       "average_excess_return": -0.011937653662080683,

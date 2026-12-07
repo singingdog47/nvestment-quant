@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-07T03:33:07+00:00",
+  "generated_at_utc": "2026-12-07T20:49:34+00:00",
   "population": "JP Company Intelligence targets; not whole-market screening",
   "target_count": 36,
-  "companies_with_any_primary_metric": 15,
-  "companies_with_all_six_metrics": 12,
-  "coverage_any": 0.4166666666666667,
+  "companies_with_any_primary_metric": 16,
+  "companies_with_all_six_metrics": 13,
+  "coverage_any": 0.4444444444444444,
   "metric_counts": {
-    "net_sales_jpy": 12,
-    "operating_income_jpy": 14,
-    "net_income_jpy": 15,
-    "operating_cash_flow_jpy": 15,
-    "assets_jpy": 15,
-    "liabilities_jpy": 15
+    "net_sales_jpy": 13,
+    "operating_income_jpy": 15,
+    "net_income_jpy": 16,
+    "operating_cash_flow_jpy": 16,
+    "assets_jpy": 16,
+    "liabilities_jpy": 16
   },
   "metric_coverage": {
-    "net_sales_jpy": 0.3333333333333333,
-    "operating_income_jpy": 0.3888888888888889,
-    "net_income_jpy": 0.4166666666666667,
-    "operating_cash_flow_jpy": 0.4166666666666667,
-    "assets_jpy": 0.4166666666666667,
-    "liabilities_jpy": 0.4166666666666667
+    "net_sales_jpy": 0.3611111111111111,
+    "operating_income_jpy": 0.4166666666666667,
+    "net_income_jpy": 0.4444444444444444,
+    "operating_cash_flow_jpy": 0.4444444444444444,
+    "assets_jpy": 0.4444444444444444,
+    "liabilities_jpy": 0.4444444444444444
   },
   "note": "A metric is covered only when a verified numeric primary observation exists."
 }

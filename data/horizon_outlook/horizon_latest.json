@@ -1,13 +1,13 @@
 {
   "version": "1.0.0",
-  "generated_at_utc": "2026-12-04T16:00:46+00:00",
-  "as_of_jst": "2026-12-05",
+  "generated_at_utc": "2026-12-07T20:49:40+00:00",
+  "as_of_jst": "2026-12-08",
   "mode": "RESEARCH_ONLY",
   "source_status": {
     "regime_fresh": true,
     "supply_fresh": true,
     "regime": "NEUTRAL",
-    "regime_score": 45.38,
+    "regime_score": 43.32,
     "treasury_volatility_shock": true,
     "supply_coverage": {
       "free_float_ratio": 0.7692307692307693,

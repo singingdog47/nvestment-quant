@@ -1,5 +1,5 @@
 # Multi-horizon research outlook
-Generated (UTC): 2026-12-04T16:00:46+00:00
+Generated (UTC): 2026-12-07T20:49:40+00:00
 Public watchlist only; no private holdings or automatic trades.
 
 ## 短期・中期・長期の仮説と売買方針

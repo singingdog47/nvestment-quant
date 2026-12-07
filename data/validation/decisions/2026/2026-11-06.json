@@ -79,6 +79,68 @@
   "market_regime": "DEFENSIVE",
   "model_version": "1.7.0",
   "outcomes": {
+    "1m": {
+      "average_benchmark_return": -0.0424278221512312,
+      "average_excess_return": 0.004086126350975161,
+      "average_return": -0.03834169580025604,
+      "benchmark_coverage_n": 4,
+      "evaluated_at": "2026-12-07T20:49:40+00:00",
+      "n": 4,
+      "symbols": [
+        {
+          "benchmark_return": -0.0424278221512312,
+          "benchmark_symbol": "SPY",
+          "end_price": 43.36000061035156,
+          "evaluated_price_date": "2026-12-07",
+          "excess_return": 0.010758191969310715,
+          "max_down": -0.0761110285703771,
+          "max_up": 0.0,
+          "rank": 1.0,
+          "return": -0.03166963018192048,
+          "start_price": 44.778106689453125,
+          "symbol": "LTC"
+        },
+        {
+          "benchmark_return": -0.0424278221512312,
+          "benchmark_symbol": "SPY",
+          "end_price": 37.400001525878906,
+          "evaluated_price_date": "2026-12-07",
+          "excess_return": -0.02768653909281149,
+          "max_down": -0.07011436124404269,
+          "max_up": 0.0,
+          "rank": 2.0,
+          "return": -0.07011436124404269,
+          "start_price": 40.220001220703125,
+          "symbol": "FISI"
+        },
+        {
+          "benchmark_return": -0.0424278221512312,
+          "benchmark_symbol": "SPY",
+          "end_price": 27.40999984741211,
+          "evaluated_price_date": "2026-12-07",
+          "excess_return": -0.024942017364101066,
+          "max_down": -0.06736983951533226,
+          "max_up": 0.003062271332322286,
+          "rank": 3.0,
+          "return": -0.06736983951533226,
+          "start_price": 29.389999389648438,
+          "symbol": "CARE"
+        },
+        {
+          "benchmark_return": -0.0424278221512312,
+          "benchmark_symbol": "SPY",
+          "end_price": 80.1500015258789,
+          "evaluated_price_date": "2026-12-07",
+          "excess_return": 0.058214869891502485,
+          "max_down": -0.02388130358593754,
+          "max_up": 0.05228690864925656,
+          "rank": 5.0,
+          "return": 0.015787047740271287,
+          "start_price": 78.90433502197266,
+          "symbol": "STNG"
+        }
+      ]
+    },
     "1w": {
       "average_benchmark_return": -0.010774668622217876,
       "average_excess_return": 0.006297058304151032,
