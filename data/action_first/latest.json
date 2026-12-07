@@ -1,13 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-07T03:41:16.885647+00:00",
+  "generated_at_utc": "2026-12-07T08:34:51.727609+00:00",
   "risk_level": "CAUTION",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [
-    "日経円建て先物(CME)が-1.5%以下"
+    "日経円建て先物(CME)が-1.5%以下",
+    "VIXが20以上"
   ],
   "verified_feeds": [
-    "NIKKEI_FUT"
+    "NIKKEI_FUT",
+    "VIX"
   ],
   "feeds": {
     "NIKKEI_FUT": {
@@ -15,11 +17,11 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-07T03:31:14+00:00",
-      "age_minutes": 10.0,
-      "price": 59815.0,
-      "previous_close": 61190.0,
-      "change_pct": -2.247
+      "as_of_utc": "2026-12-07T08:24:18+00:00",
+      "age_minutes": 10.6,
+      "price": 59655.0,
+      "previous_close": 61150.0,
+      "change_pct": -2.445
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -27,7 +29,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-04T22:15:59+00:00",
-      "age_minutes": 3205.3,
+      "age_minutes": 3498.9,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
@@ -36,17 +38,19 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-04T21:45:25+00:00",
-      "age_minutes": 3235.9,
+      "age_minutes": 3529.4,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-12-04T21:15:01+00:00",
-      "age_minutes": 3266.3,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-12-07T08:19:46+00:00",
+      "age_minutes": 15.1,
+      "price": 22.22,
+      "previous_close": 19.26,
+      "change_pct": 15.369
     }
   },
   "recommended_actions": [
