@@ -1,0 +1,306 @@
+{
+  "actual_human_action": null,
+  "actual_human_action_note": "Private join field; do not commit brokerage activity to a public repository.",
+  "captured_at": "2026-12-08T19:34:40+00:00",
+  "data_actionable": true,
+  "decision_gate": "OPEN_FOR_ANALYSIS",
+  "decision_id": "2cc19207760845a0be1f",
+  "input_manifest": [
+    {
+      "mtime_utc": "2026-12-08T19:34:39+00:00",
+      "path": "data/decision_context_latest.json",
+      "sha256": "0a2493d251d888ffcc59c9eeace7c7dda287debcb677e6ff17c556f273c2b536",
+      "size": 94928
+    },
+    {
+      "mtime_utc": "2026-12-08T19:34:08+00:00",
+      "path": "data/regime/market_regime_latest.json",
+      "sha256": "09f113d06d50be179dcc11c095d5526954a6824205290459fd6859560a5c6d6b",
+      "size": 4283
+    },
+    {
+      "mtime_utc": "2026-12-08T19:34:39+00:00",
+      "path": "data/intelligence/data_quality_latest.json",
+      "sha256": "5630c051af70151ca63964ecb7a9296ec51a0ec0252e987a6e83d9f0f43dbcb0",
+      "size": 739
+    },
+    {
+      "mtime_utc": "2026-12-08T19:33:23+00:00",
+      "path": "data/screening_latest.csv",
+      "sha256": "e70088ca19707b802f42ca390566698bac71b12b0a84e19af7a74d3fa18a36ba",
+      "size": 129633
+    },
+    {
+      "mtime_utc": "2026-12-08T19:33:23+00:00",
+      "path": "data/quality_report.json",
+      "sha256": "848cdcc7f68b69582e9495d9dea890ccf740b6d5c95f7b1f7ed69143b3125038",
+      "size": 1656
+    }
+  ],
+  "market_evidence": {
+    "base_weighted_coverage": 1.0,
+    "breadth_n": 9514,
+    "breadth_source_as_of_utc": "2026-12-08T19:33:21.776763+00:00",
+    "breadth_status": "ok",
+    "component_coverage": {
+      "liquidity": 1.0,
+      "participation": 1.0,
+      "positioning": 1.0,
+      "stress": 1.0,
+      "trend": 1.0
+    },
+    "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
+    "critical_context_coverage": {
+      "available": 3,
+      "expected": 3,
+      "fred_credit_financial_conditions": 1.0,
+      "multiplier": 1.0
+    },
+    "hy_oas": 3.63,
+    "ig_oas": 0.96,
+    "jpx_official_turnover_date": "2026-12-08",
+    "jpx_official_turnover_million_jpy": 8365336.0,
+    "jpx_official_turnover_status": "ok",
+    "nfci": -0.407,
+    "positioning_sources": {
+      "cftc_normalized_values": 22,
+      "jpx_raw_healthy": 4
+    },
+    "treasury_volatility_as_of_date": "2026-12-07",
+    "treasury_volatility_is_ice_move": false,
+    "treasury_volatility_percentile_rank": 0.9563,
+    "treasury_volatility_proxy": 103.74,
+    "treasury_volatility_status": "ok",
+    "treasury_volatility_stress_score": 28.27,
+    "trend_series": 4,
+    "vix": 21.540000915527344,
+    "volume_ratio20_mean": 0.4687556329182799
+  },
+  "market_regime": "NEUTRAL",
+  "model_version": "1.7.0",
+  "outcomes": {},
+  "policy_guardrails": {
+    "absolute_defense_cash_jpy": 500000,
+    "cash_target_range": [
+      0.15,
+      0.18
+    ],
+    "max_single_stock_weight": 0.05
+  },
+  "quality": {
+    "actionable": true,
+    "configured_primary_sources": 4,
+    "effective_fundamental_coverage": 0.808,
+    "events": 99,
+    "fundamental_coverage": 0.308,
+    "fundamental_evidence_tier": "mixed",
+    "generated_at": "2026-12-08T19:34:39+00:00",
+    "missing_primary_configuration": [],
+    "optional_primary_sources_unconfigured": [],
+    "portfolio_primary_event_presence": 1.0,
+    "portfolio_targets": 0,
+    "primary_fundamental_coverage": 0.308,
+    "primary_source_health": 1.0,
+    "quality_score": 0.838,
+    "rule": "Optional primary feeds improve confidence but their absence alone must not block conclusions. Missing data still must not be converted into unsupported buy/sell conclusions.",
+    "secondary_fundamental_coverage": 0.769,
+    "targets": 52
+  },
+  "quality_score": 0.838,
+  "recommended_action": "REVIEW",
+  "regime_components": {
+    "liquidity": 31.599225316731197,
+    "participation": 40.48267470158767,
+    "positioning": 64.95997720333634,
+    "stress": 68.0574993133545,
+    "trend": 23.438744915243362
+  },
+  "regime_score": 43.38,
+  "risk_flags": [
+    "THIN_LIQUIDITY",
+    "TREASURY_VOLATILITY_SHOCK"
+  ],
+  "schema_version": "1.0",
+  "top_screening": [
+    {
+      "code": "CARE",
+      "factors": {
+        "growth_score": 91.85603069349513,
+        "liquidity_score": 45.735174654752235,
+        "momentum_score": 61.09817813765183,
+        "pre_score": 66.45916722426381,
+        "quality_score": 91.57672776887956,
+        "risk_score": 91.7599365738395,
+        "total_score": 84.09366897793318,
+        "value_score": 79.59825476116224
+      },
+      "market": "US",
+      "name": "Carter Bankshares, Inc. - Common Stock",
+      "price": 27.395,
+      "rank": 1.0,
+      "ticker": "CARE"
+    },
+    {
+      "code": "575A",
+      "factors": {
+        "growth_score": 91.3951758866011,
+        "liquidity_score": 71.63814180929096,
+        "momentum_score": 79.06275413391164,
+        "pre_score": 75.5453107814665,
+        "quality_score": 73.49560642426755,
+        "risk_score": 69.44774811890345,
+        "total_score": 79.99212044241926,
+        "value_score": 84.2504332844396
+      },
+      "market": "JP",
+      "name": "MAEZAWA Holdings CO.,LTD.",
+      "price": 1928.0,
+      "rank": 1.0,
+      "ticker": "575A.T"
+    },
+    {
+      "code": "LTC",
+      "factors": {
+        "growth_score": 95.92813076323098,
+        "liquidity_score": 66.00324939073924,
+        "momentum_score": 69.68623481781377,
+        "pre_score": 74.06258937583853,
+        "quality_score": 74.00714248585155,
+        "risk_score": 89.40144430615749,
+        "total_score": 83.0572674574463,
+        "value_score": 86.0268152589661
+      },
+      "market": "US",
+      "name": "LTC Properties, Inc. Common Stock",
+      "price": 43.005,
+      "rank": 2.0,
+      "ticker": "LTC"
+    },
+    {
+      "code": "8624",
+      "factors": {
+        "growth_score": 95.23905524792573,
+        "liquidity_score": 65.58000543330617,
+        "momentum_score": 64.52290593656818,
+        "pre_score": 57.13259147350217,
+        "quality_score": 86.22577109535428,
+        "risk_score": 34.32738838626134,
+        "total_score": 74.951870463673,
+        "value_score": 78.0802899672994
+      },
+      "market": "JP",
+      "name": "Ichiyoshi Securities Co.,Ltd.",
+      "price": 1403.0,
+      "rank": 2.0,
+      "ticker": "8624.T"
+    },
+    {
+      "code": "DHT",
+      "factors": {
+        "growth_score": 95.11603001314532,
+        "liquidity_score": 82.00649878147847,
+        "momentum_score": 86.42206477732793,
+        "pre_score": 80.01522627210441,
+        "quality_score": 86.59462123785589,
+        "risk_score": 63.44405035394356,
+        "total_score": 83.03563115640348,
+        "value_score": 79.5354102984789
+      },
+      "market": "US",
+      "name": "DHT Holdings, Inc.",
+      "price": 22.475,
+      "rank": 3.0,
+      "ticker": "DHT"
+    },
+    {
+      "code": "4595",
+      "factors": {
+        "growth_score": 63.4387936132466,
+        "liquidity_score": 60.14669926650367,
+        "momentum_score": 59.38601246950393,
+        "pre_score": 64.95090869205788,
+        "quality_score": 93.4679263188752,
+        "risk_score": 81.18918528151988,
+        "total_score": 74.63412854670837,
+        "value_score": 69.97243432674671
+      },
+      "market": "JP",
+      "name": "MIZUHO MEDY CO.,LTD.",
+      "price": 1708.0,
+      "rank": 3.0,
+      "ticker": "4595.T"
+    },
+    {
+      "code": "STNG",
+      "factors": {
+        "growth_score": 90.88110765806591,
+        "liquidity_score": 75.26401299756296,
+        "momentum_score": 72.24696356275302,
+        "pre_score": 72.45748224833426,
+        "quality_score": 86.110433566659,
+        "risk_score": 71.27880864419203,
+        "total_score": 82.7171907061114,
+        "value_score": 85.93797980716681
+      },
+      "market": "US",
+      "name": "Scorpio Tankers Inc. Common Shares",
+      "price": 81.76,
+      "rank": 4.0,
+      "ticker": "STNG"
+    },
+    {
+      "code": "8704",
+      "factors": {
+        "growth_score": 93.15463923683912,
+        "liquidity_score": 60.880195599022,
+        "momentum_score": 65.60043372187585,
+        "pre_score": 55.268047545640854,
+        "quality_score": 93.88698713591788,
+        "risk_score": 27.103031890648193,
+        "total_score": 74.6188189685877,
+        "value_score": 74.44249798144716
+      },
+      "market": "JP",
+      "name": "TRADERS HOLDINGS CO.,LTD.",
+      "price": 1199.0,
+      "rank": 4.0,
+      "ticker": "8704.T"
+    },
+    {
+      "code": "6196",
+      "factors": {
+        "growth_score": 84.4970999169698,
+        "liquidity_score": 83.50991578375442,
+        "momentum_score": 87.43561940905394,
+        "pre_score": 81.58005848358067,
+        "quality_score": 93.94207923997475,
+        "risk_score": 66.36879788234057,
+        "total_score": 73.80561771699372,
+        "value_score": 41.40006131958757
+      },
+      "market": "JP",
+      "name": "Strike Group Co.,Ltd.",
+      "price": 1822.0,
+      "rank": 5.0,
+      "ticker": "6196.T"
+    },
+    {
+      "code": "8622",
+      "factors": {
+        "growth_score": 88.03051209911057,
+        "liquidity_score": 64.08584623743549,
+        "momentum_score": 53.76795879642179,
+        "pre_score": 55.10748100481726,
+        "quality_score": 79.3010304598338,
+        "risk_score": 52.935315165395444,
+        "total_score": 72.95553055585886,
+        "value_score": 78.07471770722283
+      },
+      "market": "JP",
+      "name": "Mito Securities Co.,Ltd.",
+      "price": 739.0,
+      "rank": 6.0,
+      "ticker": "8622.T"
+    }
+  ]
+}

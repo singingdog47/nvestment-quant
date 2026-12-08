@@ -1,9 +1,9 @@
 {
   "change_gate": {
     "basis": "benchmark_relative_observations",
-    "benchmark_relative_observations": 1385,
+    "benchmark_relative_observations": 1395,
     "eligible_for_model_change_review": true,
-    "matured_observations": 1385,
+    "matured_observations": 1395,
     "minimum_required": 60,
     "rule": "Even when eligible, factor weights must not change automatically; require explicit human review, robustness checks, and a version bump."
   },
@@ -12,7 +12,7 @@
       "dimension": "action",
       "message": "Benchmark-relative performance is historically weak; review assumptions before increasing its influence.",
       "metric": "excess_return",
-      "n": 666,
+      "n": 671,
       "segment": "REVIEW|1w",
       "severity": "WATCH"
     },
@@ -28,7 +28,7 @@
       "dimension": "regime",
       "message": "Benchmark-relative performance is historically weak; review assumptions before increasing its influence.",
       "metric": "excess_return",
-      "n": 69,
+      "n": 74,
       "segment": "DEFENSIVE|1w",
       "severity": "WATCH"
     },
@@ -52,7 +52,7 @@
       "dimension": "rank_bucket",
       "message": "Benchmark-relative performance is historically weak; review assumptions before increasing its influence.",
       "metric": "excess_return",
-      "n": 138,
+      "n": 139,
       "segment": "top1|1w",
       "severity": "WATCH"
     },
@@ -60,7 +60,7 @@
       "dimension": "rank_bucket",
       "message": "Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.",
       "metric": "excess_return",
-      "n": 43,
+      "n": 45,
       "segment": "top10|3m",
       "severity": "INFO"
     },
@@ -76,19 +76,19 @@
       "dimension": "rank_bucket",
       "message": "Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.",
       "metric": "excess_return",
-      "n": 266,
+      "n": 268,
       "segment": "top3|1w",
       "severity": "INFO"
     }
   ],
-  "generated_at": "2026-12-07T20:49:50+00:00",
+  "generated_at": "2026-12-08T19:34:48+00:00",
   "known_limits": [
     "Benchmark assignment is deterministic: Japanese equities use 1306.T (TOPIX-linked ETF proxy); explicit US markets use SPY (S&P 500 ETF proxy). Unknown markets are left without a benchmark rather than inferred.",
     "Pre-v2.1 outcome rows may have blank benchmark fields and are excluded from benchmark-relative findings until new relative observations mature.",
     "Small samples can create false patterns; segment findings are suppressed below the minimum benchmark-relative sample threshold.",
     "The engine proposes review targets only and never changes weights or places orders automatically."
   ],
-  "rows": 1385,
+  "rows": 1395,
   "segments": {
     "action": {
       "REVIEW|1m": {
@@ -105,27 +105,27 @@
       },
       "REVIEW|1w": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 666,
-        "mean_excess_return": -0.0039024327646110905,
-        "mean_max_down": -0.025892541853975944,
-        "mean_return": -0.003207407661979338,
-        "median_excess_return": -0.004658640085832277,
+        "benchmark_n": 671,
+        "mean_excess_return": -0.0037452300053795323,
+        "mean_max_down": -0.025913276313026586,
+        "mean_return": -0.0032123082144324745,
+        "median_excess_return": -0.00465546725118815,
         "median_return": -0.001996007984031989,
-        "n": 666,
-        "outperform_rate": 0.44294294294294295,
-        "win_rate": 0.47147147147147145
+        "n": 671,
+        "outperform_rate": 0.44411326378539495,
+        "win_rate": 0.47242921013412814
       },
       "REVIEW|3m": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 76,
-        "mean_excess_return": 0.031607554599609726,
-        "mean_max_down": -0.12211570390777579,
-        "mean_return": -0.014799711675153534,
-        "median_excess_return": -0.01552402922653151,
+        "benchmark_n": 81,
+        "mean_excess_return": 0.03361011533157429,
+        "mean_max_down": -0.12075160844146547,
+        "mean_return": -0.012934505611230012,
+        "median_excess_return": -0.009415739858514738,
         "median_return": -0.059458188868451334,
-        "n": 76,
-        "outperform_rate": 0.47368421052631576,
-        "win_rate": 0.42105263157894735
+        "n": 81,
+        "outperform_rate": 0.48148148148148145,
+        "win_rate": 0.41975308641975306
       },
       "WAIT_DATA_QUALITY|1m": {
         "benchmark_coverage": 1.0,
@@ -179,27 +179,27 @@
       },
       "1w": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 678,
-        "mean_excess_return": -0.003483756131987402,
-        "mean_max_down": -0.02549436689100715,
-        "mean_return": -0.0024342982124814574,
-        "median_excess_return": -0.004086462969392468,
+        "benchmark_n": 683,
+        "mean_excess_return": -0.0033323803365536433,
+        "mean_max_down": -0.025517651952263118,
+        "mean_return": -0.002444772323672591,
+        "median_excess_return": -0.003948609585398777,
         "median_return": -0.001615508885298822,
-        "n": 678,
-        "outperform_rate": 0.4528023598820059,
-        "win_rate": 0.4808259587020649
+        "n": 683,
+        "outperform_rate": 0.4538799414348463,
+        "win_rate": 0.4816983894582723
       },
       "3m": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 94,
-        "mean_excess_return": 0.015918606693002237,
-        "mean_max_down": -0.1318670003059846,
-        "mean_return": -0.031155430103614903,
-        "median_excess_return": -0.01552402922653151,
+        "benchmark_n": 99,
+        "mean_excess_return": 0.018349436580094833,
+        "mean_max_down": -0.130258432480104,
+        "mean_return": -0.02880330602967438,
+        "median_excess_return": -0.009415739858514738,
         "median_return": -0.059458188868451334,
-        "n": 94,
-        "outperform_rate": 0.4787234042553192,
-        "win_rate": 0.43617021276595747
+        "n": 99,
+        "outperform_rate": 0.48484848484848486,
+        "win_rate": 0.43434343434343436
       }
     },
     "model_version": {
@@ -217,27 +217,27 @@
       },
       "1.7.0|1w": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 678,
-        "mean_excess_return": -0.003483756131987402,
-        "mean_max_down": -0.02549436689100715,
-        "mean_return": -0.0024342982124814574,
-        "median_excess_return": -0.004086462969392468,
+        "benchmark_n": 683,
+        "mean_excess_return": -0.0033323803365536433,
+        "mean_max_down": -0.025517651952263118,
+        "mean_return": -0.002444772323672591,
+        "median_excess_return": -0.003948609585398777,
         "median_return": -0.001615508885298822,
-        "n": 678,
-        "outperform_rate": 0.4528023598820059,
-        "win_rate": 0.4808259587020649
+        "n": 683,
+        "outperform_rate": 0.4538799414348463,
+        "win_rate": 0.4816983894582723
       },
       "1.7.0|3m": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 94,
-        "mean_excess_return": 0.015918606693002237,
-        "mean_max_down": -0.1318670003059846,
-        "mean_return": -0.031155430103614903,
-        "median_excess_return": -0.01552402922653151,
+        "benchmark_n": 99,
+        "mean_excess_return": 0.018349436580094833,
+        "mean_max_down": -0.130258432480104,
+        "mean_return": -0.02880330602967438,
+        "median_excess_return": -0.009415739858514738,
         "median_return": -0.059458188868451334,
-        "n": 94,
-        "outperform_rate": 0.4787234042553192,
-        "win_rate": 0.43617021276595747
+        "n": 99,
+        "outperform_rate": 0.48484848484848486,
+        "win_rate": 0.43434343434343436
       }
     },
     "rank_bucket": {
@@ -255,27 +255,27 @@
       },
       "top10|1w": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 274,
-        "mean_excess_return": -0.004250095697640583,
-        "mean_max_down": -0.028288260397178435,
-        "mean_return": -0.0031949108614484994,
+        "benchmark_n": 276,
+        "mean_excess_return": -0.004171392042534455,
+        "mean_max_down": -0.028286438817370228,
+        "mean_return": -0.0032766602491456956,
         "median_excess_return": -0.0030610022896461753,
         "median_return": -0.0031972862516388423,
-        "n": 274,
-        "outperform_rate": 0.4562043795620438,
-        "win_rate": 0.4416058394160584
+        "n": 276,
+        "outperform_rate": 0.45652173913043476,
+        "win_rate": 0.4420289855072464
       },
       "top10|3m": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 43,
-        "mean_excess_return": 0.048150344376873544,
-        "mean_max_down": -0.11350676609133918,
-        "mean_return": 0.00046121843413842644,
+        "benchmark_n": 45,
+        "mean_excess_return": 0.05424753087151766,
+        "mean_max_down": -0.10940201679140084,
+        "mean_return": 0.006516130124982913,
         "median_excess_return": 0.06770030537736738,
         "median_return": 0.014972753755018386,
-        "n": 43,
-        "outperform_rate": 0.6744186046511628,
-        "win_rate": 0.5813953488372093
+        "n": 45,
+        "outperform_rate": 0.6888888888888889,
+        "win_rate": 0.5777777777777777
       },
       "top1|1m": {
         "benchmark_coverage": 1.0,
@@ -291,25 +291,25 @@
       },
       "top1|1w": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 138,
-        "mean_excess_return": -0.013597032476949152,
-        "mean_max_down": -0.026728808750938467,
-        "mean_return": -0.012550101011508755,
+        "benchmark_n": 139,
+        "mean_excess_return": -0.013628333361334287,
+        "mean_max_down": -0.026817006991831923,
+        "mean_return": -0.012740304344052784,
         "median_excess_return": -0.016070752398837262,
-        "median_return": -0.013826850921586142,
-        "n": 138,
-        "outperform_rate": 0.2391304347826087,
-        "win_rate": 0.34057971014492755
+        "median_return": -0.01430065735336783,
+        "n": 139,
+        "outperform_rate": 0.23741007194244604,
+        "win_rate": 0.3381294964028777
       },
       "top1|3m": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 17,
-        "mean_excess_return": -0.06596003860544894,
-        "mean_max_down": -0.12280284904382338,
-        "mean_return": -0.11251819823872991,
-        "median_excess_return": -0.03753707064508982,
-        "median_return": -0.09618540841014689,
-        "n": 17,
+        "benchmark_n": 18,
+        "mean_excess_return": -0.0665726751064366,
+        "mean_max_down": -0.12295905980617333,
+        "mean_return": -0.11324577849025172,
+        "median_excess_return": -0.03779609308569859,
+        "median_return": -0.09772967556035589,
+        "n": 18,
         "outperform_rate": 0.0,
         "win_rate": 0.0
       },
@@ -327,27 +327,27 @@
       },
       "top3|1w": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 266,
-        "mean_excess_return": 0.0025523685920490376,
-        "mean_max_down": -0.02197602178814454,
-        "mean_return": 0.003597238073543868,
-        "median_excess_return": 0.004276444045275496,
-        "median_return": 0.00782511043083034,
-        "n": 266,
-        "outperform_rate": 0.5601503759398496,
-        "win_rate": 0.5939849624060151
+        "benchmark_n": 268,
+        "mean_excess_return": 0.0028717416832046145,
+        "mean_max_down": -0.02199229551468988,
+        "mean_return": 0.0037517949086536173,
+        "median_excess_return": 0.004698950837887184,
+        "median_return": 0.007985126522038088,
+        "n": 268,
+        "outperform_rate": 0.5634328358208955,
+        "win_rate": 0.5970149253731343
       },
       "top3|3m": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 34,
-        "mean_excess_return": 0.01609426109497882,
-        "mean_max_down": -0.159619372149705,
-        "mean_return": -0.030459807422039555,
+        "benchmark_n": 36,
+        "mean_excess_return": 0.015937874559082015,
+        "mean_max_down": -0.1599786384279483,
+        "mean_return": -0.030731364992707323,
         "median_excess_return": -0.0508837306644227,
         "median_return": -0.10965046670730527,
-        "n": 34,
-        "outperform_rate": 0.47058823529411764,
-        "win_rate": 0.47058823529411764
+        "n": 36,
+        "outperform_rate": 0.4722222222222222,
+        "win_rate": 0.4722222222222222
       }
     },
     "regime": {
@@ -377,15 +377,15 @@
       },
       "CONSTRUCTIVE|3m": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 94,
-        "mean_excess_return": 0.015918606693002237,
-        "mean_max_down": -0.1318670003059846,
-        "mean_return": -0.031155430103614903,
-        "median_excess_return": -0.01552402922653151,
+        "benchmark_n": 99,
+        "mean_excess_return": 0.018349436580094833,
+        "mean_max_down": -0.130258432480104,
+        "mean_return": -0.02880330602967438,
+        "median_excess_return": -0.009415739858514738,
         "median_return": -0.059458188868451334,
-        "n": 94,
-        "outperform_rate": 0.4787234042553192,
-        "win_rate": 0.43617021276595747
+        "n": 99,
+        "outperform_rate": 0.48484848484848486,
+        "win_rate": 0.43434343434343436
       },
       "DEFENSIVE|1m": {
         "benchmark_coverage": 1.0,
@@ -401,15 +401,15 @@
       },
       "DEFENSIVE|1w": {
         "benchmark_coverage": 1.0,
-        "benchmark_n": 69,
-        "mean_excess_return": -0.00482839937211071,
-        "mean_max_down": -0.016696529318112035,
-        "mean_return": 0.005778670104968942,
-        "median_excess_return": -0.005781026375085818,
-        "median_return": 0.007738280372597828,
-        "n": 69,
-        "outperform_rate": 0.391304347826087,
-        "win_rate": 0.5652173913043478
+        "benchmark_n": 74,
+        "mean_excess_return": -0.0033403874196529554,
+        "mean_max_down": -0.017505892624899873,
+        "mean_return": 0.005127066597796023,
+        "median_excess_return": -0.005423117072131556,
+        "median_return": 0.008104035725542302,
+        "n": 74,
+        "outperform_rate": 0.40540540540540543,
+        "win_rate": 0.5675675675675675
       },
       "NEUTRAL|1m": {
         "benchmark_coverage": 1.0,

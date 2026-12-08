@@ -1,6 +1,6 @@
 # Investment Quant Validation Report v2.1
 
-Generated: 2026-12-07T20:49:50+00:00
+Generated: 2026-12-08T19:34:48+00:00
 
 This report evaluates recorded decisions ex post. It is diagnostic evidence, not a trading instruction.
 Benchmark-relative metrics are preferred for judging signal quality; missing benchmark data is not imputed.
@@ -9,9 +9,9 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 
 | Horizon | N | Avg return | Win rate | Benchmark N | Avg excess return | Outperform rate |
 |---|---:|---:|---:|---:|---:|---:|
-| 1w | 678 | -0.24% | 48.08% | 678 | -0.35% | 45.28% |
+| 1w | 683 | -0.24% | 48.17% | 683 | -0.33% | 45.39% |
 | 1m | 613 | -2.23% | 31.81% | 613 | -0.47% | 45.35% |
-| 3m | 94 | -3.12% | 43.62% | 94 | 1.59% | 47.87% |
+| 3m | 99 | -2.88% | 43.43% | 99 | 1.83% | 48.48% |
 
 ## Outcome by market regime
 
@@ -19,9 +19,9 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 |---|---|---:|---:|---:|---:|---:|
 | CONSTRUCTIVE | 1m | 442 | -2.00% | 442 | -0.87% | 42.99% |
 | CONSTRUCTIVE | 1w | 434 | 0.14% | 434 | -0.12% | 47.93% |
-| CONSTRUCTIVE | 3m | 94 | -3.12% | 94 | 1.59% | 47.87% |
+| CONSTRUCTIVE | 3m | 99 | -2.88% | 99 | 1.83% | 48.48% |
 | DEFENSIVE | 1m | 4 | -3.83% | 4 | 0.41% | 50.00% |
-| DEFENSIVE | 1w | 69 | 0.58% | 69 | -0.48% | 39.13% |
+| DEFENSIVE | 1w | 74 | 0.51% | 74 | -0.33% | 40.54% |
 | NEUTRAL | 1m | 157 | -2.89% | 157 | 0.64% | 50.32% |
 | NEUTRAL | 1w | 170 | -1.69% | 170 | -1.00% | 40.00% |
 | RISK_ON | 1m | 10 | -1.42% | 10 | -0.27% | 70.00% |
@@ -32,8 +32,8 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 | Action | Horizon | N | Avg return | Benchmark N | Avg excess | Outperform |
 |---|---|---:|---:|---:|---:|---:|
 | REVIEW | 1m | 583 | -2.28% | 583 | -0.40% | 45.11% |
-| REVIEW | 1w | 666 | -0.32% | 666 | -0.39% | 44.29% |
-| REVIEW | 3m | 76 | -1.48% | 76 | 3.16% | 47.37% |
+| REVIEW | 1w | 671 | -0.32% | 671 | -0.37% | 44.41% |
+| REVIEW | 3m | 81 | -1.29% | 81 | 3.36% | 48.15% |
 | WAIT_DATA_QUALITY | 1m | 30 | -1.31% | 30 | -1.81% | 50.00% |
 | WAIT_DATA_QUALITY | 1w | 12 | 4.05% | 12 | 1.98% | 100.00% |
 | WAIT_DATA_QUALITY | 3m | 18 | -10.02% | 18 | -5.03% | 50.00% |

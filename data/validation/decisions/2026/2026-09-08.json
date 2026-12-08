@@ -293,6 +293,81 @@
           "symbol": "6750.T"
         }
       ]
+    },
+    "3m": {
+      "average_benchmark_return": -0.04863241189702812,
+      "average_excess_return": 0.06404903845743563,
+      "average_return": 0.01541662656040752,
+      "benchmark_coverage_n": 5,
+      "evaluated_at": "2026-12-08T19:34:40+00:00",
+      "n": 5,
+      "symbols": [
+        {
+          "benchmark_return": -0.04862714714289573,
+          "benchmark_symbol": "SPY",
+          "end_price": 27.360000610351562,
+          "evaluated_price_date": "2026-12-08",
+          "excess_return": -0.07698749562322671,
+          "max_down": -0.12561464276612244,
+          "max_up": 0.006369481107310726,
+          "rank": 1.0,
+          "return": -0.12561464276612244,
+          "start_price": 31.290552139282227,
+          "symbol": "CARE"
+        },
+        {
+          "benchmark_return": -0.04862714714289573,
+          "benchmark_symbol": "SPY",
+          "end_price": 24.6299991607666,
+          "evaluated_price_date": "2026-12-08",
+          "excess_return": -0.11677578473732031,
+          "max_down": -0.28095209842149815,
+          "max_up": 0.0,
+          "rank": 2.0,
+          "return": -0.16540293188021604,
+          "start_price": 29.511245727539062,
+          "symbol": "MRP"
+        },
+        {
+          "benchmark_return": -0.04862714714289573,
+          "benchmark_symbol": "SPY",
+          "end_price": 109.0,
+          "evaluated_price_date": "2026-12-08",
+          "excess_return": 0.14333439163499306,
+          "max_down": -0.05122023189466973,
+          "max_up": 0.2557999527846446,
+          "rank": 3.0,
+          "return": 0.09470724449209733,
+          "start_price": 99.56999969482422,
+          "symbol": "INSW"
+        },
+        {
+          "benchmark_return": -0.04864030902822669,
+          "benchmark_symbol": "SPY",
+          "end_price": 86.34500122070312,
+          "evaluated_price_date": "2026-12-08",
+          "excess_return": 0.36433358566995844,
+          "max_down": 0.0,
+          "max_up": 0.4180270504223389,
+          "rank": 4.0,
+          "return": 0.31569327664173175,
+          "start_price": 65.62699890136719,
+          "symbol": "ECO"
+        },
+        {
+          "benchmark_return": -0.04864030902822669,
+          "benchmark_symbol": "SPY",
+          "end_price": 32.650001525878906,
+          "evaluated_price_date": "2026-12-08",
+          "excess_return": 0.0063404953427737,
+          "max_down": -0.04229981368545299,
+          "max_up": 0.09057554534013912,
+          "rank": 8.0,
+          "return": -0.04229981368545299,
+          "start_price": 34.09209060668945,
+          "symbol": "NWFL"
+        }
+      ]
     }
   },
   "policy_guardrails": {
