@@ -1,10 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-08T02:18:03.308062+00:00",
-  "risk_level": "DEFENSIVE",
-  "market_decision": "RISK_REDUCTION_REVIEW",
+  "generated_at_utc": "2026-12-08T04:31:28.295035+00:00",
+  "risk_level": "CAUTION",
+  "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [
-    "日経円建て先物(CME)が-3%以下",
     "日経円建て先物(CME)が-1.5%以下",
     "NASDAQが-2%以下",
     "S&P500が-1.5%以下",
@@ -22,11 +21,11 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-08T02:07:37+00:00",
-      "age_minutes": 10.4,
-      "price": 59265.0,
+      "as_of_utc": "2026-12-08T04:21:24+00:00",
+      "age_minutes": 10.1,
+      "price": 59670.0,
       "previous_close": 61150.0,
-      "change_pct": -3.083
+      "change_pct": -2.42
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -34,7 +33,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-07T22:15:59+00:00",
-      "age_minutes": 242.1,
+      "age_minutes": 375.5,
       "price": 23826.035,
       "previous_close": 24479.21,
       "change_pct": -2.668
@@ -44,8 +43,8 @@
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-07T21:37:39+00:00",
-      "age_minutes": 280.4,
+      "as_of_utc": "2026-12-07T21:00:00+00:00",
+      "age_minutes": 451.5,
       "price": 7222.54,
       "previous_close": 7344.73,
       "change_pct": -1.664
@@ -56,16 +55,15 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-07T21:15:01+00:00",
-      "age_minutes": 303.0,
+      "age_minutes": 436.5,
       "price": 23.26,
       "previous_close": 19.26,
       "change_pct": 20.768
     }
   },
   "recommended_actions": [
-    "新規買い原則停止",
-    "未約定買い注文を再評価",
-    "保有銘柄の撤退条件と売却数量を決定"
+    "新規買いは期待値とリスクを再検討",
+    "保有銘柄の損失制限条件を点検"
   ],
   "execution": "ADVISORY_ONLY",
   "private_portfolio_used": false,
