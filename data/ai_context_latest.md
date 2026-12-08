@@ -6,12 +6,12 @@ Generated quality score: **0.838** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-07T20:48:34+00:00",
-  "generated_at_utc": "2026-12-07T20:48:34+00:00",
+  "generated_at": "2026-12-08T07:44:33+00:00",
+  "generated_at_utc": "2026-12-08T07:44:33+00:00",
   "date_jst": "2026-12-08",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 43.32,
+  "regime_score": 44.98,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -30,28 +30,28 @@ Generated quality score: **0.838** / actionable=True
     "TREASURY_VOLATILITY_SHOCK"
   ],
   "components": {
-    "trend": 22.07541929863508,
-    "stress": 66.43249965667725,
+    "trend": 20.817966765547233,
+    "stress": 67.22249982833863,
     "participation": 40.31622842580794,
-    "liquidity": 36.85407412757252,
+    "liquidity": 49.15427691237554,
     "positioning": 64.95997720333634
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 23.520000457763672,
+    "vix": 23.260000228881836,
     "hy_oas": 3.55,
     "ig_oas": 0.94,
-    "treasury_volatility_proxy": 107.467,
-    "treasury_volatility_percentile_rank": 0.9881,
-    "treasury_volatility_stress_score": 25.89,
-    "treasury_volatility_as_of_date": "2026-12-03",
+    "treasury_volatility_proxy": 103.74,
+    "treasury_volatility_percentile_rank": 0.9563,
+    "treasury_volatility_stress_score": 28.27,
+    "treasury_volatility_as_of_date": "2026-12-07",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9514,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-07T20:48:32.334497+00:00",
     "nfci": -0.407,
-    "volume_ratio20_mean": 0.6001268531893129,
+    "volume_ratio20_mean": 0.9076319228093885,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -71,8 +71,8 @@ Generated quality score: **0.838** / actionable=True
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-07",
-    "jpx_official_turnover_million_jpy": 8646935.0,
+    "jpx_official_turnover_date": "2026-12-08",
+    "jpx_official_turnover_million_jpy": 8365336.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -94,7 +94,7 @@ Generated quality score: **0.838** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 59944.73046875,
+        "spot": 60012.328125,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -150,7 +150,7 @@ Generated quality score: **0.838** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-07T20:49:40+00:00",
+  "generated_at": "2026-12-08T07:45:36+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -194,8 +194,8 @@ Generated quality score: **0.838** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=5 / tier=primary
-- SEC: partial / records=42 / tier=primary / RCBC:CIK missing
+- EDINET: ok / records=4 / tier=primary
+- SEC: partial / records=41 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
 - NewsRSS: ok / records=56 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
@@ -272,11 +272,10 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
+- [CRITICAL] 4063 信越化学工業 | Fri, 30 Oct 2026 | guidance | 信越化学工業(4063) 電子材料部門の想定以上の好調を受け、業績予想を上方修正 - QUICK Money World | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtU0QtZkNiejUtR1BiQTdQZHYtUzAtMlRJcEZ0dXpTQnZxV0dlX2w1VFo2QmZjd2tlSkJ5d3lDal8wekM1UE1lTjg3b0hKQlJYUjRVbldn?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
 - [CRITICAL] 4063 信越化学工業 | Sun, 06 Dec 2026 | mna | 信越化学工業のM&A買収・再編史 米シンテック拡張と半導体材料・機能性化学と資本提携の推移 - RAXUS INC. | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMifkFVX3lxTE9qNnNDVHpRU2llN3dJTUNoTGF5bW1LWExrbGUtM2w3MDc4VjF0WU1uX2kzZTNxdUw4aEZYVlVzR2o0MGE0Rkw4NW0wS2xQWG1oRC1ORXVjR3dCbW8wQkNlSXBBR1p1eWZ2cC1RWTNlVlRFTUdBeFRQdVFxVTVqZw?oc=5
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Sun, 06 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
-- [CRITICAL] 8766 東京海上ホールディングス | Thu, 19 Nov 2026 | earnings | 東京海上ホールディングス[8766]：2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結） 2026年11月19日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE9EV1lDUFpCdGFubG91WmdkTF9KODJINjhJYmJsVEZUcVNfMzhlQ19CX21nd0Rvdi1FR19adGdPZTZOXzVxTkdQQjh0Z0d5eVh5cmlCWUVrRl9nNUFrUThvbXhRQkwtZGw2Nmc?oc=5
-- [HIGH] INSW International Seaways, Inc. Common Stock  | 2026-10-23 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1679049/000110465926118505/tm2628139d1_8k.htm
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-10-27 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526432747/ck0002017206-20261026.htm
 - [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-10-29 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000090/care-20261028.htm
 - [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-10-29 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000089/care-20261029.htm
@@ -317,11 +316,12 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008240/p15165454_6-k.htm
 - [HIGH] CMBT CMB.TECH NV Ordinary Shares | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_6-k.htm
 - [HIGH] SBLK Star Bulk Carriers Corp. - Common Shares | 2026-11-30 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1386716/000095015726001298/form6-k.htm
-- [HIGH] 5032 ANYCOLOR | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL3W
-- [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-01 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZL6Z
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-01 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008317/p15170042_6-k.htm
 - [HIGH] 8622 水戸証券 | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLUY
 - [HIGH] 4063 信越化学工業 | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLYU
+- [HIGH] 9433 KDDI | 2026-12-04 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZLGK
+- [HIGH] 2802 味の素 | 2026-12-08 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZMB8
+- [HIGH] 8766 東京海上ホールディングス | Fri, 27 Nov 2026 | regulatory | 東京海上グループ3社、委託先から情報漏えい - ニッキンONLINE | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiVkFVX3lxTE95U1VwTlh2WmN4MWZRanJ0dXF6Q2dNNEpWTkNSOFZ2N3F1WndWeFdqUFJ6ZGZNck9NdkRIY1VYQ0JQcVdLcmRrWTk1WXRuQjhtemJBN3BR?oc=5
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.

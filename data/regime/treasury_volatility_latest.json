@@ -2,8 +2,8 @@
   "name": "UST_YIELD_VOLATILITY_PROXY",
   "label": "Treasury Volatility Proxy (not ICE MOVE)",
   "method_version": "1.0.0",
-  "generated_at_utc": "2026-12-07T20:49:11+00:00",
-  "as_of_date": "2026-12-03",
+  "generated_at_utc": "2026-12-08T07:45:10+00:00",
+  "as_of_date": "2026-12-07",
   "data_status": "ok",
   "source": "U.S. Department of the Treasury",
   "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
@@ -11,22 +11,22 @@
   "method": "RMS of annualized 20-observation realized volatility of daily 2Y/5Y/10Y/30Y Treasury yield changes (basis points)",
   "window_observations": 20,
   "percentile_lookback_observations": 252,
-  "curve_realized_vol_20d_bps_ann": 107.467,
+  "curve_realized_vol_20d_bps_ann": 103.74,
   "tenor_realized_vol_20d_bps_ann": {
-    "2Y": 117.996,
-    "5Y": 121.978,
-    "10Y": 102.656,
-    "30Y": 82.807
+    "2Y": 110.616,
+    "5Y": 116.98,
+    "10Y": 101.486,
+    "30Y": 82.631
   },
-  "latest_curve_move_bps_rms": 0.707,
+  "latest_curve_move_bps_rms": 0.5,
   "five_observation_yield_change_bps": {
-    "2Y": 25.0,
-    "5Y": 27.0,
-    "10Y": 23.0,
-    "30Y": 18.0
+    "2Y": 5.0,
+    "5Y": 8.0,
+    "10Y": 8.0,
+    "30Y": 6.0
   },
-  "percentile_rank": 0.9881,
-  "stress_score": 25.89,
+  "percentile_rank": 0.9563,
+  "stress_score": 28.27,
   "interpretation": "Higher percentile means Treasury yields are moving more violently versus their own recent history; stress_score is calm=100, stressed=0.",
   "limitations": [
     "This is not ICE BofA MOVE and is not option-implied volatility.",
