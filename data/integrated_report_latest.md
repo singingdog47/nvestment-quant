@@ -1,6 +1,6 @@
 # Investment Quant Daily Integrated Report v2.13
 
-Generated (UTC): 2026-12-08T19:35:47+00:00
+Generated (UTC): 2026-12-09T22:33:00+00:00
 
 ## 1. 結論 / 今日の優先アクション
 - **RISK REVIEW BEFORE NEW ACTION**
@@ -11,27 +11,27 @@ Generated (UTC): 2026-12-08T19:35:47+00:00
 
 ## 2. 市場レジーム
 - Regime: **NEUTRAL**
-- Score: 43.38
-- Confidence: 1.0
+- Score: 42.25
+- Confidence: 0.873
 - Data status: ok
-- Actionability reasons: none
-- VIX: 21.540000915527344
-- Treasury realized-vol proxy (not ICE MOVE): 103.74 bps annualized; percentile=0.9563
-- Flags: THIN_LIQUIDITY, TREASURY_VOLATILITY_SHOCK
+- Actionability reasons: core_credit_or_financial_conditions_missing
+- VIX: 20.729999542236328
+- Treasury realized-vol proxy (not ICE MOVE): 106.951 bps annualized; percentile=0.9762
+- Flags: TREASURY_VOLATILITY_SHOCK
 
 ## 3. 個別銘柄の需給コンテキスト
 - Data status: partial
 - Scope: public watchlist plus screening leaders; private portfolio excluded
-- Coverage: free-float=76.9%, short-interest=28.8%, current/average volume=76.9%
+- Coverage: free-float=76.9%, short-interest=30.8%, current/average volume=76.9%
 - 用途は監視・執行注意・退出流動性の確認に限定し、銘柄順位・ファンダメンタルズ評価・投資仮説は変更しません。
 - [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING
-- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING
 - [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING
+- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING
 - [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: SHORT_CROWDING
 - [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING
+- [US] Radian Group Inc. Common Stock: SHORT_CROWDING
 - [JP] コーエーテクモホールディングス: TIGHT_FLOAT
-- [US] Scorpio Tankers Inc. Common Shares: HIGH_FLOAT_TURNOVER
-- [JP] MIZUHO MEDY CO.,LTD.: VOLUME_EXPANSION
+- [JP] NEC: VOLUME_EXPANSION|PRICE_UP_ON_VOLUME_EXPANSION
 
 ## 3a. 短中長期の需給仮説（研究用）
 - short / 1-2 weeks: TWO_WAY_WITH_RATES_VOLATILITY_RISK; 仮説=Volume-supported directional continuation is plausible for individually flagged watchlist names; cross-market risk can override.; 反証=A contrary relative return at the predetermined endpoint or worsening rates/credit stress.; 方針=Existing orders unchanged. New purchase only after liquidity, risk and human review.
@@ -42,47 +42,47 @@ Generated (UTC): 2026-12-08T19:35:47+00:00
 
 ## 4. 例外検知 / アラート
 - Highest severity: **WARNING**
-- Counts: {'INFO': 0, 'WATCH': 18, 'WARNING': 5, 'CRITICAL': 0}
+- Counts: {'INFO': 0, 'WATCH': 20, 'WARNING': 14, 'CRITICAL': 0}
+- [WARNING] COMPANY_EVENT / SEC 10-Q filing
+- [WARNING] COMPANY_EVENT / SEC 10-Q filing
+- [WARNING] COMPANY_EVENT / SEC 8-K filing
+- [WARNING] COMPANY_EVENT / SEC 8-K filing
 - [WARNING] COMPANY_EVENT / SEC 6-K filing
-- [WARNING] COMPANY_EVENT / SEC 6-K filing
-- [WARNING] COMPANY_EVENT / SEC 6-K filing
-- [WARNING] LIQUIDITY / Thin liquidity flag active
-- [WARNING] VOLATILITY / Treasury yield volatility is unusually high
-- [WATCH] COMPANY_EVENT / FOOD ＆ LIFE COMPANIES ‘うまいすし’ と ‘笑顔’ を世界へ【IR広告】 - トウシル
-- [WATCH] COMPANY_EVENT / KDDI Open Innovation Fund V、エンタープライズ向け生成AIプラットフォームを開発・提供するカサナレに出資 | 2026年 | News - KDDI
-- [WATCH] COMPANY_EVENT / 【アナリスト予想】ＫＤＤＩ、27年3月期経常予想。対前週0.8%下降。(アイフィス株予報) - Yahoo!ファイナンス
+- [WARNING] COMPANY_EVENT / SEC 8-K filing
+- [WARNING] COMPANY_EVENT / SEC 8-K filing
+- [WARNING] COMPANY_EVENT / SEC 8-K filing
 
 ## 5. スクリーニング上位候補
 
 ### 日本株（市場内順位）
-- 1. MAEZAWA Holdings CO.,LTD. 575A.T | market_rank=1.0 | raw=79.99212044241926 | cross_pct=100.0
-- 2. Ichiyoshi Securities Co.,Ltd. 8624.T | market_rank=2.0 | raw=74.951870463673 | cross_pct=99.95019920318725
-- 3. MIZUHO MEDY CO.,LTD. 4595.T | market_rank=3.0 | raw=74.63412854670837 | cross_pct=99.9003984063745
-- 4. TRADERS HOLDINGS CO.,LTD. 8704.T | market_rank=4.0 | raw=74.6188189685877 | cross_pct=99.85059760956176
-- 5. Strike Group Co.,Ltd. 6196.T | market_rank=5.0 | raw=73.80561771699372 | cross_pct=99.800796812749
+- 1. MAEZAWA Holdings CO.,LTD. 575A.T | market_rank=1.0 | raw=79.59329536711044 | cross_pct=100.0
+- 2. MIZUHO MEDY CO.,LTD. 4595.T | market_rank=2.0 | raw=75.09002108518432 | cross_pct=99.95022399203583
+- 3. Ichiyoshi Securities Co.,Ltd. 8624.T | market_rank=3.0 | raw=74.52105846518052 | cross_pct=99.90044798407168
+- 4. Strike Group Co.,Ltd. 6196.T | market_rank=4.0 | raw=74.27278783059153 | cross_pct=99.85067197610752
+- 5. TRADERS HOLDINGS CO.,LTD. 8704.T | market_rank=5.0 | raw=73.17166794811124 | cross_pct=99.80089596814335
 
 ### 米国株（市場内順位）
-- 1. Carter Bankshares, Inc. - Common Stock CARE | market_rank=1.0 | raw=84.09366897793318 | cross_pct=100.0
-- 2. LTC Properties, Inc. Common Stock LTC | market_rank=2.0 | raw=83.0572674574463 | cross_pct=99.96911673872762
-- 3. DHT Holdings, Inc. DHT | market_rank=3.0 | raw=83.03563115640348 | cross_pct=99.93823347745521
-- 4. Scorpio Tankers Inc. Common Shares STNG | market_rank=4.0 | raw=82.7171907061114 | cross_pct=99.90735021618283
-- 5. Tsakos Energy Navigation Ltd Common Shares TEN | market_rank=7.0 | raw=81.70885062406673 | cross_pct=99.81470043236565
+- 1. Carter Bankshares, Inc. - Common Stock CARE | market_rank=1.0 | raw=83.75459193191556 | cross_pct=100.0
+- 2. Scorpio Tankers Inc. Common Shares STNG | market_rank=2.0 | raw=83.12430078135708 | cross_pct=99.96918335901387
+- 3. DHT Holdings, Inc. DHT | market_rank=3.0 | raw=83.01285060822619 | cross_pct=99.93836671802774
+- 4. LTC Properties, Inc. Common Stock LTC | market_rank=4.0 | raw=82.8751094609399 | cross_pct=99.9075500770416
+- 5. Tsakos Energy Navigation Ltd Common Shares TEN | market_rank=7.0 | raw=81.42989516077463 | cross_pct=99.8151001540832
 
 ### 市場横断リサーチ候補（市場内パーセンタイル比較）
-- 1. [US] Carter Bankshares, Inc. - Common Stock | cross_pct=100.0 | raw=84.09366897793318
-- 2. [JP] MAEZAWA Holdings CO.,LTD. | cross_pct=100.0 | raw=79.99212044241926
-- 3. [US] LTC Properties, Inc. Common Stock | cross_pct=99.96911673872762 | raw=83.0572674574463
-- 4. [JP] Ichiyoshi Securities Co.,Ltd. | cross_pct=99.95019920318725 | raw=74.951870463673
-- 5. [US] DHT Holdings, Inc. | cross_pct=99.93823347745521 | raw=83.03563115640348
-- 6. [US] Scorpio Tankers Inc. Common Shares | cross_pct=99.90735021618283 | raw=82.7171907061114
-- 7. [JP] MIZUHO MEDY CO.,LTD. | cross_pct=99.9003984063745 | raw=74.63412854670837
-- 8. [JP] TRADERS HOLDINGS CO.,LTD. | cross_pct=99.85059760956176 | raw=74.6188189685877
-- 9. [US] Tsakos Energy Navigation Ltd Common Shares | cross_pct=99.81470043236565 | raw=81.70885062406673
-- 10. [JP] Strike Group Co.,Ltd. | cross_pct=99.800796812749 | raw=73.80561771699372
+- 1. [US] Carter Bankshares, Inc. - Common Stock | cross_pct=100.0 | raw=83.75459193191556
+- 2. [JP] MAEZAWA Holdings CO.,LTD. | cross_pct=100.0 | raw=79.59329536711044
+- 3. [US] Scorpio Tankers Inc. Common Shares | cross_pct=99.96918335901387 | raw=83.12430078135708
+- 4. [JP] MIZUHO MEDY CO.,LTD. | cross_pct=99.95022399203583 | raw=75.09002108518432
+- 5. [US] DHT Holdings, Inc. | cross_pct=99.93836671802774 | raw=83.01285060822619
+- 6. [US] LTC Properties, Inc. Common Stock | cross_pct=99.9075500770416 | raw=82.8751094609399
+- 7. [JP] Ichiyoshi Securities Co.,Ltd. | cross_pct=99.90044798407168 | raw=74.52105846518052
+- 8. [JP] Strike Group Co.,Ltd. | cross_pct=99.85067197610752 | raw=74.27278783059153
+- 9. [US] Tsakos Energy Navigation Ltd Common Shares | cross_pct=99.8151001540832 | raw=81.42989516077463
+- 10. [JP] TRADERS HOLDINGS CO.,LTD. | cross_pct=99.80089596814335 | raw=73.17166794811124
 - 注: cross_pct は各市場内での相対順位。日米の絶対的な割安度・事業品質が同一尺度という意味ではありません。
 
 ## 6. 過去判断の検証 / 学習
-- Matured observations: 1395
+- Matured observations: 1405
 - Eligible for model-change review: True
 - [WATCH] action / REVIEW|1w: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] regime / CONSTRUCTIVE|1m: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
@@ -92,11 +92,11 @@ Generated (UTC): 2026-12-08T19:35:47+00:00
 - [WATCH] rank_bucket / top1|1w: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 
 ## 7. データ品質 / 反証
-- Quality score: 0.838
+- Quality score: 0.83
 - Primary source health (configured feeds only): 1.0
-- Primary fundamental coverage: 0.308
+- Primary fundamental coverage: 0.288
 - Secondary fundamental coverage: 0.769
-- Effective fundamental coverage: 0.808
+- Effective fundamental coverage: 0.788
 - Fundamental evidence tier: mixed
 - Missing data must not be converted into unsupported buy/sell conclusions.
 
@@ -108,8 +108,8 @@ Generated (UTC): 2026-12-08T19:35:47+00:00
 <!-- PAYPAY_SWING_START -->
 ## PayPay Swing
 
-- 監視判定: **WAIT_RESEARCH** — 首位スタンダードは37.6点だが確認閾値未達
-- 上位: スタンダード 37.6 / 金（ゴールド） 34.1 / テクノロジー 33.3
+- 監視判定: **WAIT_RESEARCH** — 首位スタンダードは38.8点だが確認閾値未達
+- 上位: スタンダード 38.8 / 金（ゴールド） 38.7 / テクノロジー 36.0
 - 数か月スイングのため日次は監視、週次でまとめて再評価。WAITを常に有効な選択肢とします。
 - 暗号資産コースはスプレッド負担をコストスコアに反映しています。
 <!-- PAYPAY_SWING_END -->

@@ -1,20 +1,24 @@
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-09T06:46:44+00:00",
-  "generated_at_utc": "2026-12-09T06:46:44+00:00",
-  "date_jst": "2026-12-09",
+  "generated_at": "2026-12-09T22:29:25+00:00",
+  "generated_at_utc": "2026-12-09T22:29:25+00:00",
+  "date_jst": "2026-12-10",
   "data_status": "ok",
-  "regime_label": "DEFENSIVE",
-  "regime_score": 41.11,
-  "confidence": 1.0,
+  "regime_label": "NEUTRAL",
+  "regime_score": 42.25,
+  "confidence": 0.873,
   "actionable": true,
   "actionability": {
     "minimum_confidence": 0.6,
     "critical_market_series_available": 3,
     "critical_market_series_expected": 3,
-    "missing_core_context": [],
-    "reasons": []
+    "missing_core_context": [
+      "NFCI"
+    ],
+    "reasons": [
+      "core_credit_or_financial_conditions_missing"
+    ]
   },
   "overheated_flag": false,
   "stress_flag": false,
@@ -25,28 +29,28 @@
     "TREASURY_VOLATILITY_SHOCK"
   ],
   "components": {
-    "trend": 8.121309781436285,
-    "stress": 67.91500005722047,
-    "participation": 40.48267470158767,
-    "liquidity": 47.38069442097935,
+    "trend": 14.011285824854046,
+    "stress": 68.48750034332275,
+    "participation": 40.16740037071362,
+    "liquidity": 42.63240506772969,
     "positioning": 64.95997720333634
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 21.829999923706055,
-    "hy_oas": 3.63,
-    "ig_oas": 0.96,
-    "treasury_volatility_proxy": 103.398,
-    "treasury_volatility_percentile_rank": 0.9524,
-    "treasury_volatility_stress_score": 28.57,
-    "treasury_volatility_as_of_date": "2026-12-08",
+    "vix": 20.729999542236328,
+    "hy_oas": 3.6,
+    "ig_oas": 0.95,
+    "treasury_volatility_proxy": 106.951,
+    "treasury_volatility_percentile_rank": 0.9762,
+    "treasury_volatility_stress_score": 26.79,
+    "treasury_volatility_as_of_date": "2026-12-09",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
-    "breadth_n": 9514,
+    "breadth_n": 9515,
     "breadth_status": "ok",
-    "breadth_source_as_of_utc": "2026-12-08T19:33:21.776763+00:00",
-    "nfci": -0.407,
-    "volume_ratio20_mean": 0.8632923605244839,
+    "breadth_source_as_of_utc": "2026-12-09T22:29:23.285529+00:00",
+    "nfci": null,
+    "volume_ratio20_mean": 0.8526481013545938,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -55,19 +59,19 @@
       "trend": 1.0,
       "stress": 1.0,
       "participation": 1.0,
-      "liquidity": 1.0,
+      "liquidity": 0.8,
       "positioning": 1.0
     },
     "critical_context_coverage": {
-      "fred_credit_financial_conditions": 1.0,
-      "available": 3,
+      "fred_credit_financial_conditions": 0.667,
+      "available": 2,
       "expected": 3,
-      "multiplier": 1.0
+      "multiplier": 0.9
     },
-    "base_weighted_coverage": 1.0,
+    "base_weighted_coverage": 0.97,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-08",
-    "jpx_official_turnover_million_jpy": 8365336.0,
+    "jpx_official_turnover_date": "2026-12-09",
+    "jpx_official_turnover_million_jpy": 7391787.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -75,21 +79,21 @@
       "version": "1.0",
       "enabled": true,
       "active": true,
-      "as_of_date": "2026-12-09",
+      "as_of_date": "2026-12-10",
       "next_major_sq_date": "2026-12-11",
-      "days_to_sq": 2,
-      "event_proximity_score": 71.43,
-      "pressure_intensity_score": 71.43,
+      "days_to_sq": 1,
+      "event_proximity_score": 85.71,
+      "pressure_intensity_score": 85.71,
       "confidence": 0.25,
       "data_status": "partial",
       "manual_input_freshness": "missing",
       "manual_input_age_days": null,
-      "execution_caution_points": 2.68,
+      "execution_caution_points": 3.21,
       "caution_cap_points": 15.0,
-      "execution_stance": "NORMAL",
+      "execution_stance": "MILD_CAUTION",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 59354.98828125,
+        "spot": 60012.328125,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -101,7 +105,7 @@
         "arbitrage_balance_zscore": null,
         "nikkei_vi_percentile": null,
         "component_scores": {
-          "event_proximity": 71.43,
+          "event_proximity": 85.71,
           "option_oi_imbalance": null,
           "front_futures_concentration": null,
           "strike_pin_proximity": null,
@@ -117,7 +121,8 @@
         "use_for_execution_timing_only": true
       },
       "tactics": [
-        "no_sq_specific_change"
+        "prefer_limit_orders",
+        "avoid_unnecessary_market_orders"
       ],
       "rule": "SQ is a short-lived market-structure overlay. Use it for staging and limit-order timing only; do not infer direction from open interest alone."
     }

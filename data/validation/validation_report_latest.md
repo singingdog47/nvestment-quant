@@ -1,6 +1,6 @@
 # Investment Quant Validation Report v2.1
 
-Generated: 2026-12-08T19:34:48+00:00
+Generated: 2026-12-09T22:32:09+00:00
 
 This report evaluates recorded decisions ex post. It is diagnostic evidence, not a trading instruction.
 Benchmark-relative metrics are preferred for judging signal quality; missing benchmark data is not imputed.
@@ -11,7 +11,7 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 |---|---:|---:|---:|---:|---:|---:|
 | 1w | 683 | -0.24% | 48.17% | 683 | -0.33% | 45.39% |
 | 1m | 613 | -2.23% | 31.81% | 613 | -0.47% | 45.35% |
-| 3m | 99 | -2.88% | 43.43% | 99 | 1.83% | 48.48% |
+| 3m | 109 | -2.99% | 42.20% | 109 | 1.66% | 48.62% |
 
 ## Outcome by market regime
 
@@ -19,7 +19,7 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 |---|---|---:|---:|---:|---:|---:|
 | CONSTRUCTIVE | 1m | 442 | -2.00% | 442 | -0.87% | 42.99% |
 | CONSTRUCTIVE | 1w | 434 | 0.14% | 434 | -0.12% | 47.93% |
-| CONSTRUCTIVE | 3m | 99 | -2.88% | 99 | 1.83% | 48.48% |
+| CONSTRUCTIVE | 3m | 109 | -2.99% | 109 | 1.66% | 48.62% |
 | DEFENSIVE | 1m | 4 | -3.83% | 4 | 0.41% | 50.00% |
 | DEFENSIVE | 1w | 74 | 0.51% | 74 | -0.33% | 40.54% |
 | NEUTRAL | 1m | 157 | -2.89% | 157 | 0.64% | 50.32% |
@@ -33,7 +33,7 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 |---|---|---:|---:|---:|---:|---:|
 | REVIEW | 1m | 583 | -2.28% | 583 | -0.40% | 45.11% |
 | REVIEW | 1w | 671 | -0.32% | 671 | -0.37% | 44.41% |
-| REVIEW | 3m | 81 | -1.29% | 81 | 3.36% | 48.15% |
+| REVIEW | 3m | 91 | -1.60% | 91 | 2.98% | 48.35% |
 | WAIT_DATA_QUALITY | 1m | 30 | -1.31% | 30 | -1.81% | 50.00% |
 | WAIT_DATA_QUALITY | 1w | 12 | 4.05% | 12 | 1.98% | 100.00% |
 | WAIT_DATA_QUALITY | 3m | 18 | -10.02% | 18 | -5.03% | 50.00% |

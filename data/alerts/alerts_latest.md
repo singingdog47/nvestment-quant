@@ -1,71 +1,81 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-09T06:47:52+00:00
+Generated: 2026-12-09T22:31:59+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 7
-- WATCH: 22
+- WARNING: 14
+- WATCH: 20
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [東京海上ホールディングス]: 東京海上ホールディングス、上限2800億円の自社株買い開始当初に275億円投じる - Tokyo Brief
-  - New company event detected for 東京海上ホールディングス.
-- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [ライフドリンク カンパニー]: (株)ライフドリンクカンパニー【2585】：配当情報 - Yahoo!ファイナンス
-  - New company event detected for ライフドリンク カンパニー.
-- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [東京海上ホールディングス]: 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース
-  - New company event detected for 東京海上ホールディングス.
-- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [ANYCOLOR]: ＡＮＹＣＯＬＯＲ[5032]：2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（非連結） 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [Dorian LPG Ltd. Common Stock]: SEC 10-Q filing
+  - New company event detected for Dorian LPG Ltd. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [Radian Group Inc. Common Stock]: SEC 10-Q filing
+  - New company event detected for Radian Group Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Dorian LPG Ltd. Common Stock]: SEC 8-K filing
+  - New company event detected for Dorian LPG Ltd. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Dorian LPG Ltd. Common Stock]: SEC 8-K filing
+  - New company event detected for Dorian LPG Ltd. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Frontline Plc Ordinary Shares]: SEC 6-K filing
+  - New company event detected for Frontline Plc Ordinary Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Radian Group Inc. Common Stock]: SEC 8-K filing
+  - New company event detected for Radian Group Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Radian Group Inc. Common Stock]: SEC 8-K filing
+  - New company event detected for Radian Group Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Radian Group Inc. Common Stock]: SEC 8-K filing
+  - New company event detected for Radian Group Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Radian Group Inc. Common Stock]: SEC 8-K filing
+  - New company event detected for Radian Group Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [ANYCOLOR]: ANYCOLOR、27年4月期通期の業績予想を上方修正 売上高・利益ともに従来のレンジ予想の上限を上回る見通しに コマースとイベントの好調続く - gamebiz【ゲームビズ】
   - New company event detected for ANYCOLOR.
-- **WARNING** COMPANY_EVENT/EVENT_FILING [ANYCOLOR]: 半期報告書－第10期(2026/05/01－2027/04/30)
+- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [ANYCOLOR]: エニーカラー、今期経常を230億円に上方修正、配当を18円増額修正 - 株探
   - New company event detected for ANYCOLOR.
-- **WARNING** COMPANY_EVENT/EVENT_FILING [ANYCOLOR]: 確認書
-  - New company event detected for ANYCOLOR.
+- **WARNING** COMPANY_EVENT/EVENT_MNA [KDDI]: カカクコムのTOBでEQTが3,750円に引き上げ KDDIは「対抗提案に応じる条項」を削除（ビジネス＋IT） - Yahoo!ニュース
+  - New company event detected for KDDI.
+- **WARNING** COMPANY_EVENT/EVENT_MNA [KDDI]: カカクコムへのTOB価格、欧州系ファンド再び上げ 大株主KDDIが賛同 - 日本経済新聞
+  - New company event detected for KDDI.
 - **WARNING** VOLATILITY/TREASURY_VOLATILITY_SHOCK: Treasury yield volatility is unusually high
   - The official-Treasury realized-yield-volatility proxy is at or above its 90th percentile. It is not ICE MOVE.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: 【決算速報】ＡＮＹＣＯＬＯＲ、中間経常12,712百万。(アイフィス株予報) - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: 【決算速報】ＡＮＹＣＯＬＯＲ---27年4月期2Qは増益、経常利益は14.7％増(フィスコ) - Yahoo!ファイナンス
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ[5032]：2027年４月期 第２四半期決算説明資料 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、企業向けにドローン貸し出し 28年度までに拠点1000カ所 - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 価値創造の軌跡・沿革 - KDDI
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: レーシングドライバー小林 利徠斗。日本最高峰の舞台で、未来をつかむために走る。 - Spark Journal by KDDI
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 来店を待つのではなく会いに行く KDDIが山口県で移動型店舗を展開 - PR EDGE
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 既存の閉域網を生かしてSASEへ KDDIがPalo Alto Networksと挑むネットワークとセキュリティの「プラットフォーム化」 - ITmedia
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDIグループのECモール「au PAY マーケット」、最大31%還元の「超超ホリデーセール」。「10月導入の会員ランク制度」と大型セールが連動（ネットショップ担当者フォーラム） - Yahoo!ニュース
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECとQuEra Computing、量子コンピューティングの産業活用に向けた共同検討に関する覚書を締結 - NEC
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始 - NEC
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 話題株ピックアップ【昼刊】：ＮＥＣ、ＪＩＮＳＨＤ、クオールＨＤ - 株探
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECファシリティーズの売却交渉、2000億円超の争奪戦へ - ニュースイッチ by 日刊工業新聞社
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: トレンドマイクロが2日ぶり新高値､NECや富士通にも資金流入 - 四季報オンライン
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 2026 女子世界クラブ選手権大会～NEC川崎 初戦試合結果～｜SV.LEAGUE 公式サイト - ジャパンバレーボールリーグ
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 【バレー】NEC川崎、エジザージュバシュにブロック19本で圧倒される 女子世界クラブ選手権（バレーボールマガジン） - Yahoo!ニュース
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: ＮＥＣが異彩を放つ上値追い、量子時代のセキュリティーで旗艦銘柄として存在感 - 株探
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC Earns Two Major Wins in Digital Identity - 共同通信PRワイヤー
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 話題株ピックアップ【夕刊】（1）：任天堂、ＪＩＮＳＨＤ、ＮＥＣ(株探ニュース) - Yahoo!ファイナンス
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 2024年度「科学研究費助成事業」304件（6億3635万円）が採択 ｜明治大学 - Meiji NOW
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: YKK APとほくほくフィナンシャルグループ、「建材一体型太陽光発電 内窓」の実装検証を開始 - 日本経済新聞
+  - New company event detected for ほくほくフィナンシャルグループ.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: (株)コーエーテクモホールディングス【3635】：ニュース・最新情報 - Yahoo!ファイナンス
   - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンクカンパニー（2585）、2027年3月期は増産+20％、増収+37％、営業増益+22％を目指す - ログミーFinance
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 2027年3月25日(木)発売決定！本日より予約開始、PV及びゲーム概要公開＆公式サイトもオープン - コーエーテクモゲームス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 中国株式市場 上海総合指数は０．１２％安の３６３５．０７で取引終了 - みんかぶ FX/為替
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: 「安さのその先へ」──ライフドリンク カンパニーの成長を支える「脱付加価値戦略」とは - ECのミカタ
   - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: トップに聞く 信越化学工業 斉藤 恭彦社長 - 日本経済新聞
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業－7日続伸 411万9900株を立会外で取得へ 既存の自己株取得枠を活用(トレーダーズ・ウェブ) - Yahoo!ファイナンス
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 【本日の買い売り優勢状況】12/07東京海上ホールディングスの買い優勢金額は49.59億円 - Moomoo
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹 - 日本経済新聞
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス株式会社がプレミアム優待倶楽部を導入 - PR TIMES
   - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス[8766]：株主優待制度の詳細に関するお知らせ 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 丸野社長「浜松ホトニクスらしさ」の取捨選択 業績悪化を機に - 日経テックフォーサイト - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス、スイスに医療用超短パルスレーザー工場を新設 - optronics-media.com
   - New company event detected for 浜松ホトニクス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 【アナリスト評価】浜松ホトニクス、レーティング中立を据置き、目標株価2,400円に引上げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: CTO「無理」を4人で打破 浜松ホトニクス、目線10年先へ - 日本経済新聞
   - New company event detected for 浜松ホトニクス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス－SMBC日興が目標株価引き上げ 業績回復期待は株価に織り込まれている印象〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 【アナリスト予想】浜松ホトニクス、27年9月期経常予想。対前週4.5%上昇。(アイフィス株予報) - Yahoo!ファイナンス
   - New company event detected for 浜松ホトニクス.
 - **WATCH** REGIME/REGIME_CHANGE: Market regime changed
-  - Market regime changed from NEUTRAL to DEFENSIVE.
+  - Market regime changed from DEFENSIVE to NEUTRAL.
 - **WATCH** VOLATILITY/VIX_WATCH: VIX requires monitoring
   - VIX exceeded the watch threshold.
 

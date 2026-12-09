@@ -1,6 +1,6 @@
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-12-08T19:33:21.776763+00:00
+- Data retrieved (UTC): 2026-12-09T22:29:23.285529+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -26,8 +26,8 @@
 
 | Market | Theme | Names in top 20 |
 |---|---|---:|
-| JP | Financials | 6 |
-| JP | Other | 14 |
+| JP | Financials | 5 |
+| JP | Other | 15 |
 | US | Financials | 8 |
 | US | Other | 7 |
 | US | Shipping | 5 |
@@ -36,26 +36,26 @@
 
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
-| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 80.0 | 100.0 | unchanged |
-| JP | 2 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 75.0 | 100.0 | unchanged |
-| JP | 3 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 74.6 | 99.9 | unchanged |
-| JP | 4 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.6 | 99.9 | unchanged |
-| JP | 5 | 6196.T | Strike Group Co.,Ltd. | Other | 73.8 | 99.8 | unchanged |
-| JP | 6 | 8622.T | Mito Securities Co.,Ltd. | Financials | 73.0 | 99.8 | unchanged |
-| JP | 7 | 6750.T | ELECOM CO.,LTD. | Other | 72.5 | 99.7 | unchanged |
-| JP | 8 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 72.1 | 99.7 | unchanged |
-| JP | 9 | 1873.T | NIHON HOUSE HOLDINGS CO.,LTD. | Other | 71.9 | 99.6 | unchanged |
-| JP | 12 | 3252.T | JINUSHI Co.,Ltd. | Other | 71.4 | 99.5 | unchanged |
-| US | 1 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 84.1 | 100.0 | unchanged |
-| US | 2 | LTC | LTC Properties, Inc. Common Stock | Other | 83.1 | 100.0 | unchanged |
+| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.6 | 100.0 | unchanged |
+| JP | 2 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 75.1 | 100.0 | unchanged |
+| JP | 3 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 74.5 | 99.9 | unchanged |
+| JP | 4 | 6196.T | Strike Group Co.,Ltd. | Other | 74.3 | 99.9 | unchanged |
+| JP | 5 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 73.2 | 99.8 | unchanged |
+| JP | 6 | 6750.T | ELECOM CO.,LTD. | Other | 73.1 | 99.8 | unchanged |
+| JP | 7 | 8622.T | Mito Securities Co.,Ltd. | Financials | 72.7 | 99.7 | unchanged |
+| JP | 8 | 1873.T | NIHON HOUSE HOLDINGS CO.,LTD. | Other | 71.6 | 99.7 | unchanged |
+| JP | 10 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 71.4 | 99.6 | unchanged |
+| JP | 11 | 2121.T | MIXI,Inc. | Other | 71.2 | 99.5 | unchanged |
+| US | 1 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 83.8 | 100.0 | unchanged |
+| US | 2 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 83.1 | 100.0 | unchanged |
 | US | 3 | DHT | DHT Holdings, Inc. | Shipping | 83.0 | 99.9 | unchanged |
-| US | 4 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.7 | 99.9 | new_entry |
-| US | 7 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 81.7 | 99.8 | unchanged |
-| US | 9 | TRMD | TORM plc - Class A Common Stock | Other | 80.1 | 99.8 | unchanged |
-| US | 10 | RCBC | River City Bank - Common stock | Financials | 80.0 | 99.7 | unchanged |
-| US | 11 | FRO | Frontline Plc Ordinary Shares | Other | 79.6 | 99.7 | unchanged |
-| US | 15 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 79.3 | 99.6 | unchanged |
-| US | 16 | CMBT | CMB.TECH NV Ordinary Shares | Other | 79.0 | 99.5 | unchanged |
+| US | 4 | LTC | LTC Properties, Inc. Common Stock | Other | 82.9 | 99.9 | unchanged |
+| US | 7 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 81.4 | 99.8 | unchanged |
+| US | 9 | TRMD | TORM plc - Class A Common Stock | Other | 80.7 | 99.8 | unchanged |
+| US | 10 | RCBC | River City Bank - Common stock | Financials | 79.9 | 99.7 | unchanged |
+| US | 11 | SD | SandRidge Energy, Inc. Common Stock | Other | 79.7 | 99.7 | unchanged |
+| US | 12 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 79.3 | 99.7 | unchanged |
+| US | 13 | FRO | Frontline Plc Ordinary Shares | Other | 79.3 | 99.6 | unchanged |
 
 ## Required manual checks before an order
 
