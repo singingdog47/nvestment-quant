@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-08T14:40:01.259190+00:00",
+  "generated_at_utc": "2026-12-09T01:21:44.158066+00:00",
   "risk_level": "CRITICAL",
   "market_decision": "RISK_REDUCTION_REVIEW",
   "risk_drivers": [
@@ -24,44 +24,44 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-08T14:30:01+00:00",
-      "age_minutes": 10.0,
-      "price": 59595.0,
+      "as_of_utc": "2026-12-09T01:11:41+00:00",
+      "age_minutes": 10.1,
+      "price": 59410.0,
       "previous_close": 61785.0,
-      "change_pct": -3.545
+      "change_pct": -3.844
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-08T14:40:00+00:00",
-      "age_minutes": 0.0,
-      "price": 24003.09,
+      "as_of_utc": "2026-12-08T22:15:59+00:00",
+      "age_minutes": 185.8,
+      "price": 24026.105,
       "previous_close": 24800.05,
-      "change_pct": -3.214
+      "change_pct": -3.121
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-08T14:40:00+00:00",
-      "age_minutes": 0.0,
-      "price": 7255.88,
+      "as_of_utc": "2026-12-08T21:27:48+00:00",
+      "age_minutes": 233.9,
+      "price": 7257.08,
       "previous_close": 7404.2,
-      "change_pct": -2.003
+      "change_pct": -1.987
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-08T14:24:46+00:00",
-      "age_minutes": 15.3,
-      "price": 22.46,
+      "as_of_utc": "2026-12-08T21:15:01+00:00",
+      "age_minutes": 246.7,
+      "price": 21.83,
       "previous_close": 18.38,
-      "change_pct": 22.198
+      "change_pct": 18.77
     }
   },
   "recommended_actions": [
