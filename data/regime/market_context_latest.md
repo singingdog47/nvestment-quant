@@ -1,17 +1,17 @@
 # Market Regime v1.5
 
 - Label: **NEUTRAL**
-- Score: **42.25**
-- Confidence: **0.873**
+- Score: **45.73**
+- Confidence: **1.0**
 - Actionable: **True**
 - Data status: **ok**
 - Flags: TREASURY_VOLATILITY_SHOCK
 
 ## Components
-- trend: 14.011285824854046
-- stress: 68.48750034332275
+- trend: 19.06397186863456
+- stress: 67.93250051498413
 - participation: 40.16740037071362
-- liquidity: 42.63240506772969
+- liquidity: 56.66692239899462
 - positioning: 64.95997720333634
 
 ## SQ execution overlay
@@ -28,7 +28,7 @@
 ## Evidence
 {
   "trend_series": 4,
-  "vix": 20.729999542236328,
+  "vix": 21.469999313354492,
   "hy_oas": 3.6,
   "ig_oas": 0.95,
   "treasury_volatility_proxy": 106.951,
@@ -40,8 +40,8 @@
   "breadth_n": 9515,
   "breadth_status": "ok",
   "breadth_source_as_of_utc": "2026-12-09T22:29:23.285529+00:00",
-  "nfci": null,
-  "volume_ratio20_mean": 0.8526481013545938,
+  "nfci": -0.422,
+  "volume_ratio20_mean": 1.0928230599748656,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22
@@ -50,19 +50,19 @@
     "trend": 1.0,
     "stress": 1.0,
     "participation": 1.0,
-    "liquidity": 0.8,
+    "liquidity": 1.0,
     "positioning": 1.0
   },
   "critical_context_coverage": {
-    "fred_credit_financial_conditions": 0.667,
-    "available": 2,
+    "fred_credit_financial_conditions": 1.0,
+    "available": 3,
     "expected": 3,
-    "multiplier": 0.9
+    "multiplier": 1.0
   },
-  "base_weighted_coverage": 0.97,
+  "base_weighted_coverage": 1.0,
   "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-  "jpx_official_turnover_date": "2026-12-09",
-  "jpx_official_turnover_million_jpy": 7391787.0,
+  "jpx_official_turnover_date": "2026-12-10",
+  "jpx_official_turnover_million_jpy": 8205165.0,
   "jpx_official_turnover_status": "ok"
 }
 

@@ -6,24 +6,20 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-09T22:29:25+00:00",
-  "generated_at_utc": "2026-12-09T22:29:25+00:00",
+  "generated_at": "2026-12-10T10:26:31+00:00",
+  "generated_at_utc": "2026-12-10T10:26:31+00:00",
   "date_jst": "2026-12-10",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 42.25,
-  "confidence": 0.873,
+  "regime_score": 45.73,
+  "confidence": 1.0,
   "actionable": true,
   "actionability": {
     "minimum_confidence": 0.6,
     "critical_market_series_available": 3,
     "critical_market_series_expected": 3,
-    "missing_core_context": [
-      "NFCI"
-    ],
-    "reasons": [
-      "core_credit_or_financial_conditions_missing"
-    ]
+    "missing_core_context": [],
+    "reasons": []
   },
   "overheated_flag": false,
   "stress_flag": false,
@@ -34,15 +30,15 @@ Generated quality score: **0.830** / actionable=True
     "TREASURY_VOLATILITY_SHOCK"
   ],
   "components": {
-    "trend": 14.011285824854046,
-    "stress": 68.48750034332275,
+    "trend": 19.06397186863456,
+    "stress": 67.93250051498413,
     "participation": 40.16740037071362,
-    "liquidity": 42.63240506772969,
+    "liquidity": 56.66692239899462,
     "positioning": 64.95997720333634
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 20.729999542236328,
+    "vix": 21.469999313354492,
     "hy_oas": 3.6,
     "ig_oas": 0.95,
     "treasury_volatility_proxy": 106.951,
@@ -54,8 +50,8 @@ Generated quality score: **0.830** / actionable=True
     "breadth_n": 9515,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-09T22:29:23.285529+00:00",
-    "nfci": null,
-    "volume_ratio20_mean": 0.8526481013545938,
+    "nfci": -0.422,
+    "volume_ratio20_mean": 1.0928230599748656,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -64,19 +60,19 @@ Generated quality score: **0.830** / actionable=True
       "trend": 1.0,
       "stress": 1.0,
       "participation": 1.0,
-      "liquidity": 0.8,
+      "liquidity": 1.0,
       "positioning": 1.0
     },
     "critical_context_coverage": {
-      "fred_credit_financial_conditions": 0.667,
-      "available": 2,
+      "fred_credit_financial_conditions": 1.0,
+      "available": 3,
       "expected": 3,
-      "multiplier": 0.9
+      "multiplier": 1.0
     },
-    "base_weighted_coverage": 0.97,
+    "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-09",
-    "jpx_official_turnover_million_jpy": 7391787.0,
+    "jpx_official_turnover_date": "2026-12-10",
+    "jpx_official_turnover_million_jpy": 8205165.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -98,7 +94,7 @@ Generated quality score: **0.830** / actionable=True
       "execution_stance": "MILD_CAUTION",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60012.328125,
+        "spot": 59814.0390625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -155,7 +151,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-09T22:31:58+00:00",
+  "generated_at": "2026-12-10T10:27:37+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -166,25 +162,25 @@ Generated quality score: **0.830** / actionable=True
     "v1_3_screening": {
       "status": "ok",
       "path": "data/screening_latest.csv",
-      "age_hours": 0.04,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_screening_full": {
       "status": "ok",
       "path": "data/screening_full.csv.gz",
-      "age_hours": 0.04,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_quality": {
       "status": "ok",
       "path": "data/quality_report.json",
-      "age_hours": 0.04,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_daily_report": {
       "status": "ok",
       "path": "data/daily_report.md",
-      "age_hours": 0.04,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "fundamentals": {
@@ -199,10 +195,10 @@ Generated quality score: **0.830** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=6 / tier=primary
+- EDINET: ok / records=8 / tier=primary
 - SEC: partial / records=46 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=53 / tier=secondary
+- NewsRSS: ok / records=57 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
@@ -277,13 +273,14 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
+- [CRITICAL] 3563 FOOD & LIFE COMPANIES | Fri, 12 Jun 2026 | guidance | 【Food & Life Companies FY2026 Q2 決算説明会】海外スシロー営業利益が国内超え、通期計画を80億円上方修正、増配・株式分割も発表 - BigGo ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kbFpTSlZQcWVMRG5SMzl2WVZ0bTNKVTNOV3Voel9fVHpRVXBFUmtVb3lHMUdUN3JHRlJaa293akR6SFhIOVZHbDN1aTVuWUJDUlJ3b0owUVhDRzZwSDZB?oc=5
+- [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
 - [CRITICAL] 4063 信越化学工業 | Sun, 06 Dec 2026 | mna | 信越化学工業のM&A買収・再編史 米シンテック拡張と半導体材料・機能性化学と資本提携の推移 - RAXUS INC. | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMifkFVX3lxTE9qNnNDVHpRU2llN3dJTUNoTGF5bW1LWExrbGUtM2w3MDc4VjF0WU1uX2kzZTNxdUw4aEZYVlVzR2o0MGE0Rkw4NW0wS2xQWG1oRC1ORXVjR3dCbW8wQkNlSXBBR1p1eWZ2cC1RWTNlVlRFTUdBeFRQdVFxVTVqZw?oc=5
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Sun, 06 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
-- [CRITICAL] 9433 KDDI | Wed, 09 Dec 2026 | mna | カカクコムのTOBでEQTが3,750円に引き上げ KDDIは「対抗提案に応じる条項」を削除（ビジネス＋IT） - Yahoo!ニュース | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMif0FVX3lxTFB1ajZWdjJFVEpaZFpoeHFjYy1rRU9uaGJzOTJWOXRpMXZvNk80N3paaHBLaXVVZzJSNDdEdll6OFVHT09ldldncGJ4b29seDhGM3BmLWJyVXYxVUhNUk9nSUdldnVhZloyUWtEM19oVExkNEVqZk9LUjNvbnFGZ1U?oc=5
-- [CRITICAL] 9433 KDDI | Wed, 09 Dec 2026 | mna | カカクコムへのTOB価格、欧州系ファンド再び上げ 大株主KDDIが賛同 - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMibEFVX3lxTE9oX3hyS0lYTzd5eXhkeTJzd0JHVnVFaHNOaWRScnFNbFVXT1VMLTZ4X3VOR2tuc2ZLMEJqZHZMR3RucnJvc2NmTTBhYS1RRmV3MGZSdFNOc3I1YzA4dHg4NFROZFMwWDFaQ1g0Tw?oc=5
-- [CRITICAL] 5032 ANYCOLOR | Wed, 09 Dec 2026 | guidance | ANYCOLOR、27年4月期通期の業績予想を上方修正 売上高・利益ともに従来のレンジ予想の上限を上回る見通しに コマースとイベントの好調続く - gamebiz【ゲームビズ】 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMkRCTnFoWEdvdjN6dFZhV3FCbjQ0ekNtRndmQ0t1NlB6cklpQTZpdi1laS1NTjRVTUtFVnNWclNrSUdm?oc=5
+- [CRITICAL] 5032 ANYCOLOR | Thu, 10 Dec 2026 | guidance | ANYCOLORが反発､27年4月期業績･配当予想を上方修正 - 四季報オンライン | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Lb19CeWtjX3Vzby1LTnAtSXpnUXNOZXdEcXFkTFVtRDlqdFhFNnVPai1hT0s3eVZWcUpYMVI2VWMyVWhTbHlOamZkTGp6RHNSR0lGbEc4dw?oc=5
 - [CRITICAL] 5032 ANYCOLOR | Wed, 09 Dec 2026 | earnings | ＡＮＹＣＯＬＯＲ[5032]：2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（非連結） 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1MV25TQ0ZSN0M0WVVXUmtLYWhzc082dXBmQVp0VkZNYkNMaXNjLWVCWlFIWEwzcVBHSU95MzRqTVBzZ0w0OWN4aXhBWUxTTzQwbEtmVGRMczB0bVdxamZFRC1mY0dtcmJBb2c?oc=5
-- [CRITICAL] 5032 ANYCOLOR | Wed, 09 Dec 2026 | guidance | エニーカラー、今期経常を230億円に上方修正、配当を18円増額修正 - 株探 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pSGpRYm13Mlg3UlF2S1R1ZjkwSVczQ0xJbG5tcWxDYUVtMWNFSkdYakNmOW5LQTFqZmplcFBfTThPeXdEVGRCb2NsSGNqRU9hYlE?oc=5
+- [CRITICAL] 5032 ANYCOLOR | Wed, 09 Dec 2026 | guidance | ANYCOLOR、27年4月期通期の業績予想を上方修正 売上高・利益ともに従来のレンジ予想の上限を上回る見通しに コマースとイベントの好調続く - gamebiz【ゲームビズ】 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMkRCTnFoWEdvdjN6dFZhV3FCbjQ0ekNtRndmQ0t1NlB6cklpQTZpdi1laS1NTjRVTUtFVnNWclNrSUdm?oc=5
+- [CRITICAL] 5032 ANYCOLOR | Wed, 09 Dec 2026 | guidance | 【本日のおすすめ銘柄】ANYCOLOR、27年4月期業績と配当予想を上方修正(フィスコ) - Yahoo!ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWYwWHFRekh2Z3pGRUxONTdIZ1loenMycm5ja0w1bm54cmJoaXN0QzRvS2VKRTRkbTIwVEhFSGRUbnNwekw3aHZGQnY1X2JnSTV0WVVVcEhsSVhjRTlhN3AtemhRYW5LOEZyWFpPMTl2VUFFc3NtSjlPWWhORmVlUUtVWEl4dXc?oc=5
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-10-27 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526432747/ck0002017206-20261026.htm
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-28 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/stng6k-q32026epr.htm
 - [HIGH] RDN Radian Group Inc. Common Stock | 2026-10-28 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526436266/d100432d8k.htm
@@ -326,7 +323,6 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] HCI HCI Group, Inc. Common Stock | 2026-11-23 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1400810/000119312526472405/hci-20261118.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008240/p15165454_6-k.htm
 - [HIGH] CMBT CMB.TECH NV Ordinary Shares | 2026-11-24 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_6-k.htm
-- [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-01 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008317/p15170042_6-k.htm
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.

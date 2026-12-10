@@ -1,24 +1,20 @@
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-09T22:29:25+00:00",
-  "generated_at_utc": "2026-12-09T22:29:25+00:00",
+  "generated_at": "2026-12-10T10:26:31+00:00",
+  "generated_at_utc": "2026-12-10T10:26:31+00:00",
   "date_jst": "2026-12-10",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 42.25,
-  "confidence": 0.873,
+  "regime_score": 45.73,
+  "confidence": 1.0,
   "actionable": true,
   "actionability": {
     "minimum_confidence": 0.6,
     "critical_market_series_available": 3,
     "critical_market_series_expected": 3,
-    "missing_core_context": [
-      "NFCI"
-    ],
-    "reasons": [
-      "core_credit_or_financial_conditions_missing"
-    ]
+    "missing_core_context": [],
+    "reasons": []
   },
   "overheated_flag": false,
   "stress_flag": false,
@@ -29,15 +25,15 @@
     "TREASURY_VOLATILITY_SHOCK"
   ],
   "components": {
-    "trend": 14.011285824854046,
-    "stress": 68.48750034332275,
+    "trend": 19.06397186863456,
+    "stress": 67.93250051498413,
     "participation": 40.16740037071362,
-    "liquidity": 42.63240506772969,
+    "liquidity": 56.66692239899462,
     "positioning": 64.95997720333634
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 20.729999542236328,
+    "vix": 21.469999313354492,
     "hy_oas": 3.6,
     "ig_oas": 0.95,
     "treasury_volatility_proxy": 106.951,
@@ -49,8 +45,8 @@
     "breadth_n": 9515,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-09T22:29:23.285529+00:00",
-    "nfci": null,
-    "volume_ratio20_mean": 0.8526481013545938,
+    "nfci": -0.422,
+    "volume_ratio20_mean": 1.0928230599748656,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -59,19 +55,19 @@
       "trend": 1.0,
       "stress": 1.0,
       "participation": 1.0,
-      "liquidity": 0.8,
+      "liquidity": 1.0,
       "positioning": 1.0
     },
     "critical_context_coverage": {
-      "fred_credit_financial_conditions": 0.667,
-      "available": 2,
+      "fred_credit_financial_conditions": 1.0,
+      "available": 3,
       "expected": 3,
-      "multiplier": 0.9
+      "multiplier": 1.0
     },
-    "base_weighted_coverage": 0.97,
+    "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-09",
-    "jpx_official_turnover_million_jpy": 7391787.0,
+    "jpx_official_turnover_date": "2026-12-10",
+    "jpx_official_turnover_million_jpy": 8205165.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -93,7 +89,7 @@
       "execution_stance": "MILD_CAUTION",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60012.328125,
+        "spot": 59814.0390625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
