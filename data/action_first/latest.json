@@ -1,10 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T11:41:31.199185+00:00",
-  "risk_level": "DEFENSIVE",
-  "market_decision": "RISK_REDUCTION_REVIEW",
+  "generated_at_utc": "2026-12-10T03:20:52.999089+00:00",
+  "risk_level": "CAUTION",
+  "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [
-    "NASDAQが-3%以下",
     "NASDAQが-2%以下",
     "S&P500が-1.5%以下",
     "VIXが20以上"
@@ -21,50 +20,49 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-09T11:30:22+00:00",
-      "age_minutes": 11.2,
-      "price": 59430.0,
+      "as_of_utc": "2026-12-10T03:08:27+00:00",
+      "age_minutes": 12.4,
+      "price": 59805.0,
       "previous_close": 60150.0,
-      "change_pct": -1.197
+      "change_pct": -0.574
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-08T22:15:59+00:00",
-      "age_minutes": 805.5,
-      "price": 24026.105,
-      "previous_close": 24800.05,
-      "change_pct": -3.121
+      "as_of_utc": "2026-12-09T22:15:59+00:00",
+      "age_minutes": 304.9,
+      "price": 24063.383,
+      "previous_close": 24689.01,
+      "change_pct": -2.534
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-08T21:27:48+00:00",
-      "age_minutes": 853.7,
-      "price": 7257.08,
-      "previous_close": 7404.2,
-      "change_pct": -1.987
+      "as_of_utc": "2026-12-09T21:52:42+00:00",
+      "age_minutes": 328.2,
+      "price": 7258.07,
+      "previous_close": 7401.26,
+      "change_pct": -1.935
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-09T11:26:16+00:00",
-      "age_minutes": 15.3,
-      "price": 22.63,
+      "as_of_utc": "2026-12-09T21:15:01+00:00",
+      "age_minutes": 365.9,
+      "price": 20.73,
       "previous_close": 18.46,
-      "change_pct": 22.589
+      "change_pct": 12.297
     }
   },
   "recommended_actions": [
-    "新規買い原則停止",
-    "未約定買い注文を再評価",
-    "保有銘柄の撤退条件と売却数量を決定"
+    "新規買いは期待値とリスクを再検討",
+    "保有銘柄の損失制限条件を点検"
   ],
   "execution": "ADVISORY_ONLY",
   "private_portfolio_used": false,
