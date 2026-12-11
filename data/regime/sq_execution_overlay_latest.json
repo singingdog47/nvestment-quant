@@ -16,7 +16,7 @@
   "execution_stance": "MILD_CAUTION",
   "directional_bias": "UNDETERMINED",
   "price_structure": {
-    "spot": 59354.98828125,
+    "spot": 57564.609375,
     "put_wall": null,
     "call_wall": null,
     "magnet_strike": null,
