@@ -254,6 +254,68 @@
           "symbol": "NWFL"
         }
       ]
+    },
+    "3m": {
+      "average_benchmark_return": null,
+      "average_excess_return": null,
+      "average_return": -0.048843299975977944,
+      "benchmark_coverage_n": 0,
+      "evaluated_at": "2026-12-11T00:15:46+00:00",
+      "n": 4,
+      "symbols": [
+        {
+          "benchmark_return": null,
+          "benchmark_symbol": "1306.T",
+          "end_price": 733.0,
+          "evaluated_price_date": "2026-12-11",
+          "excess_return": null,
+          "max_down": -0.24055357054644677,
+          "max_up": 0.0,
+          "rank": 1.0,
+          "return": -0.20475109601506492,
+          "start_price": 921.7239990234375,
+          "symbol": "8622.T"
+        },
+        {
+          "benchmark_return": null,
+          "benchmark_symbol": "1306.T",
+          "end_price": 1390.0,
+          "evaluated_price_date": "2026-12-11",
+          "excess_return": null,
+          "max_down": -0.2052546379546647,
+          "max_up": 0.0,
+          "rank": 2.0,
+          "return": -0.16815056231700598,
+          "start_price": 1670.9754638671875,
+          "symbol": "8624.T"
+        },
+        {
+          "benchmark_return": null,
+          "benchmark_symbol": "1306.T",
+          "end_price": 3760.0,
+          "evaluated_price_date": "2026-12-11",
+          "excess_return": null,
+          "max_down": -0.2506726386001399,
+          "max_up": 0.02141741193698521,
+          "rank": 3.0,
+          "return": -0.18804873807969047,
+          "start_price": 4630.81982421875,
+          "symbol": "8707.T"
+        },
+        {
+          "benchmark_return": null,
+          "benchmark_symbol": "1306.T",
+          "end_price": 1609.0,
+          "evaluated_price_date": "2026-12-11",
+          "excess_return": null,
+          "max_down": 0.0,
+          "max_up": 0.3655771965078496,
+          "rank": 5.0,
+          "return": 0.3655771965078496,
+          "start_price": 1178.25634765625,
+          "symbol": "3932.T"
+        }
+      ]
     }
   },
   "policy_guardrails": {

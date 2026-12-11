@@ -4,44 +4,44 @@
 
 **新規購入より、既存ポジションのリスク確認を優先する日です。**
 
-市場レジームは**NEUTRAL**、総合スコアは42.2です。
-市場レジームは前回のDEFENSIVEからNEUTRALへ変わりました。市場のストレスと参加の広がりを見ながら、個別銘柄を選別する局面です。
+市場レジームは**DEFENSIVE**、総合スコアは40.0です。
+市場レジームは前回のNEUTRALからDEFENSIVEへ変わりました。市場のストレスと参加の広がりを見ながら、個別銘柄を選別する局面です。
 
 ## 前回から何が変わった？
 
-- 総合スコア：+1.1ポイント
-- トレンド：+5.9ポイント
-- 市場参加の広がり：-0.3ポイント
-- 流動性：-4.7ポイント
+- 総合スコア：-5.8ポイント
+- トレンド：-12.1ポイント
+- 市場参加の広がり：-3.1ポイント
+- 流動性：-5.8ポイント
 - 上位候補に大きな順位上昇はなく、新しい強いトレンドが出たというより、既存の選好が続いています。
 
 ## 今の相場を人間の言葉で
 
-日本はFinancialsが5銘柄。米国はFinancialsが8銘柄で、上位銘柄に偏りがあります。市場のストレスと参加の広がりを見ながら、個別銘柄を選別する局面です。
-米国債金利の実現ボラは年率107.0bp、過去観測の上位2%です。ICE MOVEではありませんが、金利ショックへの警戒が必要です。
+日本はFinancialsが5銘柄。米国はFinancialsが7銘柄で、上位銘柄に偏りがあります。市場のストレスと参加の広がりを見ながら、個別銘柄を選別する局面です。
+米国債金利の実現ボラは年率96.6bp、過去観測の上位8%です。ICE MOVEではありませんが、金利ショックへの警戒が必要です。
 同じテーマの上位銘柄を複数買うと、銘柄数が増えても実質的な分散にならない点に注意してください。
 
 ## SQ・短期需給
 
-メジャーSQ（2026-12-11）まで1日。執行警戒度は3.2/15で軽度です。戦略を変えるほどではありませんが、成行で価格を追う必要はありません。 建玉・ロール等の詳細データはpartial（確信度25%）なので、上か下かの方向は推定しません。
+メジャーSQ（2026-12-11）まで0日。執行警戒度は3.8/15で軽度です。戦略を変えるほどではありませんが、成行で価格を追う必要はありません。 建玉・ロール等の詳細データはpartial（確信度25%）なので、上か下かの方向は推定しません。
 SQは短期需給の補助レイヤーです。銘柄ランキング、ファンダメンタルズ評価、投資仮説は変更しません。
 
 ## 個別銘柄の需給
 
-監視対象の浮動株比率カバレッジは76.9%、空売り需給は30.8%、当日出来高比較は76.9%です。 例外観測はCarter Bankshares, Inc. - Common Stock（SHORT_CROWDING）、DHT Holdings, Inc.（HIGH_FLOAT_TURNOVER|SHORT_CROWDING）、LTC Properties, Inc. Common Stock（SHORT_CROWDING）、Ironwood Pharmaceuticals, Inc. - Class A Common Stock（SHORT_CROWDING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
+監視対象の浮動株比率カバレッジは76.9%、空売り需給は28.8%、当日出来高比較は76.9%です。 例外観測はCarter Bankshares, Inc. - Common Stock（SHORT_CROWDING）、DHT Holdings, Inc.（HIGH_FLOAT_TURNOVER|SHORT_CROWDING）、Millrose Properties, Inc. Class A Common Stock（SHORT_CROWDING）、National Health Investors, Inc. Common Stock（SHORT_CROWDING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
 浮動株・出来高・空売りの観測は、銘柄ランキング、ファンダメンタルズ評価、投資仮説を変更しません。
 
 ## 今日の注意点
 
-- **WARNING** SEC 10-Q filing — 売買指示ではなく確認対象です。
-- **WARNING** SEC 10-Q filing — 売買指示ではなく確認対象です。
-- **WARNING** SEC 8-K filing — 売買指示ではなく確認対象です。
-- **WARNING** SEC 8-K filing — 売買指示ではなく確認対象です。
+- **WARNING** SEC 6-K filing — 売買指示ではなく確認対象です。
+- **WARNING** SEC 6-K filing — 売買指示ではなく確認対象です。
+- **WARNING** ANYCOLOR（5032）、VTuberのライブや関連グッズが好調、2Q売上高・営業利益が想定超え 通期予想を上方修正 - ログミーFinance — 売買指示ではなく確認対象です。
+- **WARNING** Treasury yield volatility is unusually high — 売買指示ではなく確認対象です。
 
 ## 調査の入口
 
-- 日本：MAEZAWA Holdings CO.,LTD.、MIZUHO MEDY CO.,LTD.、Ichiyoshi Securities Co.,Ltd.、Strike Group Co.,Ltd.
-- 米国：Carter Bankshares, Inc. - Common Stock、Scorpio Tankers Inc. Common Shares、DHT Holdings, Inc.、LTC Properties, Inc. Common Stock
+- 日本：MAEZAWA Holdings CO.,LTD.、MIZUHO MEDY CO.,LTD.、Strike Group Co.,Ltd.、Ichiyoshi Securities Co.,Ltd.
+- 米国：Carter Bankshares, Inc. - Common Stock、Scorpio Tankers Inc. Common Shares、LTC Properties, Inc. Common Stock、DHT Holdings, Inc.
 
 上記は買いリストではありません。現在価格、最新決算、開示、保有資産との重複を確認するための調査対象です。
 
@@ -57,15 +57,15 @@ SQは短期需給の補助レイヤーです。銘柄ランキング、ファン
 <!-- PAYPAY_SWING_START -->
 ## PayPay Swing
 
-- 監視判定: **WAIT_RESEARCH** — 首位スタンダードは38.8点だが確認閾値未達
-- 上位: スタンダード 38.8 / 金（ゴールド） 38.7 / テクノロジー 36.0
+- 監視判定: **WAIT_RESEARCH** — 首位スタンダードは34.6点だが確認閾値未達
+- 上位: スタンダード 34.6 / 金（ゴールド） 34.3 / テクノロジー 31.4
 - 数か月スイングのため日次は監視、週次でまとめて再評価。WAITを常に有効な選択肢とします。
 - 暗号資産コースはスプレッド負担をコストスコアに反映しています。
 <!-- PAYPAY_SWING_END -->
 
 ## 判断の確からしさ
 
-データ品質は83.0%。9515銘柄中5254銘柄を採点し、価格欠損率は9.3%です。
+データ品質は83.0%。9514銘柄中5232銘柄を採点し、価格欠損率は9.3%です。
 公式財務データが不足する場合は、証券会社画面と企業の公式開示を確認するまで注文しません。
 
-生成時刻（UTC）：2026-12-09T22:33:00+00:00
+生成時刻（UTC）：2026-12-11T00:16:53+00:00
