@@ -1,69 +1,69 @@
 {
-  "generated_at_jst": "2026-12-11T09:16:54+09:00",
+  "generated_at_jst": "2026-12-12T09:35:26+09:00",
   "data_status": "ok",
-  "review_day": true,
+  "review_day": false,
   "research_status": {
     "status": "WAIT_RESEARCH",
     "leader": null,
-    "reason": "首位スタンダードは34.6点だが確認閾値未達",
-    "margin": 0.36
+    "reason": "首位金（ゴールド）は39.2点だが確認閾値未達",
+    "margin": 2.29
   },
   "ranking": [
-    {
-      "key": "STANDARD",
-      "label": "スタンダード",
-      "ticker": "SPY",
-      "close": 703.5,
-      "data_date": "2026-12-10",
-      "momentum": 22.08,
-      "macro": 37.24,
-      "trend": 6.18,
-      "risk": 72.48,
-      "cost": 91.0,
-      "round_trip_cost_pct": 1.0,
-      "total": 34.62
-    },
     {
       "key": "GOLD",
       "label": "金（ゴールド）",
       "ticker": "GLD",
-      "close": 338.1400146484375,
-      "data_date": "2026-12-10",
-      "momentum": 17.91,
-      "macro": 54.53,
-      "trend": 0.0,
-      "risk": 52.61,
+      "close": 340.7900085449219,
+      "data_date": "2026-12-11",
+      "momentum": 29.56,
+      "macro": 55.81,
+      "trend": 2.0,
+      "risk": 53.79,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 34.26
+      "total": 39.18
+    },
+    {
+      "key": "STANDARD",
+      "label": "スタンダード",
+      "ticker": "SPY",
+      "close": 705.2899780273438,
+      "data_date": "2026-12-11",
+      "momentum": 22.28,
+      "macro": 45.88,
+      "trend": 6.32,
+      "risk": 72.58,
+      "cost": 91.0,
+      "round_trip_cost_pct": 1.0,
+      "total": 36.89
     },
     {
       "key": "TECH",
       "label": "テクノロジー",
       "ticker": "QQQ",
-      "close": 632.5999755859375,
-      "data_date": "2026-12-10",
-      "momentum": 18.82,
-      "macro": 38.36,
-      "trend": 1.96,
-      "risk": 57.13,
+      "close": 640.5700073242188,
+      "data_date": "2026-12-11",
+      "momentum": 20.31,
+      "macro": 48.22,
+      "trend": 2.59,
+      "risk": 57.55,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 31.38
+      "total": 34.54
     },
     {
       "key": "BTC",
       "label": "ビットコイン",
       "ticker": "BTC-USD",
-      "close": 46902.9609375,
-      "data_date": "2026-12-11",
+      "close": 47225.44921875,
+      "data_date": "2026-12-12",
       "momentum": 0.0,
-      "macro": 27.13,
+      "macro": 35.95,
       "trend": 0.0,
-      "risk": 9.52,
+      "risk": 9.93,
       "cost": 20.82,
       "round_trip_cost_pct": 8.8,
-      "total": 9.82
+      "total": 12.06
     }
   ],
   "source_health": [
@@ -71,7 +71,7 @@
       "source": "yfinance:GLD",
       "status": "ok",
       "records": 251,
-      "fetched_at": "2026-12-11T00:16:54+00:00",
+      "fetched_at": "2026-12-12T00:35:26+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -79,7 +79,7 @@
       "source": "yfinance:QQQ",
       "status": "ok",
       "records": 251,
-      "fetched_at": "2026-12-11T00:16:54+00:00",
+      "fetched_at": "2026-12-12T00:35:26+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -87,7 +87,7 @@
       "source": "yfinance:SPY",
       "status": "ok",
       "records": 251,
-      "fetched_at": "2026-12-11T00:16:54+00:00",
+      "fetched_at": "2026-12-12T00:35:26+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -95,7 +95,7 @@
       "source": "yfinance:BTC-USD",
       "status": "ok",
       "records": 365,
-      "fetched_at": "2026-12-11T00:16:54+00:00",
+      "fetched_at": "2026-12-12T00:35:26+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -103,7 +103,7 @@
       "source": "yfinance:^TNX",
       "status": "ok",
       "records": 252,
-      "fetched_at": "2026-12-11T00:16:54+00:00",
+      "fetched_at": "2026-12-12T00:35:26+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -111,7 +111,7 @@
       "source": "yfinance:DX-Y.NYB",
       "status": "ok",
       "records": 252,
-      "fetched_at": "2026-12-11T00:16:54+00:00",
+      "fetched_at": "2026-12-12T00:35:26+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -119,7 +119,7 @@
       "source": "yfinance:^VIX",
       "status": "ok",
       "records": 255,
-      "fetched_at": "2026-12-11T00:16:54+00:00",
+      "fetched_at": "2026-12-12T00:35:26+00:00",
       "error": "",
       "source_tier": "secondary"
     }

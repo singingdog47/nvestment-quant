@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "graded_n": 1,
-  "pending_n": 0,
+  "pending_n": 1,
   "accuracy": 1.0,
   "mean_brier": 0.20249999999999996,
   "calibrated": false,

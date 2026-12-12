@@ -1,7 +1,7 @@
 ﻿source,status,fetched_at,records,error,source_tier
-TDnet,ok,2026-12-11T11:35:59+00:00,0,,primary
-EDINET,ok,2026-12-11T11:36:02+00:00,4,,primary
-SEC,partial,2026-12-11T11:36:08+00:00,40,RCBC:CIK missing,primary
-CompanyIR,ok,2026-12-11T11:36:09+00:00,0,,primary
-NewsRSS,ok,2026-12-11T11:36:09+00:00,57,,secondary
-yfinance,ok,2026-12-11T11:36:24+00:00,40,,secondary
+TDnet,ok,2026-12-12T00:34:03+00:00,0,,primary
+EDINET,ok,2026-12-12T00:34:08+00:00,4,,primary
+SEC,partial,2026-12-12T00:34:12+00:00,38,RCBC:CIK missing,primary
+CompanyIR,ok,2026-12-12T00:34:17+00:00,0,,primary
+NewsRSS,ok,2026-12-12T00:34:17+00:00,58,,secondary
+yfinance,ok,2026-12-12T00:34:28+00:00,40,,secondary

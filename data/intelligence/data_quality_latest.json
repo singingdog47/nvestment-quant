@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T11:36:24+00:00",
+  "generated_at": "2026-12-12T00:34:28+00:00",
   "targets": 52,
   "portfolio_targets": 0,
-  "events": 101,
+  "events": 100,
   "primary_source_health": 1.0,
   "configured_primary_sources": 4,
   "optional_primary_sources_unconfigured": [],

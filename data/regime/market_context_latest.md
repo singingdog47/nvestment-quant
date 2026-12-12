@@ -1,47 +1,47 @@
 # Market Regime v1.5
 
 - Label: **DEFENSIVE**
-- Score: **38.78**
+- Score: **39.4**
 - Confidence: **1.0**
 - Actionable: **True**
 - Data status: **ok**
-- Flags: TREASURY_VOLATILITY_SHOCK
+- Flags: none
 
 ## Components
-- trend: 0.3634350926702039
-- stress: 65.775
-- participation: 37.09154113557358
-- liquidity: 55.41712255456348
-- positioning: 64.95997720333634
+- trend: 4.628411851314474
+- stress: 69.3575
+- participation: 34.6568513795502
+- liquidity: 49.931599320329454
+- positioning: 62.495955222488874
 
 ## SQ execution overlay
-- Active: **True**
-- Next major SQ: **2026-12-11**
-- Days to SQ: **0**
-- Execution caution: **3.75/15.0**
-- Confidence: **0.25**
+- Active: **False**
+- Next major SQ: **2027-03-12**
+- Days to SQ: **90**
+- Execution caution: **0.0/15.0**
+- Confidence: **0.4**
 - Data status: **partial**
 - Directional bias: **UNDETERMINED**
-- Execution stance: **MILD_CAUTION**
+- Execution stance: **NORMAL**
 - Rule: SQ changes execution timing only; it does not change the security ranking or investment thesis.
 
 ## Evidence
 {
   "trend_series": 4,
-  "vix": 25.5,
-  "hy_oas": 3.65,
-  "ig_oas": 0.95,
-  "treasury_volatility_proxy": 96.592,
-  "treasury_volatility_percentile_rank": 0.9206,
-  "treasury_volatility_stress_score": 30.95,
-  "treasury_volatility_as_of_date": "2026-12-10",
+  "vix": 23.25,
+  "hy_oas": 3.76,
+  "ig_oas": 0.97,
+  "treasury_volatility_proxy": 86.508,
+  "treasury_volatility_percentile_rank": 0.7897,
+  "treasury_volatility_stress_score": 40.77,
+  "treasury_volatility_as_of_date": "2026-12-11",
   "treasury_volatility_status": "ok",
   "treasury_volatility_is_ice_move": false,
-  "breadth_n": 9514,
+  "breadth_n": 9512,
   "breadth_status": "ok",
-  "breadth_source_as_of_utc": "2026-12-11T00:14:38.496655+00:00",
+  "breadth_source_as_of_utc": "2026-12-12T00:33:18.212360+00:00",
   "nfci": -0.422,
-  "volume_ratio20_mean": 1.0615780638640868,
+  "volume_ratio20_mean": 0.9244399830082364,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22
