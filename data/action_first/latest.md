@@ -1,27 +1,20 @@
 # 売買判断優先・市場急変チェック
 
-生成（UTC）：2026-12-11T15:23:52.362194+00:00
-**危機判定：DEFENSIVE**
-**判断：RISK_REDUCTION_REVIEW**
+生成（UTC）：2026-12-14T05:47:41.461521+00:00
+**危機判定：CAUTION**
+**判断：NO_FORCED_TRADE**
 
 ## 急変要因
-- NASDAQが-3%以下
-- S&P500が-2.5%以下
-- VIXが25以上
 - 日経円建て先物(CME)が-1.5%以下
-- NASDAQが-2%以下
-- S&P500が-1.5%以下
-- VIXが20以上
 
 ## データ基準時刻・品質
-- NIKKEI_FUT: OK / -1.524% / 2026-12-11T15:13:47+00:00 / 
-- NASDAQ: OK / -3.1% / 2026-12-11T15:23:47+00:00 / 
-- SP500: OK / -3.269% / 2026-12-11T15:23:51+00:00 / 
-- VIX: OK / 10.189% / 2026-12-11T15:08:46+00:00 / 
+- NIKKEI_FUT: OK / -2.724% / 2026-12-14T05:37:27+00:00 / 
+- NASDAQ: UNVERIFIED / N/A% / 2026-12-11T22:15:59+00:00 / stale or future timestamp; excluded from decisions
+- SP500: UNVERIFIED / N/A% / 2026-12-11T21:39:52+00:00 / stale or future timestamp; excluded from decisions
+- VIX: UNVERIFIED / N/A% / 2026-12-11T21:15:01+00:00 / stale or future timestamp; excluded from decisions
 
 ## 売買判断まとめ
-- 新規買い原則停止
-- 未約定買い注文を再評価
-- 保有銘柄の撤退条件と売却数量を決定
+- 新規買いは期待値とリスクを再検討
+- 保有銘柄の損失制限条件を点検
 
 **個別銘柄・数量・成行/指値は非公開PF、注文履歴、最新板を照合して決定。自動売買なし。**
