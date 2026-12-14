@@ -1,13 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-14T05:47:41.461521+00:00",
+  "generated_at_utc": "2026-12-14T10:04:29.483636+00:00",
   "risk_level": "CAUTION",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [
-    "日経円建て先物(CME)が-1.5%以下"
+    "日経円建て先物(CME)が-1.5%以下",
+    "VIXが20以上"
   ],
   "verified_feeds": [
-    "NIKKEI_FUT"
+    "NIKKEI_FUT",
+    "VIX"
   ],
   "feeds": {
     "NIKKEI_FUT": {
@@ -15,11 +17,11 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-14T05:37:27+00:00",
-      "age_minutes": 10.2,
-      "price": 58755.0,
+      "as_of_utc": "2026-12-14T09:54:01+00:00",
+      "age_minutes": 10.5,
+      "price": 58900.0,
       "previous_close": 60400.0,
-      "change_pct": -2.724
+      "change_pct": -2.483
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -27,7 +29,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-11T22:15:59+00:00",
-      "age_minutes": 3331.7,
+      "age_minutes": 3588.5,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
@@ -36,17 +38,19 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-11T21:39:52+00:00",
-      "age_minutes": 3367.8,
+      "age_minutes": 3624.6,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-12-11T21:15:01+00:00",
-      "age_minutes": 3392.7,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-12-14T09:49:16+00:00",
+      "age_minutes": 15.2,
+      "price": 22.8,
+      "previous_close": 21.83,
+      "change_pct": 4.443
     }
   },
   "recommended_actions": [
