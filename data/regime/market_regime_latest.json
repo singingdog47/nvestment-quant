@@ -1,12 +1,12 @@
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-12T00:33:20+00:00",
-  "generated_at_utc": "2026-12-12T00:33:20+00:00",
-  "date_jst": "2026-12-12",
+  "generated_at": "2026-12-14T09:59:54+00:00",
+  "generated_at_utc": "2026-12-14T09:59:54+00:00",
+  "date_jst": "2026-12-14",
   "data_status": "ok",
   "regime_label": "DEFENSIVE",
-  "regime_score": 39.4,
+  "regime_score": 39.05,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -23,15 +23,15 @@
   "sq_execution_caution_flag": false,
   "regime_flags": [],
   "components": {
-    "trend": 4.628411851314474,
-    "stress": 69.3575,
+    "trend": 1.5108058235190338,
+    "stress": 69.6200002861023,
     "participation": 34.6568513795502,
-    "liquidity": 49.931599320329454,
+    "liquidity": 53.427308930206586,
     "positioning": 62.495955222488874
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 23.25,
+    "vix": 22.899999618530273,
     "hy_oas": 3.76,
     "ig_oas": 0.97,
     "treasury_volatility_proxy": 86.508,
@@ -44,7 +44,7 @@
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-12T00:33:18.212360+00:00",
     "nfci": -0.422,
-    "volume_ratio20_mean": 0.9244399830082364,
+    "volume_ratio20_mean": 1.0118327232551647,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -64,8 +64,8 @@
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-11",
-    "jpx_official_turnover_million_jpy": 8408080.0,
+    "jpx_official_turnover_date": "2026-12-14",
+    "jpx_official_turnover_million_jpy": 7027575.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -73,9 +73,9 @@
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-12",
+      "as_of_date": "2026-12-14",
       "next_major_sq_date": "2027-03-12",
-      "days_to_sq": 90,
+      "days_to_sq": 88,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -87,7 +87,7 @@
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 59814.0390625,
+        "spot": 58683.55859375,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,

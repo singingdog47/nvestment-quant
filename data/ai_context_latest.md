@@ -6,12 +6,12 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-12T00:33:20+00:00",
-  "generated_at_utc": "2026-12-12T00:33:20+00:00",
-  "date_jst": "2026-12-12",
+  "generated_at": "2026-12-14T09:59:54+00:00",
+  "generated_at_utc": "2026-12-14T09:59:54+00:00",
+  "date_jst": "2026-12-14",
   "data_status": "ok",
   "regime_label": "DEFENSIVE",
-  "regime_score": 39.4,
+  "regime_score": 39.05,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -28,15 +28,15 @@ Generated quality score: **0.830** / actionable=True
   "sq_execution_caution_flag": false,
   "regime_flags": [],
   "components": {
-    "trend": 4.628411851314474,
-    "stress": 69.3575,
+    "trend": 1.5108058235190338,
+    "stress": 69.6200002861023,
     "participation": 34.6568513795502,
-    "liquidity": 49.931599320329454,
+    "liquidity": 53.427308930206586,
     "positioning": 62.495955222488874
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 23.25,
+    "vix": 22.899999618530273,
     "hy_oas": 3.76,
     "ig_oas": 0.97,
     "treasury_volatility_proxy": 86.508,
@@ -49,7 +49,7 @@ Generated quality score: **0.830** / actionable=True
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-12T00:33:18.212360+00:00",
     "nfci": -0.422,
-    "volume_ratio20_mean": 0.9244399830082364,
+    "volume_ratio20_mean": 1.0118327232551647,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -69,8 +69,8 @@ Generated quality score: **0.830** / actionable=True
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-11",
-    "jpx_official_turnover_million_jpy": 8408080.0,
+    "jpx_official_turnover_date": "2026-12-14",
+    "jpx_official_turnover_million_jpy": 7027575.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -78,9 +78,9 @@ Generated quality score: **0.830** / actionable=True
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-12",
+      "as_of_date": "2026-12-14",
       "next_major_sq_date": "2027-03-12",
-      "days_to_sq": 90,
+      "days_to_sq": 88,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -92,7 +92,7 @@ Generated quality score: **0.830** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 59814.0390625,
+        "spot": 58683.55859375,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -148,7 +148,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-12T00:34:28+00:00",
+  "generated_at": "2026-12-14T10:00:57+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -192,10 +192,10 @@ Generated quality score: **0.830** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=4 / tier=primary
-- SEC: partial / records=38 / tier=primary / RCBC:CIK missing
+- EDINET: ok / records=7 / tier=primary
+- SEC: partial / records=35 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=58 / tier=secondary
+- NewsRSS: ok / records=54 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
@@ -270,16 +270,10 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
-- [CRITICAL] 3563 FOOD & LIFE COMPANIES | Fri, 12 Jun 2026 | guidance | 【Food & Life Companies FY2026 Q2 決算説明会】海外スシロー営業利益が国内超え、通期計画を80億円上方修正、増配・株式分割も発表 - BigGo ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kbFpTSlZQcWVMRG5SMzl2WVZ0bTNKVTNOV3Voel9fVHpRVXBFUmtVb3lHMUdUN3JHRlJaa293akR6SFhIOVZHbDN1aTVuWUJDUlJ3b0owUVhDRzZwSDZB?oc=5
+- [CRITICAL] 4063 信越化学工業 | Fri, 30 Oct 2026 | guidance | 信越化学工業(4063) 電子材料部門の想定以上の好調を受け、業績予想を上方修正 - QUICK Money World | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtU0QtZkNiejUtR1BiQTdQZHYtUzAtMlRJcEZ0dXpTQnZxV0dlX2w1VFo2QmZjd2tlSkJ5d3lDal8wekM1UE1lTjg3b0hKQlJYUjRVbldn?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Sun, 06 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
 - [CRITICAL] 5032 ANYCOLOR | Thu, 10 Dec 2026 | guidance | ANYCOLOR（5032）、VTuberのライブや関連グッズが好調、2Q売上高・営業利益が想定超え 通期予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE9STVIxNUpGLWl6N1lLWXQzcW9fN1loWE9PRnpTbWdLZ01QclBtN0RfTExSVThZUnRxM0hEWE1YeHI3emZtLVNQNGt1NUJPaF9yRnc?oc=5
-- [CRITICAL] 9433 KDDI | Wed, 09 Dec 2026 | mna | カカクコムのTOBでEQTが3,750円に引き上げ KDDIは「対抗提案に応じる条項」を削除（ビジネス＋IT） - Yahoo!ニュース | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMif0FVX3lxTFB1ajZWdjJFVEpaZFpoeHFjYy1rRU9uaGJzOTJWOXRpMXZvNk80N3paaHBLaXVVZzJSNDdEdll6OFVHT09ldldncGJ4b29seDhGM3BmLWJyVXYxVUhNUk9nSUdldnVhZloyUWtEM19oVExkNEVqZk9LUjNvbnFGZ1U?oc=5
-- [CRITICAL] 5032 ANYCOLOR | Wed, 09 Dec 2026 | earnings | ＡＮＹＣＯＬＯＲ[5032]：2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（非連結） 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1MV25TQ0ZSN0M0WVVXUmtLYWhzc082dXBmQVp0VkZNYkNMaXNjLWVCWlFIWEwzcVBHSU95MzRqTVBzZ0w0OWN4aXhBWUxTTzQwbEtmVGRMczB0bVdxamZFRC1mY0dtcmJBb2c?oc=5
-- [CRITICAL] 5032 ANYCOLOR | Wed, 09 Dec 2026 | guidance | ANYCOLOR、27年4月期通期の業績予想を上方修正 売上高・利益ともに従来のレンジ予想の上限を上回る見通しに コマースとイベントの好調続く - gamebiz【ゲームビズ】 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMkRCTnFoWEdvdjN6dFZhV3FCbjQ0ekNtRndmQ0t1NlB6cklpQTZpdi1laS1NTjRVTUtFVnNWclNrSUdm?oc=5
-- [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-10-28 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/stng6k-q32026epr.htm
-- [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-10-29 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000090/care-20261028.htm
-- [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-10-29 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000089/care-20261029.htm
 - [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm
 - [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-20261103x8k.htm
 - [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000094/care-20261103.htm
@@ -319,7 +313,13 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] 5032 ANYCOLOR | 2026-12-09 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZMS0
 - [HIGH] FRO Frontline Plc Ordinary Shares | 2026-12-09 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/913290/000091957426008405/p15180599_6-k.htm
 - [HIGH] 8766 東京海上ホールディングス | 2026-12-10 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZMZ2
+- [HIGH] 3099 三越伊勢丹ホールディングス | 2026-12-14 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8B
+- [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 半期報告書－第59期(2026/05/01－2027/04/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNLL
+- [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8Q
 - [HIGH] 8622 水戸証券 | Sat, 07 Mar 2026 | dividend | 水戸証券(8622)、4期連続となる「増配」を発表し、配当利回り5.9％に！ 年間配当は4年で3.0倍に増加、2026年3月期は前期比13円増の｢1株あたり43円｣に！ - ダイヤモンド・オンライン | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hN2dNanhnWGxoWUxBZ0JIaXpYYjUxU29WY2V4SDVrV05QZGV2OEFSbnFpS1ZyUHllaUJod0EycUgxUFA5ak4zVktwZ3Jjb1M2SjFN?oc=5
+- [HIGH] 8766 東京海上ホールディングス | Sat, 12 Dec 2026 | dividend | 東京海上HD株を2024年1月に100株、1回の配当は6250円→1万2250円に。新NISAなら6回で5万7500円（LIMO） - Yahoo!ニュース | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMy1sQzczOEVpdGtEM1NOblI1TDU3MTlqMVNNc2Noc3kyNHIteFY0Vkc0THdac3QxYnlNdEsxZ0xlQjdiNEpPMXpWejNRalgyRVdnT0FKTnhvMWxkSzluMldnV0NFdHFCVkp6eF9obVJtSFJpQURWRWxMMUE3NlU?oc=5
+- [HIGH] 3099 三越伊勢丹ホールディングス | Tue, 01 Dec 2026 | buyback | 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQVVtYzY3cy05QkFGOVNwNnZLX3g0MlgzTWdXMER4anpHazQ0MWh0d2VtYl9ZZE9vb2o0cnNyN0JZbUh2enhrZlBjc1U5LXBjUWtjVWdBc3VOTENUOUstU1U1WVVJUjlSU2c?oc=5
+- [HIGH] 8622 水戸証券 | Tue, 24 Nov 2026 | buyback | 水戸証券[8622]：自己株式の取得状況および取得終了に関するお知らせ 2026年11月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBvd3h5MDRTLXM4UmZ2NEptR3RfcmU3WkN2dGhPSmhfWTFHcU5DLVg0TVdGcUtDNUNrbGtPeVYxMVhtRkpJMFdtNVRPdWN3SGR0blFHTVZPRERBdmJNcHREakhzTjNWRmZ6Q3c?oc=5
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.

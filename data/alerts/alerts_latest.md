@@ -1,57 +1,79 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-12T00:34:28+00:00
+Generated: 2026-12-14T10:00:58+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 4
-- WATCH: 18
+- WARNING: 5
+- WATCH: 28
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [ANYCOLOR]: ＡＮＹＣＯＬＯＲ[5032]：2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（非連結） 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for ANYCOLOR.
-- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [Archimedes Tech SPAC Partners III Co. - Ordinary Share]: SEC 10-Q filing
-  - New company event detected for Archimedes Tech SPAC Partners III Co. - Ordinary Share.
-- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [ANYCOLOR]: ANYCOLOR、27年4月期通期の業績予想を上方修正 売上高・利益ともに従来のレンジ予想の上限を上回る見通しに コマースとイベントの好調続く - gamebiz【ゲームビズ】
-  - New company event detected for ANYCOLOR.
-- **WARNING** COMPANY_EVENT/EVENT_MNA [KDDI]: カカクコムのTOBでEQTが3,750円に引き上げ KDDIは「対抗提案に応じる条項」を削除（ビジネス＋IT） - Yahoo!ニュース
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ、キオクシアＨＤ◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLOR、2027年4月期は増収減益から一転して増収増益見通しに 修正後の中間期の利益進捗率は55％に到達 - gamebiz【ゲームビズ】
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 2025年度「経営マネジメント講座」受講生による同窓会・KDDI高輪本社見学会を開催しました。 - 埼玉大学
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: サステナビリティファイナンス 2025年3月期・2026年3月期 - KDDI
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 顔認証で運転リスク可視化、NECなど共同開発 - LOGISTICS TODAY
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 2026 女子世界クラブ選手権大会～NEC川崎 第3戦試合結果～｜SV.LEAGUE 公式サイト - ジャパンバレーボールリーグ
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC Innovation Day 2026 開催 - NEC
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 「三國志」シリーズ40周年を記念して 金箔を使用した限定40点のアート商品を予約開始！ - コーエーテクモゲームス
-  - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 【KT App】領主からの質問・要望に黒田運営Pが回答！“『信長の野望 覇道』4周年記念公式オフ会”アフターレポート＆出演者インタビューをお届け（抜粋版） - コーエーテクモゲームス
-  - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: コミックマーケット109出展情報公開！ - コーエーテクモゲームス
-  - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: (株)ライフドリンクカンパニー【2585】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
-  - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: 「安さのその先へ」──ライフドリンク カンパニーの成長を支える「脱付加価値戦略」とは - ECのミカタ
-  - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: (株)三越伊勢丹ホールディングス【3099】：決算情報 - Yahoo!ファイナンス
+- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [東京海上ホールディングス]: 東京海上HD株を2024年1月に100株、1回の配当は6250円→1万2250円に。新NISAなら6回で5万7500円（LIMO） - Yahoo!ニュース
+  - New company event detected for 東京海上ホールディングス.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [NIHON HOUSE HOLDINGS CO.,LTD.]: 半期報告書－第59期(2026/05/01－2027/04/30)
+  - New company event detected for NIHON HOUSE HOLDINGS CO.,LTD..
+- **WARNING** COMPANY_EVENT/EVENT_FILING [NIHON HOUSE HOLDINGS CO.,LTD.]: 確認書
+  - New company event detected for NIHON HOUSE HOLDINGS CO.,LTD..
+- **WARNING** COMPANY_EVENT/EVENT_FILING [三越伊勢丹ホールディングス]: 自己株券買付状況報告書（法２４条の６第１項に基づくもの）
   - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス[3099]：第18回定時株主総会招集ご通知および株主総会資料 2026年5月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 株式会社三越伊勢丹ホールディングス 会社説明会【IR広告】 - トウシル
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業の60代後半、担当部長級の年収は？【1万件の口コミ情報データ】 | ダイヤモンド・口コミ情報 - ダイヤモンド・オンライン
+- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [信越化学工業]: 信越化学工業(4063) 電子材料部門の想定以上の好調を受け、業績予想を上方修正 - QUICK Money World
   - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 創業100周年の信越化学工業 上越市と新潟県に計1億円寄付 - 上越妙高タウン情報
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！ - PR TIMES
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: 本日の注目個別銘柄：ANYCOLOR、ハーモニック、ハピネットなど - 株探
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ[5032]：確認書 (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 今年1年のご褒美に。今日も、スシろー！「特ネタ大とろ」がなんと半額！税込180円～で登場 “あわび”は税込110円～、“生本ずわい蟹”も税込150円～！ | 株式会社FOOD & LIFE COMPANIESのプレスリリース - PR TIMES
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 【現地レポート】Skydio Ascend 2026 - KDDIスマートドローン株式会社
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 外部評価・イニシアチブ - KDDI
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 情報セキュリティとプライバシーの保護 - KDDI
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 《KDDI社長が謝罪》モンゴル自然保護区53万haが“大炎上” 「魚を釣るため」と中国メディアがセンセーショナルに報じて… - Yahoo!ニュース
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDIがドローンのオンデマンドサービス、全国1000カ所のポート設置を目指す - 日経クロステック
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始 - NEC
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 世界クラブ選手権女子2026 結果ご報告 | ニュース - NECレッドロケッツ川崎公式サイト
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECの「AI社員だけの組織」の成果は？ 200体以上のAIエージェントを統治する「AIOC」も披露 - ビジネスネットワーク
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC、AI部署運営に人の管理 稼働状況や仕事の品質監視も（共同通信） - Yahoo!ニュース
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 再生プラ循環､産廃事業者も履歴共有 NECがデータ基盤 - 日本経済新聞
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: ビリングシステム[3623]：「ATM PayB」取扱いに関するほくほくフィナンシャルグループの北陸銀行、北海道銀行との業務提携のお知らせ 2026年12月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for ほくほくフィナンシャルグループ.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: (株)コーエーテクモホールディングス【3635】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 「The Game Awards 2026」Best Family Game・Best Sim/Strategyを『ぽこ あ ポケモン』が受賞 - コーエーテクモゲームス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: (株)三越伊勢丹ホールディングス【3099】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 【69%OFFで3099円！Amazon特選タイムセール】ベストセラー1位の電熱ベスト！通勤・通学・屋外作業・雪山で大活躍 - ウォーカープラス
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス FY2026 Q2 決算説明会 - BigGo ファイナンス
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業の60代後半、担当部長級の年収は？【1万件の口コミ情報データ】 - ダイヤモンド・オンライン
   - New company event detected for 信越化学工業.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス[8766]の株価・株主優待など。 - 日本経済新聞
+  - New company event detected for 東京海上ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス(株)【6965】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス(株)【6965】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス主役へ 「光でなければ成り立たない」、V字回復の先 - 日経クロステック
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス、スイスに医療用超短パルスレーザー工場を新設 - OPTRONICS ONLINE
+  - New company event detected for 浜松ホトニクス.
 - **WATCH** VOLATILITY/VIX_WATCH: VIX requires monitoring
   - VIX exceeded the watch threshold.
 
