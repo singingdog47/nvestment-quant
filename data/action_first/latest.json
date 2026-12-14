@@ -1,14 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-14T10:04:29.483636+00:00",
+  "generated_at_utc": "2026-12-14T14:31:08.365130+00:00",
   "risk_level": "CAUTION",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [
     "日経円建て先物(CME)が-1.5%以下",
+    "S&P500が-1.5%以下",
     "VIXが20以上"
   ],
   "verified_feeds": [
     "NIKKEI_FUT",
+    "NASDAQ",
+    "SP500",
     "VIX"
   ],
   "feeds": {
@@ -17,40 +20,44 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-14T09:54:01+00:00",
-      "age_minutes": 10.5,
-      "price": 58900.0,
+      "as_of_utc": "2026-12-14T14:19:55+00:00",
+      "age_minutes": 11.2,
+      "price": 58770.0,
       "previous_close": 60400.0,
-      "change_pct": -2.483
+      "change_pct": -2.699
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-12-11T22:15:59+00:00",
-      "age_minutes": 3588.5,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-12-14T14:31:02+00:00",
+      "age_minutes": 0.1,
+      "price": 23647.145,
+      "previous_close": 23826.04,
+      "change_pct": -0.751
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-12-11T21:39:52+00:00",
-      "age_minutes": 3624.6,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-12-14T14:31:07+00:00",
+      "age_minutes": 0.0,
+      "price": 7083.42,
+      "previous_close": 7222.54,
+      "change_pct": -1.926
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-14T09:49:16+00:00",
-      "age_minutes": 15.2,
-      "price": 22.8,
+      "as_of_utc": "2026-12-14T14:16:01+00:00",
+      "age_minutes": 15.1,
+      "price": 23.28,
       "previous_close": 21.83,
-      "change_pct": 4.443
+      "change_pct": 6.642
     }
   },
   "recommended_actions": [
