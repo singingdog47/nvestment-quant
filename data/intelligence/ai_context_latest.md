@@ -6,12 +6,12 @@ Generated quality score: **0.830** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-15T03:41:22+00:00",
-  "generated_at_utc": "2026-12-15T03:41:22+00:00",
-  "date_jst": "2026-12-15",
+  "generated_at": "2026-12-15T16:02:00+00:00",
+  "generated_at_utc": "2026-12-15T16:02:00+00:00",
+  "date_jst": "2026-12-16",
   "data_status": "ok",
   "regime_label": "DEFENSIVE",
-  "regime_score": 36.43,
+  "regime_score": 34.37,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -23,20 +23,22 @@ Generated quality score: **0.830** / actionable=True
   },
   "overheated_flag": false,
   "stress_flag": false,
-  "thin_liquidity_flag": false,
+  "thin_liquidity_flag": true,
   "treasury_volatility_shock_flag": false,
   "sq_execution_caution_flag": false,
-  "regime_flags": [],
+  "regime_flags": [
+    "THIN_LIQUIDITY"
+  ],
   "components": {
-    "trend": 1.3851232484246268,
-    "stress": 68.69249954223633,
+    "trend": 1.5108058235190338,
+    "stress": 68.30250062942505,
     "participation": 34.31230430244695,
-    "liquidity": 38.184446015234776,
+    "liquidity": 24.89160877098077,
     "positioning": 62.495955222488874
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 24.610000610351562,
+    "vix": 25.1299991607666,
     "hy_oas": 3.8,
     "ig_oas": 0.99,
     "treasury_volatility_proxy": 84.893,
@@ -49,7 +51,7 @@ Generated quality score: **0.830** / actionable=True
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-15T03:41:19.546376+00:00",
     "nfci": -0.422,
-    "volume_ratio20_mean": 0.6307611503808694,
+    "volume_ratio20_mean": 0.2984402192745192,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -69,8 +71,8 @@ Generated quality score: **0.830** / actionable=True
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-14",
-    "jpx_official_turnover_million_jpy": 7027575.0,
+    "jpx_official_turnover_date": "2026-12-15",
+    "jpx_official_turnover_million_jpy": 7320545.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -78,9 +80,9 @@ Generated quality score: **0.830** / actionable=True
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-15",
+      "as_of_date": "2026-12-16",
       "next_major_sq_date": "2027-03-12",
-      "days_to_sq": 87,
+      "days_to_sq": 86,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -92,7 +94,7 @@ Generated quality score: **0.830** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 58300.6796875,
+        "spot": 58683.55859375,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -148,7 +150,7 @@ Generated quality score: **0.830** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-15T03:42:26+00:00",
+  "generated_at": "2026-12-15T16:03:17+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -159,25 +161,25 @@ Generated quality score: **0.830** / actionable=True
     "v1_3_screening": {
       "status": "ok",
       "path": "data/screening_latest.csv",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_screening_full": {
       "status": "ok",
       "path": "data/screening_full.csv.gz",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_quality": {
       "status": "ok",
       "path": "data/quality_report.json",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_daily_report": {
       "status": "ok",
       "path": "data/daily_report.md",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "fundamentals": {
@@ -192,10 +194,10 @@ Generated quality score: **0.830** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=6 / tier=primary
+- EDINET: ok / records=10 / tier=primary
 - SEC: partial / records=34 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=57 / tier=secondary
+- NewsRSS: ok / records=55 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
@@ -270,8 +272,10 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
-- [CRITICAL] 3635 コーエーテクモホールディングス | Mon, 30 Nov 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の付与に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMnVnQmhEbXdPVTN0WFZ5Z3QwV29FMDlrQ0JmSktsWWp5bjcteHNsZWVEb1NFcU9DZlZQTU45bElsdFFfYWloWUNFckpTUnExSlBLUVF4Vl8zMGViQXFGdk82LXc4eHdOb3c?oc=5
+- [CRITICAL] 6701 NEC | 2026-12-15 | mna | 公開買付報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3N
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Sun, 06 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
+- [CRITICAL] 3635 コーエーテクモホールディングス | Tue, 15 Dec 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5
+- [CRITICAL] 4063 信越化学工業 | Tue, 27 Oct 2026 | earnings | 信越化学工業[4063]：2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年10月27日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcDR4STR3TU1xeG02UW10bGtTVjVjQ2Qzbmw3ZkFIQWhadTdhRFI4aTFHYXR0bVlyYmFmc0R0SXgySE01WGNyenJPT0hVNTIxZGtDcVJaSmF3UzViVDNuZkdNTmJCUWQ0dkE?oc=5
 - [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm
 - [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-20261103x8k.htm
 - [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000094/care-20261103.htm
@@ -312,10 +316,12 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] 3099 三越伊勢丹ホールディングス | 2026-12-14 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8B
 - [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 半期報告書－第59期(2026/05/01－2027/04/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNLL
 - [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8Q
+- [HIGH] 6701 NEC | 2026-12-15 | filing | 変更報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNVI
+- [HIGH] 6701 NEC | 2026-12-15 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3D
+- [HIGH] 3635 コーエーテクモホールディングス | 2026-12-15 | filing | 訂正臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNY3
 - [HIGH] 8766 東京海上ホールディングス | Mon, 14 Dec 2026 | dividend | 東京海上HD株を2024年1月に100株、1回の配当は6250円→1万2250円に。新NISAなら6回で5万7500円（LIMO） - Yahoo!ニュース | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMy1sQzczOEVpdGtEM1NOblI1TDU3MTlqMVNNc2Noc3kyNHIteFY0Vkc0THdac3QxYnlNdEsxZ0xlQjdiNEpPMXpWejNRalgyRVdnT0FKTnhvMWxkSzluMldnV0NFdHFCVkp6eF9obVJtSFJpQURWRWxMMUE3NlU?oc=5
+- [HIGH] 8622 水戸証券 | Sat, 07 Mar 2026 | dividend | 水戸証券(8622)、4期連続となる「増配」を発表し、配当利回り5.9％に！ 年間配当は4年で3.0倍に増加、2026年3月期は前期比13円増の｢1株あたり43円｣に！ - ダイヤモンド・オンライン | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hN2dNanhnWGxoWUxBZ0JIaXpYYjUxU29WY2V4SDVrV05QZGV2OEFSbnFpS1ZyUHllaUJod0EycUgxUFA5ak4zVktwZ3Jjb1M2SjFN?oc=5
 - [HIGH] 8766 東京海上ホールディングス | Sun, 06 Dec 2026 | dividend | 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMif0FVX3lxTFBBbmVkblRmU3BKeHZzX0pPSm1qb0NiN0s4ZWlGSWtHMWgxdUhMYWVVekRXQXVuSjBPdEY0Yl9hWFNuM0huY2I2QnFPaUtWeHYwU2Z4QlYwdGcyVEFCbFYyYTRhZ293N2NRcGVjVjhJeFFETmE3QW5NV2RkU1RjZTQ?oc=5
-- [HIGH] 3099 三越伊勢丹ホールディングス | Tue, 01 Dec 2026 | buyback | 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQVVtYzY3cy05QkFGOVNwNnZLX3g0MlgzTWdXMER4anpHazQ0MWh0d2VtYl9ZZE9vb2o0cnNyN0JZbUh2enhrZlBjc1U5LXBjUWtjVWdBc3VOTENUOUstU1U1WVVJUjlSU2c?oc=5
-- [HIGH] 8622 水戸証券 | Tue, 24 Nov 2026 | buyback | 水戸証券[8622]：自己株式の取得状況および取得終了に関するお知らせ 2026年11月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBvd3h5MDRTLXM4UmZ2NEptR3RfcmU3WkN2dGhPSmhfWTFHcU5DLVg0TVdGcUtDNUNrbGtPeVYxMVhtRkpJMFdtNVRPdWN3SGR0blFHTVZPRERBdmJNcHREakhzTjNWRmZ6Q3c?oc=5
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.
