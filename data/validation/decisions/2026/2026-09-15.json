@@ -280,6 +280,68 @@
           "symbol": "MRP"
         }
       ]
+    },
+    "3m": {
+      "average_benchmark_return": -0.05897617447502246,
+      "average_excess_return": -0.010909789152988458,
+      "average_return": -0.06988596362801092,
+      "benchmark_coverage_n": 4,
+      "evaluated_at": "2026-12-15T03:42:27+00:00",
+      "n": 4,
+      "symbols": [
+        {
+          "benchmark_return": -0.05897617447502246,
+          "benchmark_symbol": "1306.T",
+          "end_price": 709.0,
+          "evaluated_price_date": "2026-12-15",
+          "excess_return": -0.16353313081125564,
+          "max_down": -0.23237872172129004,
+          "max_up": 0.008611376400611936,
+          "rank": 1.0,
+          "return": -0.2225093052862781,
+          "start_price": 911.9080200195312,
+          "symbol": "8622.T"
+        },
+        {
+          "benchmark_return": -0.05897617447502246,
+          "benchmark_symbol": "1306.T",
+          "end_price": 1336.0,
+          "evaluated_price_date": "2026-12-15",
+          "excess_return": -0.12188507699277573,
+          "max_down": -0.18576627391409883,
+          "max_up": 0.023923435665252235,
+          "rank": 2.0,
+          "return": -0.1808612514677982,
+          "start_price": 1630.9813232421875,
+          "symbol": "8624.T"
+        },
+        {
+          "benchmark_return": -0.05897617447502246,
+          "benchmark_symbol": "1306.T",
+          "end_price": 1620.0,
+          "evaluated_price_date": "2026-12-15",
+          "excess_return": 0.40208846119801656,
+          "max_down": -0.005102009834819232,
+          "max_up": 0.34394136838146494,
+          "rank": 3.0,
+          "return": 0.3431122867229941,
+          "start_price": 1206.15380859375,
+          "symbol": "3932.T"
+        },
+        {
+          "benchmark_return": -0.05897617447502246,
+          "benchmark_symbol": "1306.T",
+          "end_price": 3650.0,
+          "evaluated_price_date": "2026-12-15",
+          "excess_return": -0.160309410005939,
+          "max_down": -0.25778656935587296,
+          "max_up": 0.011720324768507373,
+          "rank": 4.0,
+          "return": -0.21928558448096147,
+          "start_price": 4675.205078125,
+          "symbol": "8707.T"
+        }
+      ]
     }
   },
   "policy_guardrails": {

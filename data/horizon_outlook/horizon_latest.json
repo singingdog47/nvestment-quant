@@ -1,16 +1,16 @@
 {
   "version": "1.0.0",
-  "generated_at_utc": "2026-12-12T00:34:28+00:00",
-  "as_of_jst": "2026-12-12",
+  "generated_at_utc": "2026-12-15T03:42:26+00:00",
+  "as_of_jst": "2026-12-15",
   "mode": "RESEARCH_ONLY",
   "source_status": {
     "regime_fresh": true,
     "supply_fresh": true,
     "regime": "DEFENSIVE",
-    "regime_score": 39.4,
+    "regime_score": 36.43,
     "treasury_volatility_shock": false,
     "supply_coverage": {
-      "free_float_ratio": 0.7692307692307693,
+      "free_float_ratio": 0.75,
       "short_interest": 0.28846153846153844,
       "current_vs_average_volume": 0.7692307692307693
     },
@@ -52,41 +52,8 @@
       "trade_policy": "Core accumulation and strategic holdings require separate cash-flow and thesis checks; no long-term directional forecast without evidence."
     }
   ],
-  "prospective_hypotheses": [
-    {
-      "id": "215326237649e29c",
-      "market": "US",
-      "symbol": "STNG",
-      "name": "Scorpio Tankers Inc. Common Shares",
-      "benchmark_symbol": "SPY",
-      "horizon": "short",
-      "validation_horizon": "1w",
-      "metric": "total_return_excess_over_benchmark",
-      "threshold": 0.0,
-      "expected_sign": "negative",
-      "probability": 0.55,
-      "probability_label": "uncalibrated_research_prior_not_estimated_accuracy",
-      "issued_at_utc": "2026-12-12T00:34:28+00:00",
-      "as_of_jst": "2026-12-12",
-      "evidence": {
-        "volume_ratio_30d": 1.7404488217562093,
-        "context_flags": [
-          "HIGH_FLOAT_TURNOVER",
-          "PRICE_DOWN_ON_VOLUME_EXPANSION",
-          "SHORT_INTEREST_RISING",
-          "VOLUME_EXPANSION"
-        ],
-        "data_status": "ok",
-        "confidence": 0.7,
-        "source_retrieved_at": "2026-12-12T00:34:23+00:00",
-        "price_as_of": "2026-12-11T21:00:03+00:00"
-      },
-      "rationale": "Volume expansion and same-direction price movement: continuation hypothesis, not verified net buying/selling.",
-      "falsification": "Relative total return at the existing 1w validation endpoint is >= 0.",
-      "execution": "RESEARCH_ONLY_NO_AUTO_TRADE"
-    }
-  ],
-  "hypothesis_candidates_detected": 1,
+  "prospective_hypotheses": [],
+  "hypothesis_candidates_detected": 0,
   "limits": [
     "Regime confidence describes source coverage, not prediction accuracy.",
     "0.55 is a declared research prior, not a calibrated model probability.",

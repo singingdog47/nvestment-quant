@@ -1,6 +1,6 @@
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-12-12T00:33:18.212360+00:00
+- Data retrieved (UTC): 2026-12-15T03:41:19.546376+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -26,8 +26,8 @@
 
 | Market | Theme | Names in top 20 |
 |---|---|---:|
-| JP | Financials | 5 |
-| JP | Other | 15 |
+| JP | Financials | 3 |
+| JP | Other | 17 |
 | US | Financials | 7 |
 | US | Other | 8 |
 | US | Shipping | 5 |
@@ -36,26 +36,26 @@
 
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
-| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.3 | 100.0 | unchanged |
+| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 78.7 | 100.0 | unchanged |
 | JP | 2 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 75.4 | 99.9 | unchanged |
-| JP | 3 | 6196.T | Strike Group Co.,Ltd. | Other | 74.0 | 99.9 | unchanged |
-| JP | 4 | 6750.T | ELECOM CO.,LTD. | Other | 73.4 | 99.8 | unchanged |
-| JP | 5 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.3 | 99.8 | unchanged |
-| JP | 6 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 72.8 | 99.7 | unchanged |
-| JP | 7 | 8622.T | Mito Securities Co.,Ltd. | Financials | 72.3 | 99.7 | unchanged |
-| JP | 8 | 3252.T | JINUSHI Co.,Ltd. | Other | 71.4 | 99.6 | unchanged |
-| JP | 9 | 1873.T | NIHON HOUSE HOLDINGS CO.,LTD. | Other | 71.3 | 99.6 | unchanged |
-| JP | 10 | 2121.T | MIXI,Inc. | Other | 71.1 | 99.5 | unchanged |
-| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.0 | 100.0 | unchanged |
-| US | 2 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 83.5 | 100.0 | unchanged |
-| US | 3 | DHT | DHT Holdings, Inc. | Shipping | 82.9 | 99.9 | unchanged |
-| US | 4 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.5 | 99.9 | unchanged |
-| US | 8 | TRMD | TORM plc - Class A Common Stock | Other | 80.7 | 99.8 | unchanged |
-| US | 9 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.6 | 99.8 | unchanged |
-| US | 10 | RCBC | River City Bank - Common stock | Financials | 80.3 | 99.7 | unchanged |
-| US | 11 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 79.6 | 99.7 | unchanged |
-| US | 12 | NHI | National Health Investors, Inc. Common Stock | Other | 79.5 | 99.7 | unchanged |
-| US | 15 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.8 | 99.6 | unchanged |
+| JP | 3 | 6196.T | Strike Group Co.,Ltd. | Other | 74.3 | 99.9 | unchanged |
+| JP | 4 | 6750.T | ELECOM CO.,LTD. | Other | 73.9 | 99.8 | unchanged |
+| JP | 5 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 72.6 | 99.8 | unchanged |
+| JP | 6 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 72.1 | 99.7 | unchanged |
+| JP | 7 | 8622.T | Mito Securities Co.,Ltd. | Financials | 72.0 | 99.7 | unchanged |
+| JP | 8 | 1873.T | NIHON HOUSE HOLDINGS CO.,LTD. | Other | 71.4 | 99.6 | unchanged |
+| JP | 9 | 2121.T | MIXI,Inc. | Other | 71.2 | 99.6 | unchanged |
+| JP | 10 | 3252.T | JINUSHI Co.,Ltd. | Other | 71.1 | 99.5 | unchanged |
+| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.4 | 100.0 | unchanged |
+| US | 2 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 83.1 | 100.0 | unchanged |
+| US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 80.8 | 99.9 | unchanged |
+| US | 4 | NHI | National Health Investors, Inc. Common Stock | Other | 80.7 | 99.9 | unchanged |
+| US | 5 | DHT | DHT Holdings, Inc. | Shipping | 80.6 | 99.9 | unchanged |
+| US | 7 | RCBC | River City Bank - Common stock | Financials | 80.0 | 99.8 | unchanged |
+| US | 9 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 79.8 | 99.8 | unchanged |
+| US | 12 | TRMD | TORM plc - Class A Common Stock | Other | 79.3 | 99.7 | unchanged |
+| US | 14 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 78.5 | 99.6 | unchanged |
+| US | 17 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.0 | 99.5 | unchanged |
 
 ## Required manual checks before an order
 
