@@ -1,12 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-15T16:07:24.550004+00:00",
+  "generated_at_utc": "2026-12-15T19:39:44.420113+00:00",
   "risk_level": "CRITICAL",
   "market_decision": "RISK_REDUCTION_REVIEW",
   "risk_drivers": [
     "S&P500が-4%以下",
     "S&P500が-2.5%以下",
-    "VIXが25以上",
     "NASDAQが-2%以下",
     "S&P500が-1.5%以下",
     "VIXが20以上"
@@ -23,44 +22,44 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-15T15:56:53+00:00",
-      "age_minutes": 10.5,
-      "price": 58200.0,
+      "as_of_utc": "2026-12-15T19:28:34+00:00",
+      "age_minutes": 11.2,
+      "price": 58165.0,
       "previous_close": 58170.0,
-      "change_pct": 0.052
+      "change_pct": -0.009
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-15T16:07:19+00:00",
+      "as_of_utc": "2026-12-15T19:39:40+00:00",
       "age_minutes": 0.1,
-      "price": 23360.416,
+      "price": 23336.18,
       "previous_close": 24026.11,
-      "change_pct": -2.771
+      "change_pct": -2.872
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-15T16:07:24+00:00",
+      "as_of_utc": "2026-12-15T19:39:43+00:00",
       "age_minutes": 0.0,
-      "price": 6962.19,
+      "price": 6949.66,
       "previous_close": 7257.08,
-      "change_pct": -4.063
+      "change_pct": -4.236
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-15T15:52:16+00:00",
-      "age_minutes": 15.1,
-      "price": 25.05,
+      "as_of_utc": "2026-12-15T19:24:31+00:00",
+      "age_minutes": 15.2,
+      "price": 24.34,
       "previous_close": 20.73,
-      "change_pct": 20.839
+      "change_pct": 17.414
     }
   },
   "recommended_actions": [
