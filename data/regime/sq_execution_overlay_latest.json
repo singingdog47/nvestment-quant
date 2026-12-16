@@ -16,7 +16,7 @@
   "execution_stance": "NORMAL",
   "directional_bias": "UNDETERMINED",
   "price_structure": {
-    "spot": 57484.78125,
+    "spot": 58033.109375,
     "put_wall": null,
     "call_wall": null,
     "magnet_strike": null,

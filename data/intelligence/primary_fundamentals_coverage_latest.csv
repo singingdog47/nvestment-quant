@@ -13,7 +13,7 @@ code,ticker,name,source,document_id,filed_date,status,net_sales_jpy,operating_in
 3563,3563.T,FOOD & LIFE COMPANIES,watchlist,,,missing,0,0,0,0,0,0
 575A,575A.T,"MAEZAWA Holdings CO.,LTD.",screening,,,missing,0,0,0,0,0,0
 4595,4595.T,"MIZUHO MEDY CO.,LTD.",screening,,,missing,0,0,0,0,0,0
-6196,6196.T,"Strike Group Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
+6196,6196.T,"Strike Group Co.,Ltd.",screening,S100ZO9B,2026-12-16,complete,1,1,1,1,1,1
 6750,6750.T,"ELECOM CO.,LTD.",screening,S100YK25,2026-06-25,complete,1,1,1,1,1,1
 8704,8704.T,"TRADERS HOLDINGS CO.,LTD.",screening,,,missing,0,0,0,0,0,0
 8624,8624.T,"Ichiyoshi Securities Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
