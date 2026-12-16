@@ -1,6 +1,6 @@
 # Supply / Demand Context v1.0
 
-Generated (UTC): 2026-12-16T09:52:45+00:00
+Generated (UTC): 2026-12-16T18:00:07+00:00
 Data status: **partial**
 Scope: public watchlist plus screening leaders; private portfolio excluded
 
@@ -16,16 +16,16 @@ Scope: public watchlist plus screening leaders; private portfolio excluded
 
 ## Notable contexts
 
-- [JP] 三越伊勢丹ホールディングス: VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION (float=91.7%, float turnover=0.6%, volume ratio=2.1891644420371157)
-- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.4%, float turnover=1.0%, volume ratio=1.45098572587784)
-- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=80.9%, float turnover=3.4%, volume ratio=1.0384392139476586)
-- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.9505732711321091)
-- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_CROWDING (float=99.3%, float turnover=1.7%, volume ratio=1.12611341360658)
-- [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=82.2%, float turnover=2.0%, volume ratio=1.2512080142069237)
-- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=0.9892890607948774)
-- [JP] ライフドリンク カンパニー: VOLUME_EXPANSION (float=73.4%, float turnover=1.8%, volume ratio=1.6030017589335308)
-- [US] Scorpio Tankers Inc. Common Shares: HIGH_FLOAT_TURNOVER|SHORT_INTEREST_RISING (float=77.0%, float turnover=2.5%, volume ratio=0.7379321934209974)
-- [US] River City Bank - Common stock: VOLUME_EXPANSION (float=50.5%, float turnover=1.5%, volume ratio=1.8528328198170185)
+- [JP] 三越伊勢丹ホールディングス: VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION (float=91.7%, float turnover=0.6%, volume ratio=2.2074240801316)
+- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.4%, float turnover=1.0%, volume ratio=0.30052525626489573)
+- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=80.9%, float turnover=3.4%, volume ratio=0.2963055104829521)
+- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.19898990172236095)
+- [US] Mechanics Bancorp - Class A Common Stock: TIGHT_FLOAT|SHORT_CROWDING (float=22.4%, float turnover=1.1%, volume ratio=0.47108430490858666)
+- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_CROWDING (float=99.3%, float turnover=1.7%, volume ratio=0.7981776077325815)
+- [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=82.2%, float turnover=2.0%, volume ratio=0.42996949509053156)
+- [US] Radian Group Inc. Common Stock: SHORT_CROWDING (float=98.2%, float turnover=1.2%, volume ratio=0.23697468517297393)
+- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=0.9817012898823783)
+- [JP] ライフドリンク カンパニー: VOLUME_EXPANSION (float=73.4%, float turnover=1.8%, volume ratio=1.5947067593002975)
 
 ## Governance
 

@@ -1,4 +1,5 @@
 code,ticker,source_tier,source,document_id,source_url,filed_date,period_context,currency_unit,extracted_at,net_sales_jpy,operating_income_jpy,net_income_jpy,operating_cash_flow_jpy,assets_jpy,liabilities_jpy
+6196,6196.T,primary,EDINET,S100ZO9B,https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO9B,2026-12-16,CurrentYear,JPY,2026-12-16T17:59:56+00:00,27077100000.0,10401357000.0,7139333000.0,11016948000.0,33829698000.0,8663426000.0
 3932,3932.T,primary,EDINET,S100YLRB,https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100YLRB,2026-06-26,CurrentYear,JPY,2026-10-05T17:26:29+00:00,25856000000.0,7444000000.0,5652000000.0,2693000000.0,62325000000.0,16949000000.0
 6750,6750.T,primary,EDINET,S100YK25,https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100YK25,2026-06-25,CurrentYear,JPY,2026-10-03T00:21:41+00:00,132132000000.0,15524000000.0,20191000000.0,9877000000.0,145205000000.0,37022000000.0
 2585,2585.T,primary,EDINET,S100YIP0,https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100YIP0,2026-06-24,CurrentYear,JPY,2026-10-05T17:26:29+00:00,52651000000.0,5326000000.0,3461000000.0,4951000000.0,47063000000.0,30614000000.0
