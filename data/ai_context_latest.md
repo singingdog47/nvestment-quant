@@ -6,12 +6,12 @@ Generated quality score: **0.838** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-16T17:58:53+00:00",
-  "generated_at_utc": "2026-12-16T17:58:53+00:00",
+  "generated_at": "2026-12-17T02:29:10+00:00",
+  "generated_at_utc": "2026-12-17T02:29:10+00:00",
   "date_jst": "2026-12-17",
   "data_status": "ok",
   "regime_label": "DEFENSIVE",
-  "regime_score": 35.07,
+  "regime_score": 39.24,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -23,35 +23,33 @@ Generated quality score: **0.838** / actionable=True
   },
   "overheated_flag": false,
   "stress_flag": false,
-  "thin_liquidity_flag": true,
+  "thin_liquidity_flag": false,
   "treasury_volatility_shock_flag": false,
   "sq_execution_caution_flag": false,
-  "regime_flags": [
-    "THIN_LIQUIDITY"
-  ],
+  "regime_flags": [],
   "components": {
-    "trend": 1.1273010167227566,
-    "stress": 68.52000040054321,
+    "trend": 8.5725685527841,
+    "stress": 67.32249965667725,
     "participation": 32.56811594202899,
-    "liquidity": 32.239239966626684,
-    "positioning": 62.495955222488874
+    "liquidity": 46.63680788376922,
+    "positioning": 63.262354574592344
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 24.059999465942383,
+    "vix": 23.770000457763672,
     "hy_oas": 3.91,
     "ig_oas": 1.03,
-    "treasury_volatility_proxy": 84.754,
-    "treasury_volatility_percentile_rank": 0.746,
-    "treasury_volatility_stress_score": 44.05,
-    "treasury_volatility_as_of_date": "2026-12-15",
+    "treasury_volatility_proxy": 88.136,
+    "treasury_volatility_percentile_rank": 0.8214,
+    "treasury_volatility_stress_score": 38.39,
+    "treasury_volatility_as_of_date": "2026-12-16",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9510,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-16T17:58:51.415663+00:00",
     "nfci": -0.433,
-    "volume_ratio20_mean": 0.4802059991656671,
+    "volume_ratio20_mean": 0.8401451970942305,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -94,7 +92,7 @@ Generated quality score: **0.838** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 58198.2109375,
+        "spot": 59505.4609375,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -150,7 +148,7 @@ Generated quality score: **0.838** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-16T18:00:06+00:00",
+  "generated_at": "2026-12-17T02:30:16+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -194,8 +192,8 @@ Generated quality score: **0.838** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=11 / tier=primary
-- SEC: ok / records=37 / tier=primary
+- EDINET: ok / records=10 / tier=primary
+- SEC: ok / records=38 / tier=primary
 - CompanyIR: ok / records=0 / tier=primary
 - NewsRSS: ok / records=57 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
@@ -276,7 +274,6 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Sun, 06 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
 - [CRITICAL] 2585 ライフドリンク カンパニー | Thu, 12 Nov 2026 | earnings | ライフドリンクカンパニー[2585]：2027年３月期 第２四半期(中間期)決算短信 [日本基準] (連結) 2026年11月12日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBTdU95Um5fRWdPNHZNdkwzeWpQbUdnSzdQVDUwM1ZCbXVwOUItc29oTDdZTVppMUE1R2o3S2JadnBaS1p0THFsaHctV2VRZVMtYXRrdUdzTTgwWkd3N1JVR1VsWVZVOC11Q3c?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Tue, 15 Dec 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5
-- [CRITICAL] 4063 信越化学工業 | Tue, 27 Oct 2026 | earnings | 信越化学工業[4063]：2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年10月27日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcDR4STR3TU1xeG02UW10bGtTVjVjQ2Qzbmw3ZkFIQWhadTdhRFI4aTFHYXR0bVlyYmFmc0R0SXgySE01WGNyenJPT0hVNTIxZGtDcVJaSmF3UzViVDNuZkdNTmJCUWQ0dkE?oc=5
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Wed, 29 Jul 2026 | earnings | ほくほくフィナンシャルグループ[8377]：2027年3月期 第1四半期決算短信〔日本基準〕（連結） 2026年7月29日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1GMWtCNGVHX01TRDB3UW05NWhHSHo5TjZNYWhyQ1BSVERtTkczRXVMMk9lb0Y3MkozaHZiYWlHdDZUX1ZjcDc1LWNnWHBPQzJFd0FqWDFpSUtHRS1TYk1KQ21CTnhtRTRIS1E?oc=5
 - [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm
 - [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-20261103x8k.htm
@@ -315,13 +312,14 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-01 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008317/p15170042_6-k.htm
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-12-02 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stng6k-12022026.htm
 - [HIGH] DHT DHT Holdings, Inc. | 2026-12-08 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm
-- [HIGH] 8766 東京海上ホールディングス | 2026-12-10 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZMZ2
 - [HIGH] 3099 三越伊勢丹ホールディングス | 2026-12-14 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8B
 - [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 半期報告書－第59期(2026/05/01－2027/04/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNLL
 - [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8Q
 - [HIGH] 6701 NEC | 2026-12-15 | filing | 変更報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNVI
 - [HIGH] 6701 NEC | 2026-12-15 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3D
 - [HIGH] 3635 コーエーテクモホールディングス | 2026-12-15 | filing | 訂正臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNY3
+- [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-16 | filing | 有価証券報告書－第30期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO9B
+- [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-16 | filing | 内部統制報告書－第30期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3T
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.

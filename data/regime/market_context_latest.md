@@ -1,18 +1,18 @@
 # Market Regime v1.5
 
 - Label: **DEFENSIVE**
-- Score: **35.07**
+- Score: **39.24**
 - Confidence: **1.0**
 - Actionable: **True**
 - Data status: **ok**
-- Flags: THIN_LIQUIDITY
+- Flags: none
 
 ## Components
-- trend: 1.1273010167227566
-- stress: 68.52000040054321
+- trend: 8.5725685527841
+- stress: 67.32249965667725
 - participation: 32.56811594202899
-- liquidity: 32.239239966626684
-- positioning: 62.495955222488874
+- liquidity: 46.63680788376922
+- positioning: 63.262354574592344
 
 ## SQ execution overlay
 - Active: **False**
@@ -28,20 +28,20 @@
 ## Evidence
 {
   "trend_series": 4,
-  "vix": 24.059999465942383,
+  "vix": 23.770000457763672,
   "hy_oas": 3.91,
   "ig_oas": 1.03,
-  "treasury_volatility_proxy": 84.754,
-  "treasury_volatility_percentile_rank": 0.746,
-  "treasury_volatility_stress_score": 44.05,
-  "treasury_volatility_as_of_date": "2026-12-15",
+  "treasury_volatility_proxy": 88.136,
+  "treasury_volatility_percentile_rank": 0.8214,
+  "treasury_volatility_stress_score": 38.39,
+  "treasury_volatility_as_of_date": "2026-12-16",
   "treasury_volatility_status": "ok",
   "treasury_volatility_is_ice_move": false,
   "breadth_n": 9510,
   "breadth_status": "ok",
   "breadth_source_as_of_utc": "2026-12-16T17:58:51.415663+00:00",
   "nfci": -0.433,
-  "volume_ratio20_mean": 0.4802059991656671,
+  "volume_ratio20_mean": 0.8401451970942305,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22
