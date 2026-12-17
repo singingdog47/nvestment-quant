@@ -293,6 +293,81 @@
           "symbol": "6750.T"
         }
       ]
+    },
+    "3m": {
+      "average_benchmark_return": -0.06005155129952766,
+      "average_excess_return": -0.025655962680566025,
+      "average_return": -0.08570751398009369,
+      "benchmark_coverage_n": 5,
+      "evaluated_at": "2026-12-17T14:25:34+00:00",
+      "n": 5,
+      "symbols": [
+        {
+          "benchmark_return": -0.06005155129952766,
+          "benchmark_symbol": "1306.T",
+          "end_price": 712.0,
+          "evaluated_price_date": "2026-12-17",
+          "excess_return": -0.16583413821311987,
+          "max_down": -0.23893255991411977,
+          "max_up": 0.0,
+          "rank": 1.0,
+          "return": -0.22588568951264754,
+          "start_price": 919.7608032226562,
+          "symbol": "8622.T"
+        },
+        {
+          "benchmark_return": -0.06005155129952766,
+          "benchmark_symbol": "1306.T",
+          "end_price": 1543.0,
+          "evaluated_price_date": "2026-12-17",
+          "excess_return": 0.2891569158760088,
+          "max_down": -0.04411766850824539,
+          "max_up": 0.2912377161234452,
+          "rank": 2.0,
+          "return": 0.22910536457648112,
+          "start_price": 1255.3846435546875,
+          "symbol": "3932.T"
+        },
+        {
+          "benchmark_return": -0.06005155129952766,
+          "benchmark_symbol": "1306.T",
+          "end_price": 1333.0,
+          "evaluated_price_date": "2026-12-17",
+          "excess_return": -0.12943565013108038,
+          "max_down": -0.19252738447100337,
+          "max_up": 0.015421135492036386,
+          "rank": 3.0,
+          "return": -0.18948720143060804,
+          "start_price": 1644.6378173828125,
+          "symbol": "8624.T"
+        },
+        {
+          "benchmark_return": -0.06005155129952766,
+          "benchmark_symbol": "1306.T",
+          "end_price": 3695.0,
+          "evaluated_price_date": "2026-12-17",
+          "excess_return": -0.14960878696270596,
+          "max_down": -0.25778656935587296,
+          "max_up": 0.011720324768507373,
+          "rank": 4.0,
+          "return": -0.20966033826223363,
+          "start_price": 4675.205078125,
+          "symbol": "8707.T"
+        },
+        {
+          "benchmark_return": -0.06005155129952766,
+          "benchmark_symbol": "1306.T",
+          "end_price": 1935.0,
+          "evaluated_price_date": "2026-12-17",
+          "excess_return": 0.027441846028067318,
+          "max_down": -0.07460494287207908,
+          "max_up": 0.009857097504445633,
+          "rank": 8.0,
+          "return": -0.03260970527146034,
+          "start_price": 2000.226806640625,
+          "symbol": "6750.T"
+        }
+      ]
     }
   },
   "policy_guardrails": {

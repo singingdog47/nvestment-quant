@@ -1,7 +1,7 @@
 ﻿source,status,fetched_at,records,error,source_tier
-TDnet,ok,2026-12-17T02:29:51+00:00,0,,primary
-EDINET,ok,2026-12-17T02:29:53+00:00,10,,primary
-SEC,ok,2026-12-17T02:29:58+00:00,38,,primary
-CompanyIR,ok,2026-12-17T02:30:00+00:00,0,,primary
-NewsRSS,ok,2026-12-17T02:30:00+00:00,57,,secondary
-yfinance,ok,2026-12-17T02:30:16+00:00,40,,secondary
+TDnet,ok,2026-12-17T14:25:05+00:00,0,,primary
+EDINET,ok,2026-12-17T14:25:08+00:00,16,,primary
+SEC,ok,2026-12-17T14:25:13+00:00,39,,primary
+CompanyIR,ok,2026-12-17T14:25:17+00:00,0,,primary
+NewsRSS,ok,2026-12-17T14:25:17+00:00,60,,secondary
+yfinance,ok,2026-12-17T14:25:33+00:00,40,,secondary

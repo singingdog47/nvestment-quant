@@ -1,9 +1,11 @@
 {
-  "checked": 1,
+  "checked": 3,
   "resolved_document_ids": [
+    "S100ZOSN",
+    "S100ZOOR",
     "S100ZNLL"
   ],
-  "new_companies": 0,
+  "new_companies": 2,
   "errors": [],
   "primary_companies": 22,
   "status": "ok"

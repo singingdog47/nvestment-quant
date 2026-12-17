@@ -1,93 +1,93 @@
 {
-  "generated_at_jst": "2026-12-17T03:01:16+09:00",
+  "generated_at_jst": "2026-12-17T23:26:45+09:00",
   "data_status": "ok",
   "review_day": false,
   "research_status": {
     "status": "WAIT_RESEARCH",
     "leader": null,
     "reason": "首位スタンダードは36.5点だが確認閾値未達",
-    "margin": 2.43
+    "margin": 2.31
   },
   "ranking": [
     {
       "key": "STANDARD",
       "label": "スタンダード",
       "ticker": "SPY",
-      "close": 693.1400146484375,
+      "close": 696.1500244140625,
       "data_date": "2026-12-16",
-      "momentum": 22.34,
-      "macro": 45.42,
-      "trend": 5.38,
-      "risk": 71.59,
+      "momentum": 23.06,
+      "macro": 44.08,
+      "trend": 5.61,
+      "risk": 71.68,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 36.51
+      "total": 36.48
     },
     {
       "key": "TECH",
       "label": "テクノロジー",
       "ticker": "QQQ",
-      "close": 633.7100219726562,
+      "close": 638.9400024414062,
       "data_date": "2026-12-16",
-      "momentum": 21.62,
-      "macro": 46.71,
+      "momentum": 23.0,
+      "macro": 45.1,
       "trend": 0.0,
-      "risk": 57.34,
+      "risk": 57.48,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 34.08
+      "total": 34.17
     },
     {
       "key": "GOLD",
       "label": "金（ゴールド）",
       "ticker": "GLD",
-      "close": 331.510009765625,
+      "close": 335.0899963378906,
       "data_date": "2026-12-16",
-      "momentum": 17.58,
-      "macro": 53.25,
+      "momentum": 19.33,
+      "macro": 51.95,
       "trend": 0.0,
-      "risk": 51.38,
+      "risk": 52.34,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 33.7
+      "total": 34.09
     },
     {
       "key": "BTC",
       "label": "ビットコイン",
       "ticker": "BTC-USD",
-      "close": 42654.23828125,
-      "data_date": "2026-12-16",
+      "close": 45231.51171875,
+      "data_date": "2026-12-17",
       "momentum": 0.0,
-      "macro": 34.61,
+      "macro": 35.74,
       "trend": 0.0,
-      "risk": 9.83,
+      "risk": 8.96,
       "cost": 20.82,
       "round_trip_cost_pct": 8.8,
-      "total": 11.72
+      "total": 11.91
     }
   ],
   "source_health": [
     {
       "source": "yfinance:GLD",
       "status": "ok",
-      "records": 252,
-      "fetched_at": "2026-12-16T18:01:16+00:00",
+      "records": 251,
+      "fetched_at": "2026-12-17T14:26:45+00:00",
       "error": "",
       "source_tier": "secondary"
     },
     {
       "source": "yfinance:QQQ",
       "status": "ok",
-      "records": 252,
-      "fetched_at": "2026-12-16T18:01:16+00:00",
+      "records": 251,
+      "fetched_at": "2026-12-17T14:26:45+00:00",
       "error": "",
       "source_tier": "secondary"
     },
     {
       "source": "yfinance:SPY",
       "status": "ok",
-      "records": 252,
-      "fetched_at": "2026-12-16T18:01:16+00:00",
+      "records": 251,
+      "fetched_at": "2026-12-17T14:26:45+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -95,7 +95,7 @@
       "source": "yfinance:BTC-USD",
       "status": "ok",
       "records": 366,
-      "fetched_at": "2026-12-16T18:01:16+00:00",
+      "fetched_at": "2026-12-17T14:26:45+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -103,7 +103,7 @@
       "source": "yfinance:^TNX",
       "status": "ok",
       "records": 252,
-      "fetched_at": "2026-12-16T18:01:16+00:00",
+      "fetched_at": "2026-12-17T14:26:45+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -111,7 +111,7 @@
       "source": "yfinance:DX-Y.NYB",
       "status": "ok",
       "records": 252,
-      "fetched_at": "2026-12-16T18:01:16+00:00",
+      "fetched_at": "2026-12-17T14:26:45+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -119,7 +119,7 @@
       "source": "yfinance:^VIX",
       "status": "ok",
       "records": 255,
-      "fetched_at": "2026-12-16T18:01:16+00:00",
+      "fetched_at": "2026-12-17T14:26:45+00:00",
       "error": "",
       "source_tier": "secondary"
     }

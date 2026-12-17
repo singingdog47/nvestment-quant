@@ -1,42 +1,62 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-17T02:30:17+00:00
+Generated: 2026-12-17T14:25:34+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 1
-- WATCH: 14
+- WARNING: 9
+- WATCH: 16
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_FILING [TORM plc - Class A Common Stock]: SEC 6-K filing
-  - New company event detected for TORM plc - Class A Common Stock.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLORの新プロジェクト「SHICS」に所属する4人組バーチャルボーイズグループ「SKI:PHIX（スキフィックス）」がデビュー - 4Gamer.net
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ＦＯＯＤ＆ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ[3563]：第12期定時株主総会その他の電子提供措置事項 2026年12月2日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 【2026年版】FOOD & LIFE COMPANIES 企業戦略│売上高5000億円突破へ、海外急成長、京樽譲渡で経営集中 - 流通ニュース
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 外部評価・イニシアチブ - KDDI
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 《KDDI社長が謝罪》モンゴル自然保護区53万haが“大炎上” 「魚を釣るため」と中国メディアがセンセーショナルに報じて… - Yahoo!ニュース
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC、AIで働き方が“激変” 長田CHROが語る「人的資本経営」の現在地（1/3 ページ） - ITmedia
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC「人の従業員ゼロ」新設部署の司令塔に行ってみた。237体のAI社員が待つのは人間の決断 - Business Insider Japan
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECと米MOTER社、顔認証でドライバー別の運転リスクを可視化 - LIGARE（リガーレ）
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: マーケット速報 - 北國新聞
-  - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 株式会社三越伊勢丹ホールディングス 会社説明会【IR広告】 - トウシル
+- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [三越伊勢丹ホールディングス]: (株)三越伊勢丹ホールディングス【3099】：配当情報 - Yahoo!ファイナンス
   - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: トップに聞く 信越化学工業 斉藤 恭彦社長 - 日本経済新聞
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業、IPF JAPAN2026で二次加硫不要シリコーンゴムと金型用離型剤を出品 - ゴム報知新聞ＮＥＸＴ
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス主役へ 「光でなければ成り立たない」 - 日本経済新聞
+- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [東京海上ホールディングス]: 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース
+  - New company event detected for 東京海上ホールディングス.
+- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [B&R Technology Merger Corp. - Class A Ordinary Shares]: SEC 10-Q filing
+  - New company event detected for B&R Technology Merger Corp. - Class A Ordinary Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [マイクロアド]: 有価証券報告書－第20期(2025/10/01－2026/09/30)
+  - New company event detected for マイクロアド.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [マイクロアド]: 確認書
+  - New company event detected for マイクロアド.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [マイクロアド]: 内部統制報告書－第20期(2025/10/01－2026/09/30)
+  - New company event detected for マイクロアド.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [浜松ホトニクス]: 有価証券報告書－第79期(2025/10/01－2026/09/30)
+  - New company event detected for 浜松ホトニクス.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [浜松ホトニクス]: 確認書
+  - New company event detected for 浜松ホトニクス.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [浜松ホトニクス]: 内部統制報告書－第79期(2025/10/01－2026/09/30)
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: 【アナリスト評価】ＡＮＹＣＯＬＯＲ、レーティング強気を継続、目標株価3,800円に引上げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！ - ANYCOLOR株式会社
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 【外食株価の裏側】スシロー、過去最高益でも株価9％急落 PER36倍、成長期待高過ぎた？ - FDN フードリンクニュース
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 今年1年のご褒美に。今日も、スシろー！「特ネタ大とろ」がなんと半額！税込180円～で登場 “あわび”は税込110円～、“生本ずわい蟹”も税込150円～！ | 株式会社FOOD & LIFE COMPANIESのプレスリリース - PR TIMES
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 同じ5Gでも「低遅延」に大差--KDDIが「au・ソフトバンク・ドコモ・楽天」の比較地図を公開 - CNET Japan
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 韓国Samsung Electronics、KDDIにAI-RAN機器を供給…日本全域へ拡大 - BigGo ファイナンス
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: CloudbaseとNECが協業--国産CNAPP「Cloudbase」の提供を開始 - ZDNET Japan
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 一関・NEC跡地開発、福井の事例から探る 図書館ではなく「公設民営」書店が核、年30万人集客 - 岩手日報
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC、AIだけの部署のAIエージェント社員が約200人に急増、年内に1000人規模へ（ビジネス＋IT） - Yahoo!ニュース
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: マーケット速報 - 北國新聞
+  - New company event detected for ほくほくフィナンシャルグループ.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 【KT App】KT Appとともにブースを回って特典をゲット！「『出陣』デジタルスタンプラリーinお城EXPO 2026」の楽しみ方を紹介 - www.gamecity.ne.jp
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 『仁王３』新ステージ「島原」＆エンドコンテンツ登場！DLC第二弾「天草大乱」配信 - コーエーテクモゲームス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: 【5％ルール】：アドウェイズ、ライフドリンク カンパニーなど12社(フィスコ) - Yahoo!ファイナンス
+  - New company event detected for ライフドリンク カンパニー.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上HD（8766）、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - ログミーFinance
+  - New company event detected for 東京海上ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス、スイスにレーザー新工場 - LOGISTICS TODAY
   - New company event detected for 浜松ホトニクス.
 - **WATCH** VOLATILITY/VIX_WATCH: VIX requires monitoring
   - VIX exceeded the watch threshold.
