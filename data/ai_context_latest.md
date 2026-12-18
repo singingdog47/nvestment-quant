@@ -6,12 +6,12 @@ Generated quality score: **0.842** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-17T14:24:21+00:00",
-  "generated_at_utc": "2026-12-17T14:24:21+00:00",
-  "date_jst": "2026-12-17",
+  "generated_at": "2026-12-18T01:30:13+00:00",
+  "generated_at_utc": "2026-12-18T01:30:13+00:00",
+  "date_jst": "2026-12-18",
   "data_status": "ok",
-  "regime_label": "DEFENSIVE",
-  "regime_score": 41.35,
+  "regime_label": "NEUTRAL",
+  "regime_score": 44.42,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -28,28 +28,28 @@ Generated quality score: **0.842** / actionable=True
   "sq_execution_caution_flag": false,
   "regime_flags": [],
   "components": {
-    "trend": 9.04181338772122,
-    "stress": 68.6125005722046,
+    "trend": 24.9344025730014,
+    "stress": 68.59750062942504,
     "participation": 33.80971706864564,
-    "liquidity": 55.99987771680769,
+    "liquidity": 44.65335603097615,
     "positioning": 63.262354574592344
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 22.049999237060547,
-    "hy_oas": 3.91,
+    "vix": 20.3799991607666,
+    "hy_oas": 3.89,
     "ig_oas": 1.03,
-    "treasury_volatility_proxy": 88.136,
-    "treasury_volatility_percentile_rank": 0.8214,
-    "treasury_volatility_stress_score": 38.39,
-    "treasury_volatility_as_of_date": "2026-12-16",
+    "treasury_volatility_proxy": 94.247,
+    "treasury_volatility_percentile_rank": 0.8929,
+    "treasury_volatility_stress_score": 33.04,
+    "treasury_volatility_as_of_date": "2026-12-17",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9509,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-17T14:24:19.186945+00:00",
     "nfci": -0.433,
-    "volume_ratio20_mean": 1.0742219429201922,
+    "volume_ratio20_mean": 0.7905589007744036,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -78,9 +78,9 @@ Generated quality score: **0.842** / actionable=True
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "next_major_sq_date": "2027-03-12",
-      "days_to_sq": 85,
+      "days_to_sq": 84,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -92,7 +92,7 @@ Generated quality score: **0.842** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 59765.9609375,
+        "spot": 60664.01953125,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -132,11 +132,11 @@ Generated quality score: **0.842** / actionable=True
 
 ## Policy guardrails
 {
-  "regime_label": "defensive",
+  "regime_label": "neutral",
   "absolute_defense_cash_jpy": 500000,
   "cash_target_range": [
-    0.15,
-    0.18
+    0.08,
+    0.12
   ],
   "max_single_stock_weight": 0.05,
   "lifestyle_bucket_max_weight": 0.05,
@@ -148,7 +148,7 @@ Generated quality score: **0.842** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-17T14:25:33+00:00",
+  "generated_at": "2026-12-18T01:31:23+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -195,7 +195,7 @@ Generated quality score: **0.842** / actionable=True
 - EDINET: ok / records=16 / tier=primary
 - SEC: ok / records=39 / tier=primary
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=60 / tier=secondary
+- NewsRSS: ok / records=45 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
