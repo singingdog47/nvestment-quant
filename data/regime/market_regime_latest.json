@@ -1,12 +1,12 @@
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-18T01:30:13+00:00",
-  "generated_at_utc": "2026-12-18T01:30:13+00:00",
+  "generated_at": "2026-12-18T13:56:07+00:00",
+  "generated_at_utc": "2026-12-18T13:56:07+00:00",
   "date_jst": "2026-12-18",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 44.42,
+  "regime_score": 46.81,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -23,15 +23,15 @@
   "sq_execution_caution_flag": false,
   "regime_flags": [],
   "components": {
-    "trend": 24.9344025730014,
-    "stress": 68.59750062942504,
-    "participation": 33.80971706864564,
-    "liquidity": 44.65335603097615,
+    "trend": 24.048686243012035,
+    "stress": 68.3500006866455,
+    "participation": 37.095558390351385,
+    "liquidity": 58.39796130142137,
     "positioning": 63.262354574592344
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 20.3799991607666,
+    "vix": 20.709999084472656,
     "hy_oas": 3.89,
     "ig_oas": 1.03,
     "treasury_volatility_proxy": 94.247,
@@ -40,11 +40,11 @@
     "treasury_volatility_as_of_date": "2026-12-17",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
-    "breadth_n": 9509,
+    "breadth_n": 9504,
     "breadth_status": "ok",
-    "breadth_source_as_of_utc": "2026-12-17T14:24:19.186945+00:00",
+    "breadth_source_as_of_utc": "2026-12-18T13:56:04.615663+00:00",
     "nfci": -0.433,
-    "volume_ratio20_mean": 0.7905589007744036,
+    "volume_ratio20_mean": 1.1341740325355343,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -64,8 +64,8 @@
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-17",
-    "jpx_official_turnover_million_jpy": 8456039.0,
+    "jpx_official_turnover_date": "2026-12-18",
+    "jpx_official_turnover_million_jpy": 10731566.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -87,7 +87,7 @@
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60664.01953125,
+        "spot": 60482.3515625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,

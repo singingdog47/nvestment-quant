@@ -1,24 +1,23 @@
 # Investment Quant Validation Learning v2.1
 
-Generated: 2026-12-17T14:25:45+00:00
+Generated: 2026-12-18T13:57:23+00:00
 
 This is a diagnostic learning layer. It does not automatically change factor weights or issue orders.
 
 ## Model-change gate
-- Matured absolute-return observations: 1511
-- Benchmark-relative observations: 1484
+- Matured absolute-return observations: 1521
+- Benchmark-relative observations: 1494
 - Minimum benchmark-relative observations for review: 60
 - Eligible for human model-change review: True
 
 ## Findings
-- [WATCH] action / REVIEW|1m (n=598): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] regime / CONSTRUCTIVE|1m (n=442): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] regime / DEFENSIVE|1w (n=74): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [WATCH] rank_bucket / top1|1m (n=125): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
+- [WATCH] rank_bucket / top1|1m (n=126): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] rank_bucket / top1|1w (n=146): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [WATCH] rank_bucket / top1|3m (n=26): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [INFO] rank_bucket / top10|3m (n=59): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
-- [WATCH] rank_bucket / top3|1m (n=240): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
+- [WATCH] rank_bucket / top1|3m (n=27): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
+- [INFO] rank_bucket / top10|3m (n=61): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
+- [WATCH] rank_bucket / top3|1m (n=242): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [INFO] rank_bucket / top3|1w (n=282): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
 
 ## Known limits
