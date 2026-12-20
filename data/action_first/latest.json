@@ -1,63 +1,51 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-18T17:45:20.457192+00:00",
-  "risk_level": "NORMAL",
-  "market_decision": "NO_FORCED_TRADE",
+  "generated_at_utc": "2026-12-20T19:25:35.908850+00:00",
+  "risk_level": "UNVERIFIED",
+  "market_decision": "VERIFY_DATA",
   "risk_drivers": [],
-  "verified_feeds": [
-    "NIKKEI_FUT",
-    "NASDAQ",
-    "SP500",
-    "VIX"
-  ],
+  "verified_feeds": [],
   "feeds": {
     "NIKKEI_FUT": {
       "name": "NIKKEI_FUT",
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
-      "as_of_utc": "2026-12-18T17:35:01+00:00",
-      "age_minutes": 10.3,
-      "price": 61640.0,
-      "previous_close": 57590.0,
-      "change_pct": 7.032
+      "status": "UNVERIFIED",
+      "as_of_utc": "2026-12-18T21:59:41+00:00",
+      "age_minutes": 2725.9,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
-      "as_of_utc": "2026-12-18T17:45:17+00:00",
-      "age_minutes": 0.1,
-      "price": 24786.031,
-      "previous_close": 23587.96,
-      "change_pct": 5.079
+      "status": "UNVERIFIED",
+      "as_of_utc": "2026-12-18T22:15:59+00:00",
+      "age_minutes": 2709.6,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
-      "as_of_utc": "2026-12-18T17:45:19+00:00",
-      "age_minutes": 0.0,
-      "price": 7299.67,
-      "previous_close": 7066.17,
-      "change_pct": 3.304
+      "status": "UNVERIFIED",
+      "as_of_utc": "2026-12-18T21:40:32+00:00",
+      "age_minutes": 2745.1,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
-      "as_of_utc": "2026-12-18T17:30:16+00:00",
-      "age_minutes": 15.1,
-      "price": 17.91,
-      "previous_close": 24.61,
-      "change_pct": -27.225
+      "status": "UNVERIFIED",
+      "as_of_utc": "2026-12-18T21:15:01+00:00",
+      "age_minutes": 2770.6,
+      "reason": "stale or future timestamp; excluded from decisions"
     }
   },
   "recommended_actions": [
-    "新規注文はPF・最新株価・会社情報の別検証を条件に判断"
+    "データ未確認。安全と断定しない",
+    "板・取引所の先物・信頼できる現在値で照合"
   ],
   "execution": "ADVISORY_ONLY",
   "private_portfolio_used": false,
