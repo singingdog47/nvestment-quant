@@ -79,6 +79,81 @@
   "market_regime": "DEFENSIVE",
   "model_version": "1.7.0",
   "outcomes": {
+    "1m": {
+      "average_benchmark_return": 0.06047183345333509,
+      "average_excess_return": -0.10031350989815839,
+      "average_return": -0.0398416764448233,
+      "benchmark_coverage_n": 5,
+      "evaluated_at": "2026-12-21T16:55:17+00:00",
+      "n": 5,
+      "symbols": [
+        {
+          "benchmark_return": 0.06047650273379279,
+          "benchmark_symbol": "SPY",
+          "end_price": 25.815000534057617,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": -0.1518175561407633,
+          "max_down": -0.09890881665028761,
+          "max_up": 0.01654344652864559,
+          "rank": 1.0,
+          "return": -0.09134105340697052,
+          "start_price": 28.40999984741211,
+          "symbol": "CARE"
+        },
+        {
+          "benchmark_return": 0.06047650273379279,
+          "benchmark_symbol": "SPY",
+          "end_price": 44.060001373291016,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": -0.017389390458605103,
+          "max_down": -0.020596655113902185,
+          "max_up": 0.04308711227518769,
+          "rank": 2.0,
+          "return": 0.04308711227518769,
+          "start_price": 42.2400016784668,
+          "symbol": "LTC"
+        },
+        {
+          "benchmark_return": 0.06047650273379279,
+          "benchmark_symbol": "SPY",
+          "end_price": 17.469999313354492,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": -0.17096530842274194,
+          "max_down": -0.12016287048597385,
+          "max_up": 0.03767819725637023,
+          "rank": 3.0,
+          "return": -0.11048880568894914,
+          "start_price": 19.639999389648438,
+          "symbol": "HBNC"
+        },
+        {
+          "benchmark_return": 0.060453156331504276,
+          "benchmark_symbol": "SPY",
+          "end_price": 80.41999816894531,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": -0.030219993582811133,
+          "max_down": -0.08198813856841825,
+          "max_up": 0.061363067708679386,
+          "rank": 4.0,
+          "return": 0.030233162748693143,
+          "start_price": 78.05999755859375,
+          "symbol": "STNG"
+        },
+        {
+          "benchmark_return": 0.06047650273379279,
+          "benchmark_symbol": "SPY",
+          "end_price": 22.739999771118164,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": -0.13117530088587048,
+          "max_down": -0.09358394247804269,
+          "max_up": 0.06783816485463334,
+          "rank": 5.0,
+          "return": -0.07069879815207769,
+          "start_price": 24.469999313354492,
+          "symbol": "MRP"
+        }
+      ]
+    },
     "1w": {
       "average_benchmark_return": 0.053162443271440464,
       "average_excess_return": -0.01965113539337544,

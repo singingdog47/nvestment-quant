@@ -1,67 +1,105 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-21T01:18:55+00:00
+Generated: 2026-12-21T16:55:17+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 2
-- WATCH: 24
+- WARNING: 17
+- WATCH: 28
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_EARNINGS [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ[8377]：2027年3月期 第1四半期決算短信〔日本基準〕（連結） 2026年7月29日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for ほくほくフィナンシャルグループ.
-- **WARNING** COMPANY_EVENT/EVENT_FILING [TORM plc - Class A Common Stock]: SEC 6-K filing
-  - New company event detected for TORM plc - Class A Common Stock.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: 【株式】ANYCOLORが5日ぶりに反発 みずほ証券は目標株価を3600円から3800円に引き上げ - gamebiz【ゲームビズ】
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ[5032]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLOR株式会社の新プロジェクト「SHICS」が始動 - PR TIMES
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：株主優待 - Yahoo!ファイナンス
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 今年1年のご褒美に。今日も、スシろー！「特ネタ大とろ」がなんと半額！税込180円～で登場 “あわび”は税込110円～、“生本ずわい蟹”も税込150円～！ | 株式会社FOOD & LIFE COMPANIESのプレスリリース - PR TIMES
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: ＫＤＤＩ(株)【9433】：株主優待 - Yahoo!ファイナンス
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ - KDDI
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 同じ5Gでも「低遅延」に大差--KDDIが「au・ソフトバンク・ドコモ・楽天」の比較地図を公開 - CNET Japan
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 【比較】防衛需要で脚光浴びる「SAR衛星」、NEC・QPS・IHIら国内4社の異なる稼ぎ方 ｜Seizo Trend - ビジネス+IT
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 株主・投資家（IR）情報 : 株主・投資家情報 - NEC
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 防衛関連技術をデュアルユース活用し海中の藻場計測を実施、Jブルークレジット認証を取得 - NEC
-  - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: マーケット速報 - 山陽新聞
-  - New company event detected for ほくほくフィナンシャルグループ.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 『信長の野望 覇道』公式生放送 - コーエーテクモゲームス
-  - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: 「安さのその先へ」──ライフドリンク カンパニーの成長を支える「脱付加価値戦略」とは - ECのミカタ
-  - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: TORRAS MiniMag モバイルバッテリー 10000mAh パールホワイト、3,099円で61%オフ【Amazon】 - AppBank
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 「第67回 2026年報道写真展」12月9日（水）より日本橋三越本店で開催 2026年の決定的瞬間を捉えた報道写真約300点を展示 - PR TIMES
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 創立９０周年記念特集 第３部 信越化学工業、ＱＳＴ基板 - 化学工業日報 電子版
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス[8766]の株価・株主優待など。 - 日本経済新聞
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: バフェット銘柄の特性を踏まえた日本株のスクリーニング（2026年4月） 野村證券ストラテジストが解説 - 野村證券
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 画像 | 損害保険トップに聞く 東京海上ホールディングス 小池昌洋社長｢『保険＋ソリューション』で次の10年へ｣ - 東洋経済オンライン
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券（8622）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
+- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [水戸証券]: 水戸証券[8622]：自己株式の取得状況および取得終了に関するお知らせ 2026年11月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
   - New company event detected for 水戸証券.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクスが株主総会 丸野正社長が業績など報告：ニュース - 中日BIZナビ
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Canadian Natural Resources Limited Common Stock]: SEC 6-K filing
+  - New company event detected for Canadian Natural Resources Limited Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [FOOD & LIFE COMPANIES]: 有価証券報告書－第12期(2025/10/01－2026/09/30)
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [FOOD & LIFE COMPANIES]: 確認書
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [FOOD & LIFE COMPANIES]: 内部統制報告書－第12期(2025/10/01－2026/09/30)
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Hafnia Limited Common Shares]: SEC 6-K filing
+  - New company event detected for Hafnia Limited Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Hafnia Limited Common Shares]: SEC 6-K filing
+  - New company event detected for Hafnia Limited Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Hafnia Limited Common Shares]: SEC 6-K filing
+  - New company event detected for Hafnia Limited Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Hafnia Limited Common Shares]: SEC 6-K filing
+  - New company event detected for Hafnia Limited Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Hafnia Limited Common Shares]: SEC 6-K filing
+  - New company event detected for Hafnia Limited Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Hafnia Limited Common Shares]: SEC 6-K filing
+  - New company event detected for Hafnia Limited Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Star Bulk Carriers Corp. - Common Shares]: SEC 6-K filing
+  - New company event detected for Star Bulk Carriers Corp. - Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Star Bulk Carriers Corp. - Common Shares]: SEC 6-K filing
+  - New company event detected for Star Bulk Carriers Corp. - Common Shares.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Suncor Energy  Inc. Common Stock]: SEC 6-K filing
+  - New company event detected for Suncor Energy  Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_FILING [Suncor Energy  Inc. Common Stock]: SEC 6-K filing
+  - New company event detected for Suncor Energy  Inc. Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_REGULATORY [KDDI]: KDDI SUMMIT 2026で最大12,887件の個人情報漏洩を確認 「eventos」へのサイバー攻撃で企業名・部署名も流出 - 合同会社ロケットボーイズ
+  - New company event detected for KDDI.
+- **WARNING** LIQUIDITY/THIN_LIQUIDITY: Thin liquidity flag active
+  - Market Regime Engine reports thin_liquidity_flag=true.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLORの新プロジェクト「SHICS」より、バーチャルボーイズグループ「SKI:PHIX」がデビュー！ - PR TIMES
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLOR株式会社の新プロジェクト「SHICS」が始動 - ANYCOLOR株式会社
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ＦＯＯＤ＆ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ[3563]：確認書 (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 「スシロー」のFOOD & LIFE COMPANIES、11月の既存店客数は▲1.6％で株価が9％超安。株主優待は100株で年2,200円分 - Yahoo!ニュース
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ゴディバ×スシロー！この冬、スシローで手軽にプレミアムなショコラ体験を！第1弾は濃厚ショコラスイーツにフラッペなど4品登場！ | 株式会社FOOD & LIFE COMPANIESのプレスリリース - PR TIMES
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 【2026年版】FOOD & LIFE COMPANIES 企業戦略│売上高5000億円突破へ、海外急成長、京樽譲渡で経営集中 - 流通ニュース
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 「つながって当たり前」の裏側で。KDDIの通信インフラを自社開発で守り抜くエンジニアたちの挑戦 - Spark Journal by KDDI
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 【アナリスト予想】ＫＤＤＩ、27年3月期経常予想。対前週0.8%下降。(アイフィス株予報) - Yahoo!ファイナンス
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: [石川温の「スマホ業界 Watch」] 国内4キャリアは「2強2弱」、5G SAで競うKDDI・ソフトバンクとドコモを分けた「2.6GHz帯」 - ケータイ Watch
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始 - NEC
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NECネッツエスアイ、菊池風磨さん皆川猿時さん出演の 新テレビCM「次のステップ篇」を12月26日より放映！ - NECネッツエスアイ
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: アクトレシピ、iPaaS「ActRecipe」とNECの顔認証サービス「Bio-IDiom GPS連携サービス」のAPI連携評価を完了 - PR TIMES
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: マーケット速報 - 北國新聞
+  - New company event detected for ほくほくフィナンシャルグループ.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 『三國志 覇道』新兵科“斥候兵”を使った方に最大10,000円分の「えらべるPayⓇ」が当たるプレゼントキャンペーンを開催！ - コーエーテクモゲームス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: マーケット速報 - 山陽新聞
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 新長期イベント「煌星焦天」開幕！新兵科「斥候兵」のLR武将「公孫瓚」「賈詡」が登場する12月アップデートを実施 - コーエーテクモゲームス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: (株)三越伊勢丹ホールディングス【3099】：板気配 - Yahoo!ファイナンス
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 【～パリ発、チョコレートの祭典～サロン・デュ・ショコラ 2027開催】25回目のアニバーサリーイヤー！ショコラは「贈る文化」から「つながる文化」へ。 | 株式会社 三越伊勢丹ホールディングスのプレスリリース - PR TIMES
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス（3099）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業、IPF JAPAN2026で二次加硫不要シリコーンゴムと金型用離型剤を出品 - ゴム報知新聞ＮＥＸＴ
+  - New company event detected for 信越化学工業.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス(株)【8766】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for 東京海上ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングスの株価はなぜ上がる？上昇の理由と今後の見通しを解説！ - かぶリッジ
+  - New company event detected for 東京海上ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス[8766]：株主優待制度の詳細に関するお知らせ 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for 東京海上ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券の口座開設・手数料・NISA・銘柄数などまとめ【2026年12月更新】｜証券会社カタログ - Yahoo!ファイナンス
+  - New company event detected for 水戸証券.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 6965 浜松ホトニクス - 株探
   - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス（6965）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** LIQUIDITY/LIQUIDITY_SOFT: Market liquidity is soft
+  - Liquidity component fell below 40/100.
 
 ## Governance
 - Alerts are deterministic exception flags, not buy/sell signals.

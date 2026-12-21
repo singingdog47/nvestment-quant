@@ -4,21 +4,21 @@
 
 **新規購入より、既存ポジションのリスク確認を優先する日です。**
 
-市場レジームは**NEUTRAL**、総合スコアは46.8です。
-市場レジームは維持され、総合状態は前回より改善しています。市場のストレスと参加の広がりを見ながら、個別銘柄を選別する局面です。
+市場レジームは**NEUTRAL**、総合スコアは47.5です。
+地合いの分類は変わっていませんが、流動性が前回より低下しています。VIXは落ち着いている一方、売買の厚みは弱めです。指数が穏やかでも、個別株では値が飛びやすい状態です。
 
 ## 前回から何が変わった？
 
-- 総合スコア：+2.4ポイント
-- トレンド：-0.9ポイント
-- 市場参加の広がり：+3.3ポイント
-- 流動性：+13.7ポイント
-- 上位候補に大きな順位上昇はなく、新しい強いトレンドが出たというより、既存の選好が続いています。
+- 総合スコア：-2.5ポイント
+- トレンド：-1.2ポイント
+- 市場参加の広がり：+5.1ポイント
+- 流動性：-21.2ポイント
+- Canadian Natural Resources Limited Common Stock、Suncor Energy  Inc. Common Stockの順位上昇が目立ちます。材料と現在価格を確認する優先候補です。
 
 ## 今の相場を人間の言葉で
 
-日本はFinancialsが5銘柄。米国はFinancialsが6銘柄で、上位銘柄に偏りがあります。市場のストレスと参加の広がりを見ながら、個別銘柄を選別する局面です。
-米国債金利の実現ボラproxyは89パーセンタイルで、ICE MOVEとは別の公式米財務省データによる参考値です。
+日本はFinancialsが6銘柄。米国はShippingが6銘柄で、上位銘柄に偏りがあります。VIXは落ち着いている一方、売買の厚みは弱めです。指数が穏やかでも、個別株では値が飛びやすい状態です。
+米国債金利の実現ボラproxyは88パーセンタイルで、ICE MOVEとは別の公式米財務省データによる参考値です。
 同じテーマの上位銘柄を複数買うと、銘柄数が増えても実質的な分散にならない点に注意してください。
 
 ## SQ・短期需給
@@ -28,20 +28,20 @@ SQは短期需給の補助レイヤーです。銘柄ランキング、ファン
 
 ## 個別銘柄の需給
 
-監視対象の浮動株比率カバレッジは75.5%、空売り需給は28.3%、当日出来高比較は75.5%です。 例外観測はMillrose Properties, Inc. Class A Common Stock（SHORT_CROWDING|VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION）、Ironwood Pharmaceuticals, Inc. - Class A Common Stock（HIGH_FLOAT_TURNOVER|SHORT_CROWDING|VOLUME_EXPANSION|PRICE_UP_ON_VOLUME_EXPANSION|POTENTIAL_SHORT_SQUEEZE_CONTEXT）、Carter Bankshares, Inc. - Common Stock（SHORT_CROWDING）、DHT Holdings, Inc.（HIGH_FLOAT_TURNOVER|SHORT_CROWDING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
+監視対象の浮動株比率カバレッジは75.5%、空売り需給は32.1%、当日出来高比較は75.5%です。 例外観測はDHT Holdings, Inc.（HIGH_FLOAT_TURNOVER|SHORT_CROWDING）、Carter Bankshares, Inc. - Common Stock（SHORT_CROWDING）、National Health Investors, Inc. Common Stock（SHORT_CROWDING）、Millrose Properties, Inc. Class A Common Stock（SHORT_CROWDING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
 浮動株・出来高・空売りの観測は、銘柄ランキング、ファンダメンタルズ評価、投資仮説を変更しません。
 
 ## 今日の注意点
 
-- **WARNING** ＮＥＣ[6701]：自己株式の公開買付けの結果及び自己株式の取得終了に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 — 売買指示ではなく確認対象です。
-- **WARNING** 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 — 売買指示ではなく確認対象です。
-- **WARNING** 水戸証券[8622]：自己株式取得に係る事項の決定に関するお知らせ 2026年10月29日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 — 売買指示ではなく確認対象です。
-- **WARNING** 浜松ホトニクス[6965]：譲渡制限付株式報酬としての自己株式の処分に関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 — 売買指示ではなく確認対象です。
+- **WARNING** 水戸証券[8622]：自己株式の取得状況および取得終了に関するお知らせ 2026年11月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 — 売買指示ではなく確認対象です。
+- **WARNING** SEC 6-K filing — 売買指示ではなく確認対象です。
+- **WARNING** 有価証券報告書－第12期(2025/10/01－2026/09/30) — 売買指示ではなく確認対象です。
+- **WARNING** 確認書 — 売買指示ではなく確認対象です。
 
 ## 調査の入口
 
-- 日本：MAEZAWA Holdings CO.,LTD.、MIZUHO MEDY CO.,LTD.、Strike Group Co.,Ltd.、TRADERS HOLDINGS CO.,LTD.
-- 米国：LTC Properties, Inc. Common Stock、Carter Bankshares, Inc. - Common Stock、Scorpio Tankers Inc. Common Shares、DHT Holdings, Inc.
+- 日本：MAEZAWA Holdings CO.,LTD.、TRADERS HOLDINGS CO.,LTD.、MIZUHO MEDY CO.,LTD.、Ichiyoshi Securities Co.,Ltd.
+- 米国：LTC Properties, Inc. Common Stock、Scorpio Tankers Inc. Common Shares、DHT Holdings, Inc.、Carter Bankshares, Inc. - Common Stock
 
 上記は買いリストではありません。現在価格、最新決算、開示、保有資産との重複を確認するための調査対象です。
 
@@ -57,15 +57,15 @@ SQは短期需給の補助レイヤーです。銘柄ランキング、ファン
 <!-- PAYPAY_SWING_START -->
 ## PayPay Swing
 
-- 監視判定: **WAIT_RESEARCH** — 首位スタンダードは45.6点だが確認閾値未達
-- 上位: スタンダード 45.6 / テクノロジー 41.8 / 金（ゴールド） 39.5
+- 監視判定: **WAIT_RESEARCH** — 首位スタンダードは55.6点だが確認閾値未達
+- 上位: スタンダード 55.6 / テクノロジー 50.8 / 金（ゴールド） 35.2
 - 数か月スイングのため日次は監視、週次でまとめて再評価。WAITを常に有効な選択肢とします。
 - 暗号資産コースはスプレッド負担をコストスコアに反映しています。
 <!-- PAYPAY_SWING_END -->
 
 ## 判断の確からしさ
 
-データ品質は83.3%。9504銘柄中5216銘柄を採点し、価格欠損率は9.3%です。
+データ品質は84.2%。9502銘柄中5209銘柄を採点し、価格欠損率は9.3%です。
 公式財務データが不足する場合は、証券会社画面と企業の公式開示を確認するまで注文しません。
 
-生成時刻（UTC）：2026-12-18T13:58:23+00:00
+生成時刻（UTC）：2026-12-21T16:56:25+00:00

@@ -78,7 +78,70 @@
   },
   "market_regime": "DEFENSIVE",
   "model_version": "1.7.0",
-  "outcomes": {},
+  "outcomes": {
+    "1w": {
+      "average_benchmark_return": 0.04887831487783545,
+      "average_excess_return": 0.015081575977224565,
+      "average_return": 0.06395989085506001,
+      "benchmark_coverage_n": 4,
+      "evaluated_at": "2026-12-21T16:55:17+00:00",
+      "n": 4,
+      "symbols": [
+        {
+          "benchmark_return": 0.048866769216721284,
+          "benchmark_symbol": "SPY",
+          "end_price": 25.815000534057617,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": -0.0525332807533464,
+          "max_down": -0.011964471932381926,
+          "max_up": 0.0,
+          "rank": 1.0,
+          "return": -0.0036665115366251166,
+          "start_price": 25.90999984741211,
+          "symbol": "CARE"
+        },
+        {
+          "benchmark_return": 0.048866769216721284,
+          "benchmark_symbol": "SPY",
+          "end_price": 80.41999816894531,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": 0.06114015357717251,
+          "max_down": -0.01090397956396294,
+          "max_up": 0.11000692279389379,
+          "rank": 2.0,
+          "return": 0.11000692279389379,
+          "start_price": 72.44999694824219,
+          "symbol": "STNG"
+        },
+        {
+          "benchmark_return": 0.048889860538949614,
+          "benchmark_symbol": "SPY",
+          "end_price": 44.060001373291016,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": -0.03857110895350169,
+          "max_down": -0.03141478818414811,
+          "max_up": 0.010318751585447927,
+          "rank": 3.0,
+          "return": 0.010318751585447927,
+          "start_price": 43.61000061035156,
+          "symbol": "LTC"
+        },
+        {
+          "benchmark_return": 0.048889860538949614,
+          "benchmark_symbol": "SPY",
+          "end_price": 22.795000076293945,
+          "evaluated_price_date": "2026-12-21",
+          "excess_return": 0.09029054003857384,
+          "max_down": -0.02448774440346646,
+          "max_up": 0.13918040057752346,
+          "rank": 4.0,
+          "return": 0.13918040057752346,
+          "start_price": 20.010000228881836,
+          "symbol": "DHT"
+        }
+      ]
+    }
+  },
   "policy_guardrails": {
     "absolute_defense_cash_jpy": 500000,
     "cash_target_range": [

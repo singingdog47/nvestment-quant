@@ -1,6 +1,6 @@
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-12-18T13:56:04.615663+00:00
+- Data retrieved (UTC): 2026-12-21T16:54:10.981764+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -26,36 +26,36 @@
 
 | Market | Theme | Names in top 20 |
 |---|---|---:|
-| JP | Financials | 5 |
-| JP | Other | 15 |
-| US | Financials | 6 |
-| US | Other | 9 |
-| US | Shipping | 5 |
+| JP | Financials | 6 |
+| JP | Other | 14 |
+| US | Financials | 4 |
+| US | Other | 10 |
+| US | Shipping | 6 |
 
 ## Research candidates
 
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
-| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.3 | 100.0 | unchanged |
-| JP | 2 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 74.8 | 99.9 | unchanged |
-| JP | 3 | 6196.T | Strike Group Co.,Ltd. | Other | 74.5 | 99.9 | unchanged |
-| JP | 4 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.0 | 99.8 | unchanged |
-| JP | 5 | 6750.T | ELECOM CO.,LTD. | Other | 74.0 | 99.8 | unchanged |
-| JP | 6 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 72.9 | 99.7 | unchanged |
-| JP | 7 | 8614.T | TOYO SECURITIES CO.,LTD. | Financials | 72.8 | 99.7 | new_entry |
-| JP | 9 | 3252.T | JINUSHI Co.,Ltd. | Other | 71.8 | 99.6 | unchanged |
-| JP | 10 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 71.6 | 99.5 | unchanged |
-| JP | 11 | 4771.T | F&M CO.,LTD. | Other | 71.0 | 99.5 | unchanged |
-| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.1 | 100.0 | unchanged |
-| US | 2 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 82.6 | 100.0 | unchanged |
-| US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 81.4 | 99.9 | unchanged |
-| US | 4 | DHT | DHT Holdings, Inc. | Shipping | 81.3 | 99.9 | unchanged |
-| US | 5 | NHI | National Health Investors, Inc. Common Stock | Other | 80.6 | 99.9 | unchanged |
-| US | 8 | TRMD | TORM plc - Class A Common Stock | Other | 80.0 | 99.8 | unchanged |
-| US | 10 | RCBC | River City Bank - Common stock | Financials | 79.6 | 99.7 | new_entry |
-| US | 12 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 78.9 | 99.7 | unchanged |
-| US | 13 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.4 | 99.6 | unchanged |
-| US | 14 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 78.0 | 99.6 | unchanged |
+| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.6 | 100.0 | unchanged |
+| JP | 2 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.6 | 99.9 | unchanged |
+| JP | 3 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 74.5 | 99.9 | unchanged |
+| JP | 4 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 74.3 | 99.8 | unchanged |
+| JP | 5 | 6196.T | Strike Group Co.,Ltd. | Other | 74.2 | 99.8 | unchanged |
+| JP | 6 | 6750.T | ELECOM CO.,LTD. | Other | 73.9 | 99.7 | unchanged |
+| JP | 7 | 8622.T | Mito Securities Co.,Ltd. | Financials | 72.9 | 99.7 | new_entry |
+| JP | 9 | 3252.T | JINUSHI Co.,Ltd. | Other | 72.7 | 99.6 | unchanged |
+| JP | 10 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 72.2 | 99.5 | unchanged |
+| JP | 11 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 70.8 | 99.5 | unchanged |
+| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.0 | 100.0 | unchanged |
+| US | 2 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.2 | 100.0 | unchanged |
+| US | 3 | DHT | DHT Holdings, Inc. | Shipping | 82.0 | 99.9 | unchanged |
+| US | 4 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 82.0 | 99.9 | unchanged |
+| US | 7 | TRMD | TORM plc - Class A Common Stock | Other | 80.8 | 99.8 | unchanged |
+| US | 9 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.0 | 99.8 | unchanged |
+| US | 10 | NHI | National Health Investors, Inc. Common Stock | Other | 79.9 | 99.7 | unchanged |
+| US | 11 | RCBC | River City Bank - Common stock | Financials | 79.1 | 99.7 | unchanged |
+| US | 12 | CMBT | CMB.TECH NV Ordinary Shares | Other | 79.0 | 99.7 | unchanged |
+| US | 14 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 78.2 | 99.6 | unchanged |
 
 ## Required manual checks before an order
 
