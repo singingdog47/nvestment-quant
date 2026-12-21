@@ -1,6 +1,6 @@
 # 売買判断優先・市場急変チェック
 
-生成（UTC）：2026-12-20T19:25:35.908850+00:00
+生成（UTC）：2026-12-21T01:25:46.076918+00:00
 **危機判定：UNVERIFIED**
 **判断：VERIFY_DATA**
 
@@ -8,7 +8,7 @@
 - 確認済み急変トリガーなし。未取得データは安全の証拠ではない
 
 ## データ基準時刻・品質
-- NIKKEI_FUT: UNVERIFIED / N/A% / 2026-12-18T21:59:41+00:00 / stale or future timestamp; excluded from decisions
+- NIKKEI_FUT: OK / 8.017% / 2026-12-21T01:15:33+00:00 / 
 - NASDAQ: UNVERIFIED / N/A% / 2026-12-18T22:15:59+00:00 / stale or future timestamp; excluded from decisions
 - SP500: UNVERIFIED / N/A% / 2026-12-18T21:40:32+00:00 / stale or future timestamp; excluded from decisions
 - VIX: UNVERIFIED / N/A% / 2026-12-18T21:15:01+00:00 / stale or future timestamp; excluded from decisions
