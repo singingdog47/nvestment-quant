@@ -6,12 +6,12 @@ Generated quality score: **0.833** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-18T13:56:07+00:00",
-  "generated_at_utc": "2026-12-18T13:56:07+00:00",
-  "date_jst": "2026-12-18",
+  "generated_at": "2026-12-21T01:17:54+00:00",
+  "generated_at_utc": "2026-12-21T01:17:54+00:00",
+  "date_jst": "2026-12-21",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 46.81,
+  "regime_score": 49.99,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -28,28 +28,28 @@ Generated quality score: **0.833** / actionable=True
   "sq_execution_caution_flag": false,
   "regime_flags": [],
   "components": {
-    "trend": 24.048686243012035,
-    "stress": 68.3500006866455,
+    "trend": 34.3905549034606,
+    "stress": 71.96750045776368,
     "participation": 37.095558390351385,
-    "liquidity": 58.39796130142137,
-    "positioning": 63.262354574592344
+    "liquidity": 52.28145347896977,
+    "positioning": 64.15222772573635
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 20.709999084472656,
-    "hy_oas": 3.89,
-    "ig_oas": 1.03,
-    "treasury_volatility_proxy": 94.247,
-    "treasury_volatility_percentile_rank": 0.8929,
-    "treasury_volatility_stress_score": 33.04,
-    "treasury_volatility_as_of_date": "2026-12-17",
+    "vix": 17.389999389648438,
+    "hy_oas": 3.71,
+    "ig_oas": 0.99,
+    "treasury_volatility_proxy": 93.697,
+    "treasury_volatility_percentile_rank": 0.8849,
+    "treasury_volatility_stress_score": 33.63,
+    "treasury_volatility_as_of_date": "2026-12-18",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9504,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-18T13:56:04.615663+00:00",
     "nfci": -0.433,
-    "volume_ratio20_mean": 1.1341740325355343,
+    "volume_ratio20_mean": 0.9812613369742443,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -78,9 +78,9 @@ Generated quality score: **0.833** / actionable=True
       "version": "1.0",
       "enabled": true,
       "active": false,
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-21",
       "next_major_sq_date": "2027-03-12",
-      "days_to_sq": 84,
+      "days_to_sq": 81,
       "event_proximity_score": 0.0,
       "pressure_intensity_score": 0.0,
       "confidence": 0.4,
@@ -92,7 +92,7 @@ Generated quality score: **0.833** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60482.3515625,
+        "spot": 60965.859375,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -148,7 +148,7 @@ Generated quality score: **0.833** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-18T13:57:12+00:00",
+  "generated_at": "2026-12-21T01:18:54+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -192,10 +192,10 @@ Generated quality score: **0.833** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=18 / tier=primary
-- SEC: partial / records=41 / tier=primary / RCBC:CIK missing
+- EDINET: ok / records=15 / tier=primary
+- SEC: partial / records=28 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=58 / tier=secondary
+- NewsRSS: ok / records=47 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
@@ -272,22 +272,8 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 ## Critical / high company events
 - [CRITICAL] 6701 NEC | 2026-12-15 | mna | 公開買付報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3N
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Mon, 07 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
-- [CRITICAL] 2585 ライフドリンク カンパニー | Thu, 12 Nov 2026 | earnings | ライフドリンクカンパニー[2585]：2027年３月期 第２四半期(中間期)決算短信 [日本基準] (連結) 2026年11月12日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBTdU95Um5fRWdPNHZNdkwzeWpQbUdnSzdQVDUwM1ZCbXVwOUItc29oTDdZTVppMUE1R2o3S2JadnBaS1p0THFsaHctV2VRZVMtYXRrdUdzTTgwWkd3N1JVR1VsWVZVOC11Q3c?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Tue, 15 Dec 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5
-- [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm
-- [HIGH] LTC LTC Properties, Inc. Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-20261103x8k.htm
-- [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000094/care-20261103.htm
-- [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-03 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426007363/p15146295_6-k.htm
-- [HIGH] RDN Radian Group Inc. Common Stock | 2026-11-03 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526445390/d136707d8k.htm
-- [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-11-04 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526447297/ck0002017206-20260930.htm
-- [HIGH] SD SandRidge Energy, Inc. Common Stock | 2026-11-04 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1349436/000162828026070276/sd-20261103.htm
-- [HIGH] HCI HCI Group, Inc. Common Stock | 2026-11-04 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1400810/000119312526447353/hci-20261104.htm
-- [HIGH] CARE Carter Bankshares, Inc. - Common Stock | 2026-11-05 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1829576/000182957626000097/care-20260930.htm
-- [HIGH] SD SandRidge Energy, Inc. Common Stock | 2026-11-05 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1349436/000162828026071179/sd-20260930.htm
-- [HIGH] IRWD Ironwood Pharmaceuticals, Inc. - Class A Common Stock | 2026-11-05 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1446847/000110465926123319/irwd-20260930x10q.htm
-- [HIGH] IRWD Ironwood Pharmaceuticals, Inc. - Class A Common Stock | 2026-11-05 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1446847/000110465926123029/tm2629044d1_8k.htm
-- [HIGH] RDN Radian Group Inc. Common Stock | 2026-11-05 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526448639/rdn-20261104.htm
-- [HIGH] HCI HCI Group, Inc. Common Stock | 2026-11-05 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1400810/000119312526449880/hci-20260930.htm
+- [CRITICAL] 8377 ほくほくフィナンシャルグループ | Wed, 29 Jul 2026 | earnings | ほくほくフィナンシャルグループ[8377]：2027年3月期 第1四半期決算短信〔日本基準〕（連結） 2026年7月29日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE1GMWtCNGVHX01TRDB3UW05NWhHSHo5TjZNYWhyQ1BSVERtTkczRXVMMk9lb0Y3MkozaHZiYWlHdDZUX1ZjcDc1LWNnWHBPQzJFd0FqWDFpSUtHRS1TYk1KQ21CTnhtRTRIS1E?oc=5
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-06 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426007482/p15147800_6-k.htm
 - [HIGH] RDN Radian Group Inc. Common Stock | 2026-11-06 | earnings | SEC 10-Q filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/890926/000119312526451985/rdn-20260930.htm
 - [HIGH] DHT DHT Holdings, Inc. | 2026-11-09 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm
@@ -313,13 +299,25 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] STNG Scorpio Tankers Inc. Common Shares | 2026-12-02 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stng6k-12022026.htm
 - [HIGH] DHT DHT Holdings, Inc. | 2026-12-08 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm
 - [HIGH] FRO Frontline Plc Ordinary Shares | 2026-12-09 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/913290/000091957426008405/p15180599_6-k.htm
-- [HIGH] 3099 三越伊勢丹ホールディングス | 2026-12-14 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8B
-- [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 半期報告書－第59期(2026/05/01－2027/04/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNLL
-- [HIGH] 1873 NIHON HOUSE HOLDINGS CO.,LTD. | 2026-12-14 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZN8Q
 - [HIGH] 6701 NEC | 2026-12-15 | filing | 変更報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNVI
 - [HIGH] 6701 NEC | 2026-12-15 | filing | 自己株券買付状況報告書（法２４条の６第１項に基づくもの） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3D
 - [HIGH] 3635 コーエーテクモホールディングス | 2026-12-15 | filing | 訂正臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZNY3
 - [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-16 | filing | 有価証券報告書－第30期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO9B
+- [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-16 | filing | 内部統制報告書－第30期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3T
+- [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-16 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZO3W
+- [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-16 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008490/p15185288_6-k.htm
+- [HIGH] HCI HCI Group, Inc. Common Stock | 2026-12-16 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1400810/000119312526499537/hci-20261215.htm
+- [HIGH] 6965 浜松ホトニクス | 2026-12-17 | filing | 有価証券報告書－第79期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZOOR
+- [HIGH] 6965 浜松ホトニクス | 2026-12-17 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZOP1
+- [HIGH] 6965 浜松ホトニクス | 2026-12-17 | filing | 内部統制報告書－第79期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZOP2
+- [HIGH] 9553 マイクロアド | 2026-12-17 | filing | 有価証券報告書－第20期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZOSN
+- [HIGH] 9553 マイクロアド | 2026-12-17 | filing | 確認書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZOSQ
+- [HIGH] 9553 マイクロアド | 2026-12-17 | filing | 内部統制報告書－第20期(2025/10/01－2026/09/30) | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZOST
+- [HIGH] 6965 浜松ホトニクス | 2026-12-18 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZP3N
+- [HIGH] 9553 マイクロアド | 2026-12-18 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZP5D
+- [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008512/p15187020_6-k.htm
+- [HIGH] 3099 三越伊勢丹ホールディングス | Tue, 01 Dec 2026 | buyback | 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQVVtYzY3cy05QkFGOVNwNnZLX3g0MlgzTWdXMER4anpHazQ0MWh0d2VtYl9ZZE9vb2o0cnNyN0JZbUh2enhrZlBjc1U5LXBjUWtjVWdBc3VOTENUOUstU1U1WVVJUjlSU2c?oc=5
+- [HIGH] 6701 NEC | Tue, 15 Dec 2026 | buyback | ＮＥＣ[6701]：自己株式の公開買付けの結果及び自己株式の取得終了に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE5vSXVZWERyYm9zeFdNTE0zd3FWd29EQTdUQjJhNld5T0J3c2dxeWhJN1ZtNkFtYzZYbVNOWnZiN0JfVU5wWUEwUW1mMkRVUTRRRXN1Z2l5ZDNHV3NqdHBJZjdhVUtQR0d0Ync?oc=5
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.
