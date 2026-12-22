@@ -1,41 +1,56 @@
 {
-  "source": "Yahoo Finance Japan https://finance.yahoo.co.jp/quote/{code}.T/history (manual backfill, unadjusted)",
-  "generated_at": "2026-12-22T09:03:50.566Z",
+  "source": "Yahoo Finance daily chart, secondary, verify corporate actions and finality",
+  "generated_at": "2026-12-22T18:04:28.038696+09:00",
   "expected_date": "2026-12-22",
   "dated_count": 25,
   "total": 25,
   "quotes": {
+    "215A": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1797.0,
+      "volume": 2171400,
+      "volume_ratio": 1.0548406371598875,
+      "returns_pct": {
+        "1": -0.167,
+        "5": 7.669,
+        "20": 45.036
+      }
+    },
     "2585": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 1360,
+      "close": 1360.0,
       "volume": 662400,
-      "volume_ratio": null,
+      "volume_ratio": 0.9447403889352416,
       "returns_pct": {
         "1": -1.306,
-        "5": 3.108
+        "5": 3.108,
+        "20": 11.934
       }
     },
     "2726": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 1364,
+      "close": 1364.0,
       "volume": 612700,
-      "volume_ratio": null,
+      "volume_ratio": 0.8027724277085544,
       "returns_pct": {
         "1": 1.037,
-        "5": -2.152
+        "5": -2.152,
+        "20": -8.024
       }
     },
     "2802": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 4287,
+      "close": 4287.0,
       "volume": 1785800,
-      "volume_ratio": null,
+      "volume_ratio": 0.4990658932980464,
       "returns_pct": {
         "1": -1.153,
-        "5": 2.511
+        "5": 2.511,
+        "20": 5.878
       }
     },
     "3099": {
@@ -43,120 +58,143 @@
       "price_date": "2026-12-22",
       "close": 1631.5,
       "volume": 3391400,
-      "volume_ratio": null,
+      "volume_ratio": 0.9508402630973942,
       "returns_pct": {
         "1": -1.271,
-        "5": -8.394
+        "5": -8.394,
+        "20": -8.982
       }
     },
     "3563": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 4923,
+      "close": 4923.0,
       "volume": 2596100,
-      "volume_ratio": null,
+      "volume_ratio": 0.7010357160698687,
       "returns_pct": {
         "1": 2.52,
-        "5": 0.943
+        "5": 0.943,
+        "20": -19.769
       }
     },
     "3635": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 2110,
+      "close": 2110.0,
       "volume": 550500,
-      "volume_ratio": null,
+      "volume_ratio": 0.5193616710143355,
       "returns_pct": {
         "1": 1.102,
-        "5": 1.418
+        "5": 1.418,
+        "20": 8.903
       }
     },
     "3678": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 1422,
+      "close": 1422.0,
       "volume": 47100,
-      "volume_ratio": null,
+      "volume_ratio": 0.8973137740522005,
       "returns_pct": {
         "1": 0.994,
-        "5": -0.07
+        "5": -0.07,
+        "20": 18.008
       }
     },
     "4063": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 5540,
+      "close": 5540.0,
       "volume": 3166900,
-      "volume_ratio": null,
+      "volume_ratio": 0.5239091773853344,
       "returns_pct": {
         "1": -1.825,
-        "5": 2.917
+        "5": 2.917,
+        "20": 1.484
+      }
+    },
+    "409A": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 976.0,
+      "volume": 197300,
+      "volume_ratio": 0.8278958521284854,
+      "returns_pct": {
+        "1": 0.308,
+        "5": -0.611,
+        "20": -2.789
       }
     },
     "4996": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 584,
+      "close": 584.0,
       "volume": 488600,
-      "volume_ratio": null,
+      "volume_ratio": 0.616623337287665,
       "returns_pct": {
         "1": 0.864,
-        "5": 1.038
+        "5": 1.038,
+        "20": -2.178
       }
     },
     "5032": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 3390,
+      "close": 3390.0,
       "volume": 561100,
-      "volume_ratio": null,
+      "volume_ratio": 0.9159844261425318,
       "returns_pct": {
         "1": 1.043,
-        "5": 1.194
+        "5": 1.194,
+        "20": 17.708
       }
     },
     "5706": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 1234,
+      "close": 1234.0,
       "volume": 12005600,
-      "volume_ratio": null,
+      "volume_ratio": 0.7500499800079968,
       "returns_pct": {
         "1": -0.844,
-        "5": 5.968
+        "5": 5.968,
+        "20": 3.61
       }
     },
     "6561": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 736,
+      "close": 736.0,
       "volume": 16700,
-      "volume_ratio": null,
+      "volume_ratio": 1.0630171865054105,
       "returns_pct": {
-        "1": 0,
-        "5": 0.136
+        "1": 0.0,
+        "5": 0.136,
+        "20": 2.793
       }
     },
     "6701": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 5735,
+      "close": 5735.0,
       "volume": 6115600,
-      "volume_ratio": null,
+      "volume_ratio": 0.8049129752666547,
       "returns_pct": {
         "1": 0.508,
-        "5": 7.397
+        "5": 7.397,
+        "20": 32.204
       }
     },
     "6750": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 1982,
+      "close": 1982.0,
       "volume": 123900,
-      "volume_ratio": null,
+      "volume_ratio": 1.072587975587586,
       "returns_pct": {
         "1": 0.202,
-        "5": 3.068
+        "5": 3.068,
+        "20": 5.034
       }
     },
     "6965": {
@@ -164,120 +202,107 @@
       "price_date": "2026-12-22",
       "close": 2264.5,
       "volume": 1907600,
-      "volume_ratio": null,
+      "volume_ratio": 0.9133784372590986,
       "returns_pct": {
         "1": -0.352,
-        "5": 7.119
+        "5": 7.119,
+        "20": 14.687
       }
     },
     "6976": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 7653,
+      "close": 7653.0,
       "volume": 11931500,
-      "volume_ratio": null,
+      "volume_ratio": 0.5852228472098239,
       "returns_pct": {
         "1": -2.198,
-        "5": 6.203
+        "5": 6.203,
+        "20": 11.333
       }
     },
     "7564": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 4970,
+      "close": 4970.0,
       "volume": 267200,
-      "volume_ratio": null,
+      "volume_ratio": 0.7320949093100991,
       "returns_pct": {
         "1": -0.201,
-        "5": -0.996
+        "5": -0.996,
+        "20": -1.972
       }
     },
     "8377": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 665.4,
+      "close": 665.4000244140625,
       "volume": 2253700,
-      "volume_ratio": null,
+      "volume_ratio": 0.68160510031877,
       "returns_pct": {
         "1": -0.716,
-        "5": 3.163
+        "5": 3.163,
+        "20": -4.807
       }
     },
     "8622": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 725,
+      "close": 725.0,
       "volume": 114700,
-      "volume_ratio": null,
+      "volume_ratio": 0.626023359895208,
       "returns_pct": {
         "1": 0.555,
-        "5": 2.837
+        "5": 2.837,
+        "20": 2.401
       }
     },
     "8737": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 554,
+      "close": 554.0,
       "volume": 104800,
-      "volume_ratio": null,
+      "volume_ratio": 1.5873977582550742,
       "returns_pct": {
         "1": 2.026,
-        "5": 2.214
+        "5": 2.214,
+        "20": 7.573
       }
     },
     "8766": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 580,
+      "close": 580.0,
       "volume": 54455500,
-      "volume_ratio": null,
+      "volume_ratio": 0.5992250585244553,
       "returns_pct": {
         "1": 1.523,
-        "5": 6.696
+        "5": 6.696,
+        "20": -0.872
       }
     },
     "9433": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 2898,
+      "close": 2898.0,
       "volume": 5577700,
-      "volume_ratio": null,
+      "volume_ratio": 0.5141471823163678,
       "returns_pct": {
-        "1": 0,
-        "5": 1.435
+        "1": 0.0,
+        "5": 1.435,
+        "20": 4.357
       }
     },
     "9553": {
       "status": "dated_quote",
       "price_date": "2026-12-22",
-      "close": 561,
+      "close": 561.0,
       "volume": 68500,
-      "volume_ratio": null,
+      "volume_ratio": 0.7633587786259542,
       "returns_pct": {
-        "1": 0,
-        "5": 6.049
-      }
-    },
-    "215A": {
-      "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1797,
-      "volume": 2171400,
-      "volume_ratio": null,
-      "returns_pct": {
-        "1": -0.167,
-        "5": 7.669
-      }
-    },
-    "409A": {
-      "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 976,
-      "volume": 197300,
-      "volume_ratio": null,
-      "returns_pct": {
-        "1": 0.308,
-        "5": -0.611
+        "1": 0.0,
+        "5": 6.049,
+        "20": 10.433
       }
     }
   }
