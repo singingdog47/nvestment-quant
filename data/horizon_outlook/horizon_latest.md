@@ -1,5 +1,5 @@
 # Multi-horizon research outlook
-Generated (UTC): 2026-12-21T16:55:17+00:00
+Generated (UTC): 2026-12-22T15:02:42+00:00
 Public watchlist only; no private holdings or automatic trades.
 
 ## 短期・中期・長期の仮説と売買方針
@@ -14,7 +14,7 @@ Public watchlist only; no private holdings or automatic trades.
 - No eligible fresh signal; do not manufacture a directional forecast.
 
 ## 検証
-- Scored: 1, pending: 1, mean Brier: 0.20249999999999996
+- Scored: 2, pending: 0, mean Brier: 0.2525
 
 - Regime confidence describes source coverage, not prediction accuracy.
 - 0.55 is a declared research prior, not a calibrated model probability.
