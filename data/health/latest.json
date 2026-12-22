@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-22T03:22:25.030926+00:00",
+  "generated_at_utc": "2026-12-22T20:00:10.359858+00:00",
   "mode": "OBSERVATION_ONLY",
   "overall_status": "ACTION_REQUIRED",
   "incident_signature": "2ae1d1f42e9c27e9",
@@ -61,13 +61,13 @@
     },
     "regime": {
       "status": "HEALTHY",
-      "as_of_date": "2026-12-22",
+      "as_of_date": "2026-12-23",
       "blockers": [],
       "mode": null
     },
     "pipeline": {
       "status": "HEALTHY",
-      "as_of_date": "2026-12-21"
+      "as_of_date": "2026-12-22"
     },
     "shadow_v2": {
       "status": "ARCHIVED",
