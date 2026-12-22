@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-22T06:51:20.587547+00:00",
+  "generated_at_utc": "2026-12-22T19:28:09.528148+00:00",
   "risk_level": "NORMAL",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [],
@@ -16,44 +16,44 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-22T06:41:15+00:00",
-      "age_minutes": 10.1,
-      "price": 61060.0,
+      "as_of_utc": "2026-12-22T19:17:02+00:00",
+      "age_minutes": 11.1,
+      "price": 60745.0,
       "previous_close": 61565.0,
-      "change_pct": -0.82
+      "change_pct": -1.332
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-21T22:15:59+00:00",
-      "age_minutes": 515.4,
-      "price": 25017.283,
-      "previous_close": 23308.75,
-      "change_pct": 7.33
+      "as_of_utc": "2026-12-22T19:28:07+00:00",
+      "age_minutes": 0.0,
+      "price": 24699.316,
+      "previous_close": 23106.43,
+      "change_pct": 6.894
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-21T21:43:54+00:00",
-      "age_minutes": 547.4,
-      "price": 7349.16,
-      "previous_close": 6984.58,
-      "change_pct": 5.22
+      "as_of_utc": "2026-12-22T19:28:08+00:00",
+      "age_minutes": 0.0,
+      "price": 7304.03,
+      "previous_close": 6893.46,
+      "change_pct": 5.956
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-21T21:15:01+00:00",
-      "age_minutes": 576.3,
-      "price": 17.0,
-      "previous_close": 25.4,
-      "change_pct": -33.071
+      "as_of_utc": "2026-12-22T19:13:01+00:00",
+      "age_minutes": 15.1,
+      "price": 17.33,
+      "previous_close": 23.77,
+      "change_pct": -27.093
     }
   },
   "recommended_actions": [
