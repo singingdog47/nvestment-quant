@@ -1,5 +1,8 @@
 name: Independent public watch close
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/independent-watch-close.yml']
   schedule:
     - cron: '5 7 * * 1-5'
     - cron: '55 7 * * 1-5'
@@ -66,7 +69,7 @@ jobs:
               now = dt.datetime.now(JST)
               day = now.date()
               if now.hour < 16 or day.weekday()>=5:
-                  raise SystemExit("Outside close window")
+                  raise SystemExit(0 if __import__("os").get("GITHUB_EVENT_NAME")=="push" else "Outside close window")
               codes = set()
               for name in ("watchlist_master","intelligence_watchlist"):
                   with open("config/"+name+".csv",encoding="utf-8-sig") as f:
@@ -76,6 +79,17 @@ jobs:
               codes = sorted(codes)
               with ThreadPoolExecutor(3) as pool:
                   rows = dict(zip(codes,pool.map(fetch,codes)))
+              count = sum(r["status"]=="dated_quote" for r in rows.values())
+              path = pathlib.Path("data/watch_close.json")
+              if path.exists():
+                  previous = json.loads(path.read_text())
+                  if previous.get("expected_date")==str(day):
+                      for code, row in rows.items():
+                          old = previous["quotes"].get(code, {})
+                          if row["status"]!="dated_quote" and old.get("price_date")==str(day) and old.get("status")=="dated_quote":
+                              rows[code] = dict(old, retained_from=previous["generated_at"], source=old.get("source",previous["source"]))
+                  elif not count:
+                      raise SystemExit("No current quotes; preserving previous dated snapshot")
               count = sum(r["status"]=="dated_quote" for r in rows.values())
               output = dict(source="Yahoo Finance daily chart, secondary, verify corporate actions and finality",
                             generated_at=dt.datetime.now(JST).isoformat(), expected_date=str(day),
@@ -88,9 +102,14 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions[bot]@users.noreply.github.com
           git add -- data/watch_close.json
+          if git diff --cached --quiet; then exit 0; fi
           git commit -m "data: independent public watch close"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            git push origin HEAD:main && break
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 5
+          done
           python3 - <<'PY'
           import json
           data=json.load(open("data/watch_close.json"))
