@@ -1,0 +1,284 @@
+{
+  "source": "Yahoo Finance Japan https://finance.yahoo.co.jp/quote/{code}.T/history (manual backfill, unadjusted)",
+  "generated_at": "2026-12-22T09:03:50.566Z",
+  "expected_date": "2026-12-22",
+  "dated_count": 25,
+  "total": 25,
+  "quotes": {
+    "2585": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1360,
+      "volume": 662400,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -1.306,
+        "5": 3.108
+      }
+    },
+    "2726": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1364,
+      "volume": 612700,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 1.037,
+        "5": -2.152
+      }
+    },
+    "2802": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 4287,
+      "volume": 1785800,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -1.153,
+        "5": 2.511
+      }
+    },
+    "3099": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1631.5,
+      "volume": 3391400,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -1.271,
+        "5": -8.394
+      }
+    },
+    "3563": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 4923,
+      "volume": 2596100,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 2.52,
+        "5": 0.943
+      }
+    },
+    "3635": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 2110,
+      "volume": 550500,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 1.102,
+        "5": 1.418
+      }
+    },
+    "3678": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1422,
+      "volume": 47100,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0.994,
+        "5": -0.07
+      }
+    },
+    "4063": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 5540,
+      "volume": 3166900,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -1.825,
+        "5": 2.917
+      }
+    },
+    "4996": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 584,
+      "volume": 488600,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0.864,
+        "5": 1.038
+      }
+    },
+    "5032": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 3390,
+      "volume": 561100,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 1.043,
+        "5": 1.194
+      }
+    },
+    "5706": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1234,
+      "volume": 12005600,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -0.844,
+        "5": 5.968
+      }
+    },
+    "6561": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 736,
+      "volume": 16700,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0,
+        "5": 0.136
+      }
+    },
+    "6701": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 5735,
+      "volume": 6115600,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0.508,
+        "5": 7.397
+      }
+    },
+    "6750": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1982,
+      "volume": 123900,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0.202,
+        "5": 3.068
+      }
+    },
+    "6965": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 2264.5,
+      "volume": 1907600,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -0.352,
+        "5": 7.119
+      }
+    },
+    "6976": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 7653,
+      "volume": 11931500,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -2.198,
+        "5": 6.203
+      }
+    },
+    "7564": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 4970,
+      "volume": 267200,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -0.201,
+        "5": -0.996
+      }
+    },
+    "8377": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 665.4,
+      "volume": 2253700,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -0.716,
+        "5": 3.163
+      }
+    },
+    "8622": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 725,
+      "volume": 114700,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0.555,
+        "5": 2.837
+      }
+    },
+    "8737": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 554,
+      "volume": 104800,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 2.026,
+        "5": 2.214
+      }
+    },
+    "8766": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 580,
+      "volume": 54455500,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 1.523,
+        "5": 6.696
+      }
+    },
+    "9433": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 2898,
+      "volume": 5577700,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0,
+        "5": 1.435
+      }
+    },
+    "9553": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 561,
+      "volume": 68500,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0,
+        "5": 6.049
+      }
+    },
+    "215A": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 1797,
+      "volume": 2171400,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": -0.167,
+        "5": 7.669
+      }
+    },
+    "409A": {
+      "status": "dated_quote",
+      "price_date": "2026-12-22",
+      "close": 976,
+      "volume": 197300,
+      "volume_ratio": null,
+      "returns_pct": {
+        "1": 0.308,
+        "5": -0.611
+      }
+    }
+  }
+}
