@@ -1,308 +1,1798 @@
 {
-  "source": "Yahoo Finance daily chart, secondary, verify corporate actions and finality",
-  "generated_at": "2026-12-22T23:54:09.506146+09:00",
-  "expected_date": "2026-12-22",
-  "dated_count": 25,
-  "total": 25,
-  "quotes": {
-    "215A": {
+  "schema_version": 2,
+  "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+  "expected_date": "2026-12-23",
+  "started_at": "2026-12-23T23:09:37.539196+09:00",
+  "generated_at": "2026-12-23T23:09:39.786463+09:00",
+  "status": "complete",
+  "total": 51,
+  "attempted_count": 51,
+  "dated_count": 51,
+  "volume_count": 51,
+  "volume_ratio_count": 51,
+  "return_counts": {
+    "1": 51,
+    "5": 51,
+    "20": 51
+  },
+  "missing_codes": [],
+  "retained_count": 0,
+  "early_last_trade_codes": [
+    "3991"
+  ],
+  "benchmarks": {
+    "nikkei225": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "^N225",
+      "retrieved_at": "2026-12-23T23:09:39.784504+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1797.0,
-      "volume": 2171400,
-      "volume_ratio": 1.0548406371598875,
+      "market_time": "2026-12-23T15:45:03+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 60196.62890625,
+      "previous_close": 61438.76171875,
+      "previous_price_date": "2026-12-21",
+      "volume": 0,
+      "volume_ratio": 0.0,
       "returns_pct": {
-        "1": -0.167,
-        "5": 7.669,
-        "20": 45.036
+        "1": -2.022,
+        "5": 3.434,
+        "20": 2.646
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 61,
+      "attempts": 1
+    },
+    "topix_etf_proxy": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "1306.T",
+      "retrieved_at": "2026-12-23T23:09:39.785534+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 409.5,
+      "previous_close": 412.29998779296875,
+      "previous_price_date": "2026-12-22",
+      "volume": 14718730,
+      "volume_ratio": 0.8015,
+      "returns_pct": {
+        "1": -0.679,
+        "5": 2.786,
+        "20": 3.435
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 61,
+      "attempts": 1
+    }
+  },
+  "coverage_scope": "public research universe only; not private PF",
+  "credit_status": "not_collected",
+  "ir_status": "not_collected",
+  "quotes": {
+    "1967": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "1967.T",
+      "retrieved_at": "2026-12-23T23:09:37.681828+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2367.0,
+      "previous_close": 2382.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 27800,
+      "volume_ratio": 2.2428,
+      "returns_pct": {
+        "1": -0.63,
+        "5": 4.273,
+        "20": 10.247
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.049,
+        "5": 1.487,
+        "20": 6.812
+      }
+    },
+    "215A": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "215A.T",
+      "retrieved_at": "2026-12-23T23:09:37.663357+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1847.0,
+      "previous_close": 1797.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 1895500,
+      "volume_ratio": 0.8977,
+      "returns_pct": {
+        "1": 2.782,
+        "5": 13.802,
+        "20": 45.548
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "intelligence_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 3.461,
+        "5": 11.016,
+        "20": 42.113
+      }
+    },
+    "2326": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "2326.T",
+      "retrieved_at": "2026-12-23T23:09:37.671079+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 7330.0,
+      "previous_close": 7490.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 134400,
+      "volume_ratio": 0.8014,
+      "returns_pct": {
+        "1": -2.136,
+        "5": 8.593,
+        "20": 27.257
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -1.457,
+        "5": 5.807,
+        "20": 23.822
       }
     },
     "2585": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "2585.T",
+      "retrieved_at": "2026-12-23T23:09:37.813335+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1360.0,
-      "volume": 662400,
-      "volume_ratio": 0.9447403889352416,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1355.0,
+      "previous_close": 1360.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 454200,
+      "volume_ratio": 0.6498,
       "returns_pct": {
-        "1": -1.306,
-        "5": 3.108,
-        "20": 11.934
+        "1": -0.368,
+        "5": 3.042,
+        "20": 4.391
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.311,
+        "5": 0.256,
+        "20": 0.956
       }
     },
     "2726": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "2726.T",
+      "retrieved_at": "2026-12-23T23:09:37.811097+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1364.0,
-      "volume": 612700,
-      "volume_ratio": 0.8027724277085544,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1362.0,
+      "previous_close": 1364.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 401600,
+      "volume_ratio": 0.5251,
       "returns_pct": {
-        "1": 1.037,
-        "5": -2.152,
-        "20": -8.024
+        "1": -0.147,
+        "5": -0.073,
+        "20": -5.744
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "intelligence_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.532,
+        "5": -2.859,
+        "20": -9.179
       }
     },
     "2802": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "2802.T",
+      "retrieved_at": "2026-12-23T23:09:37.817192+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 4287.0,
-      "volume": 1785800,
-      "volume_ratio": 0.4990658932980464,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 4260.0,
+      "previous_close": 4287.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 1350000,
+      "volume_ratio": 0.3969,
       "returns_pct": {
-        "1": -1.153,
-        "5": 2.511,
-        "20": 5.878
+        "1": -0.63,
+        "5": 2.824,
+        "20": 5.133
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.049,
+        "5": 0.038,
+        "20": 1.698
+      }
+    },
+    "285A": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "285A.T",
+      "retrieved_at": "2026-12-23T23:09:37.921866+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 9190.0,
+      "previous_close": 9150.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 136774700,
+      "volume_ratio": 0.9128,
+      "returns_pct": {
+        "1": 0.437,
+        "5": 5.005,
+        "20": 33.285
+      },
+      "split_dates": [
+        "2026-09-29"
+      ],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 1.116,
+        "5": 2.219,
+        "20": 29.85
+      }
+    },
+    "2929": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "2929.T",
+      "retrieved_at": "2026-12-23T23:09:37.923883+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 505.0,
+      "previous_close": 504.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 260900,
+      "volume_ratio": 0.9278,
+      "returns_pct": {
+        "1": 0.198,
+        "5": 3.909,
+        "20": -1.942
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.877,
+        "5": 1.123,
+        "20": -5.377
       }
     },
     "3099": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "3099.T",
+      "retrieved_at": "2026-12-23T23:09:38.008378+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1631.5,
-      "volume": 3391400,
-      "volume_ratio": 0.9508402630973942,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1644.0,
+      "previous_close": 1631.5,
+      "previous_price_date": "2026-12-22",
+      "volume": 3429200,
+      "volume_ratio": 0.9536,
       "returns_pct": {
-        "1": -1.271,
-        "5": -8.394,
-        "20": -8.982
+        "1": 0.766,
+        "5": -0.844,
+        "20": -10.311
+      },
+      "split_dates": [
+        "2026-09-29"
+      ],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 1.445,
+        "5": -3.63,
+        "20": -13.746
+      }
+    },
+    "3395": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "3395.T",
+      "retrieved_at": "2026-12-23T23:09:38.056550+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2600.0,
+      "previous_close": 2585.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 55700,
+      "volume_ratio": 0.8728,
+      "returns_pct": {
+        "1": 0.58,
+        "5": 3.134,
+        "20": -2.476
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 1.259,
+        "5": 0.348,
+        "20": -5.911
       }
     },
     "3563": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "3563.T",
+      "retrieved_at": "2026-12-23T23:09:38.037102+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 4923.0,
-      "volume": 2596100,
-      "volume_ratio": 0.7010357160698687,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 4796.0,
+      "previous_close": 4923.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 2188400,
+      "volume_ratio": 0.5891,
       "returns_pct": {
-        "1": 2.52,
-        "5": 0.943,
-        "20": -19.769
+        "1": -2.58,
+        "5": -1.052,
+        "20": -22.658
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -1.901,
+        "5": -3.838,
+        "20": -26.093
       }
     },
     "3635": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "3635.T",
+      "retrieved_at": "2026-12-23T23:09:38.129562+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 2110.0,
-      "volume": 550500,
-      "volume_ratio": 0.5193616710143355,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2093.5,
+      "previous_close": 2110.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 544200,
+      "volume_ratio": 0.5345,
       "returns_pct": {
-        "1": 1.102,
-        "5": 1.418,
-        "20": 8.903
+        "1": -0.782,
+        "5": 4.623,
+        "20": 3.896
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "intelligence_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.103,
+        "5": 1.837,
+        "20": 0.461
       }
     },
     "3678": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "3678.T",
+      "retrieved_at": "2026-12-23T23:09:38.162375+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1422.0,
-      "volume": 47100,
-      "volume_ratio": 0.8973137740522005,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1469.0,
+      "previous_close": 1422.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 78700,
+      "volume_ratio": 1.4531,
       "returns_pct": {
-        "1": 0.994,
-        "5": -0.07,
-        "20": 18.008
+        "1": 3.305,
+        "5": 3.015,
+        "20": 19.431
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 3.984,
+        "5": 0.229,
+        "20": 15.996
+      }
+    },
+    "3778": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "3778.T",
+      "retrieved_at": "2026-12-23T23:09:38.174308+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 3000.0,
+      "previous_close": 3060.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 496700,
+      "volume_ratio": 0.6808,
+      "returns_pct": {
+        "1": -1.961,
+        "5": 8.932,
+        "20": 17.463
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -1.282,
+        "5": 6.146,
+        "20": 14.028
+      }
+    },
+    "3991": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "3991.T",
+      "retrieved_at": "2026-12-23T23:09:38.243135+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:24:54+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": true,
+      "close_verification": "provider_session_ended_early_last_trade",
+      "close": 757.0,
+      "previous_close": 754.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 4100,
+      "volume_ratio": 0.9535,
+      "returns_pct": {
+        "1": 0.398,
+        "5": -5.375,
+        "20": 3.557
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 1.077,
+        "5": -8.161,
+        "20": 0.122
       }
     },
     "4063": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "4063.T",
+      "retrieved_at": "2026-12-23T23:09:38.291616+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 5540.0,
-      "volume": 3166900,
-      "volume_ratio": 0.5239091773853344,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 5513.0,
+      "previous_close": 5540.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 4160700,
+      "volume_ratio": 0.7063,
       "returns_pct": {
-        "1": -1.825,
-        "5": 2.917,
-        "20": 1.484
+        "1": -0.487,
+        "5": 2.97,
+        "20": 0.382
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "intelligence_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.192,
+        "5": 0.184,
+        "20": -3.053
       }
     },
     "409A": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "409A.T",
+      "retrieved_at": "2026-12-23T23:09:38.284447+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
       "close": 976.0,
-      "volume": 197300,
-      "volume_ratio": 0.8278958521284854,
+      "previous_close": 976.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 164300,
+      "volume_ratio": 0.6836,
       "returns_pct": {
-        "1": 0.308,
-        "5": -0.611,
-        "20": -2.789
+        "1": 0.0,
+        "5": -0.306,
+        "20": -2.982
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.679,
+        "5": -3.092,
+        "20": -6.417
+      }
+    },
+    "4490": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "4490.T",
+      "retrieved_at": "2026-12-23T23:09:38.355530+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 505.0,
+      "previous_close": 514.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 17700,
+      "volume_ratio": 0.707,
+      "returns_pct": {
+        "1": -1.751,
+        "5": 2.227,
+        "20": 1.0
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -1.072,
+        "5": -0.559,
+        "20": -2.435
+      }
+    },
+    "4666": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "4666.T",
+      "retrieved_at": "2026-12-23T23:09:38.422303+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1820.5,
+      "previous_close": 1841.5,
+      "previous_price_date": "2026-12-22",
+      "volume": 805100,
+      "volume_ratio": 0.8727,
+      "returns_pct": {
+        "1": -1.14,
+        "5": 0.859,
+        "20": 0.719
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.461,
+        "5": -1.927,
+        "20": -2.716
+      }
+    },
+    "4689": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "4689.T",
+      "retrieved_at": "2026-12-23T23:09:38.413349+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 533.2999877929688,
+      "previous_close": 535.0999755859375,
+      "previous_price_date": "2026-12-22",
+      "volume": 5763600,
+      "volume_ratio": 0.4183,
+      "returns_pct": {
+        "1": -0.336,
+        "5": 5.022,
+        "20": 3.735
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.343,
+        "5": 2.236,
+        "20": 0.3
       }
     },
     "4996": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "4996.T",
+      "retrieved_at": "2026-12-23T23:09:38.484960+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 584.0,
-      "volume": 488600,
-      "volume_ratio": 0.616623337287665,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 583.0,
+      "previous_close": 584.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 664600,
+      "volume_ratio": 0.8588,
       "returns_pct": {
-        "1": 0.864,
-        "5": 1.038,
-        "20": -2.178
+        "1": -0.171,
+        "5": 0.517,
+        "20": -2.345
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.508,
+        "5": -2.269,
+        "20": -5.78
+      }
+    },
+    "5013": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "5013.T",
+      "retrieved_at": "2026-12-23T23:09:38.551477+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 3170.0,
+      "previous_close": 3195.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 17000,
+      "volume_ratio": 0.5627,
+      "returns_pct": {
+        "1": -0.782,
+        "5": 0.795,
+        "20": 8.636
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.103,
+        "5": -1.991,
+        "20": 5.201
       }
     },
     "5032": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "5032.T",
+      "retrieved_at": "2026-12-23T23:09:38.534702+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 3390.0,
-      "volume": 561100,
-      "volume_ratio": 0.9159844261425318,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 3345.0,
+      "previous_close": 3390.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 264000,
+      "volume_ratio": 0.4215,
       "returns_pct": {
-        "1": 1.043,
-        "5": 1.194,
-        "20": 17.708
+        "1": -1.327,
+        "5": 2.137,
+        "20": 14.516
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.648,
+        "5": -0.649,
+        "20": 11.081
+      }
+    },
+    "5132": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "5132.T",
+      "retrieved_at": "2026-12-23T23:09:38.593743+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1040.0,
+      "previous_close": 1049.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 68700,
+      "volume_ratio": 0.5618,
+      "returns_pct": {
+        "1": -0.858,
+        "5": 7.66,
+        "20": -30.62
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.179,
+        "5": 4.874,
+        "20": -34.055
+      }
+    },
+    "5590": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "5590.T",
+      "retrieved_at": "2026-12-23T23:09:38.653100+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 636.0,
+      "previous_close": 654.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 123700,
+      "volume_ratio": 1.0568,
+      "returns_pct": {
+        "1": -2.752,
+        "5": 1.597,
+        "20": 5.648
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -2.073,
+        "5": -1.189,
+        "20": 2.213
+      }
+    },
+    "5591": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "5591.T",
+      "retrieved_at": "2026-12-23T23:09:38.662898+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 967.0,
+      "previous_close": 975.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 38100,
+      "volume_ratio": 1.1851,
+      "returns_pct": {
+        "1": -0.821,
+        "5": 7.684,
+        "20": 21.026
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.142,
+        "5": 4.898,
+        "20": 17.591
       }
     },
     "5706": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "5706.T",
+      "retrieved_at": "2026-12-23T23:09:38.730021+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1234.0,
-      "volume": 12005600,
-      "volume_ratio": 0.7500499800079968,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1233.5,
+      "previous_close": 1234.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 8897300,
+      "volume_ratio": 0.5687,
       "returns_pct": {
-        "1": -0.844,
-        "5": 5.968,
-        "20": 3.61
+        "1": -0.041,
+        "5": 4.269,
+        "20": 15.065
+      },
+      "split_dates": [
+        "2026-09-29"
+      ],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.638,
+        "5": 1.483,
+        "20": 11.63
+      }
+    },
+    "5838": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "5838.T",
+      "retrieved_at": "2026-12-23T23:09:38.764608+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 4027.0,
+      "previous_close": 4056.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 1007700,
+      "volume_ratio": 0.3236,
+      "returns_pct": {
+        "1": -0.715,
+        "5": 5.171,
+        "20": 9.37
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.036,
+        "5": 2.385,
+        "20": 5.935
+      }
+    },
+    "6036": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6036.T",
+      "retrieved_at": "2026-12-23T23:09:38.779542+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1865.0,
+      "previous_close": 1892.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 244200,
+      "volume_ratio": 0.9739,
+      "returns_pct": {
+        "1": -1.427,
+        "5": 3.611,
+        "20": 9.706
+      },
+      "split_dates": [
+        "2026-10-29"
+      ],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.748,
+        "5": 0.825,
+        "20": 6.271
+      }
+    },
+    "6072": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6072.T",
+      "retrieved_at": "2026-12-23T23:09:38.841112+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 808.0,
+      "previous_close": 892.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 1856500,
+      "volume_ratio": 1.1229,
+      "returns_pct": {
+        "1": -9.417,
+        "5": -19.119,
+        "20": -16.958
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -8.738,
+        "5": -21.905,
+        "20": -20.393
+      }
+    },
+    "6235": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6235.T",
+      "retrieved_at": "2026-12-23T23:09:38.883565+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2121.0,
+      "previous_close": 2155.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 157100,
+      "volume_ratio": 0.4081,
+      "returns_pct": {
+        "1": -1.578,
+        "5": 1.241,
+        "20": 15.586
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.899,
+        "5": -1.545,
+        "20": 12.151
       }
     },
     "6561": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6561.T",
+      "retrieved_at": "2026-12-23T23:09:38.892054+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 736.0,
-      "volume": 16700,
-      "volume_ratio": 1.0630171865054105,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 733.0,
+      "previous_close": 736.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 18900,
+      "volume_ratio": 1.1703,
       "returns_pct": {
-        "1": 0.0,
-        "5": 0.136,
-        "20": 2.793
+        "1": -0.408,
+        "5": -1.743,
+        "20": 3.094
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.271,
+        "5": -4.529,
+        "20": -0.341
       }
     },
     "6701": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6701.T",
+      "retrieved_at": "2026-12-23T23:09:38.974940+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 5735.0,
-      "volume": 6115600,
-      "volume_ratio": 0.8049129752666547,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 5711.0,
+      "previous_close": 5735.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 5596700,
+      "volume_ratio": 0.7429,
       "returns_pct": {
-        "1": 0.508,
-        "5": 7.397,
-        "20": 32.204
+        "1": -0.418,
+        "5": 8.163,
+        "20": 27.024
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "intelligence_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.261,
+        "5": 5.377,
+        "20": 23.589
       }
     },
     "6750": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6750.T",
+      "retrieved_at": "2026-12-23T23:09:39.016759+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 1982.0,
-      "volume": 123900,
-      "volume_ratio": 1.072587975587586,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 1998.0,
+      "previous_close": 1982.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 124700,
+      "volume_ratio": 1.0921,
       "returns_pct": {
-        "1": 0.202,
-        "5": 3.068,
-        "20": 5.034
+        "1": 0.807,
+        "5": 4.443,
+        "20": 5.547
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 1.486,
+        "5": 1.657,
+        "20": 2.112
+      }
+    },
+    "6958": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6958.T",
+      "retrieved_at": "2026-12-23T23:09:39.022870+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 722.0,
+      "previous_close": 730.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 193900,
+      "volume_ratio": 0.3766,
+      "returns_pct": {
+        "1": -1.096,
+        "5": 0.697,
+        "20": 11.765
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.417,
+        "5": -2.089,
+        "20": 8.33
       }
     },
     "6965": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6965.T",
+      "retrieved_at": "2026-12-23T23:09:39.100780+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 2264.5,
-      "volume": 1907600,
-      "volume_ratio": 0.9133784372590986,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2215.0,
+      "previous_close": 2264.5,
+      "previous_price_date": "2026-12-22",
+      "volume": 1037000,
+      "volume_ratio": 0.506,
       "returns_pct": {
-        "1": -0.352,
-        "5": 7.119,
-        "20": 14.687
+        "1": -2.186,
+        "5": 1.466,
+        "20": 21.47
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "intelligence_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -1.507,
+        "5": -1.32,
+        "20": 18.035
       }
     },
     "6976": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "6976.T",
+      "retrieved_at": "2026-12-23T23:09:39.148160+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 7653.0,
-      "volume": 11931500,
-      "volume_ratio": 0.5852228472098239,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 7499.0,
+      "previous_close": 7653.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 12461900,
+      "volume_ratio": 0.6268,
       "returns_pct": {
-        "1": -2.198,
-        "5": 6.203,
-        "20": 11.333
+        "1": -2.012,
+        "5": 2.278,
+        "20": 27.664
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -1.333,
+        "5": -0.508,
+        "20": 24.229
+      }
+    },
+    "7552": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "7552.T",
+      "retrieved_at": "2026-12-23T23:09:39.155775+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 7010.0,
+      "previous_close": 7070.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 240800,
+      "volume_ratio": 0.6256,
+      "returns_pct": {
+        "1": -0.849,
+        "5": 4.16,
+        "20": 3.545
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.17,
+        "5": 1.374,
+        "20": 0.11
       }
     },
     "7564": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "7564.T",
+      "retrieved_at": "2026-12-23T23:09:39.231177+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 4970.0,
-      "volume": 267200,
-      "volume_ratio": 0.7320949093100991,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 4950.0,
+      "previous_close": 4970.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 356300,
+      "volume_ratio": 0.9901,
       "returns_pct": {
-        "1": -0.201,
-        "5": -0.996,
-        "20": -1.972
+        "1": -0.402,
+        "5": 0.101,
+        "20": -3.883
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.277,
+        "5": -2.685,
+        "20": -7.318
+      }
+    },
+    "7832": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "7832.T",
+      "retrieved_at": "2026-12-23T23:09:39.275356+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 7233.0,
+      "previous_close": 7338.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 1762500,
+      "volume_ratio": 0.6824,
+      "returns_pct": {
+        "1": -1.431,
+        "5": 4.312,
+        "20": -2.389
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.752,
+        "5": 1.526,
+        "20": -5.824
+      }
+    },
+    "7906": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "7906.T",
+      "retrieved_at": "2026-12-23T23:09:39.296336+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2164.0,
+      "previous_close": 2240.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 493200,
+      "volume_ratio": 1.088,
+      "returns_pct": {
+        "1": -3.393,
+        "5": 2.754,
+        "20": -5.088
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -2.714,
+        "5": -0.032,
+        "20": -8.523
+      }
+    },
+    "7974": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "7974.T",
+      "retrieved_at": "2026-12-23T23:09:39.362484+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 9222.0,
+      "previous_close": 9181.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 7012900,
+      "volume_ratio": 0.6559,
+      "returns_pct": {
+        "1": 0.447,
+        "5": 10.735,
+        "20": 2.661
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 1.126,
+        "5": 7.949,
+        "20": -0.774
+      }
+    },
+    "8136": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "8136.T",
+      "retrieved_at": "2026-12-23T23:09:39.402394+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 964.7000122070312,
+      "previous_close": 979.2000122070312,
+      "previous_price_date": "2026-12-22",
+      "volume": 7409000,
+      "volume_ratio": 0.6789,
+      "returns_pct": {
+        "1": -1.481,
+        "5": 1.483,
+        "20": -6.972
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.802,
+        "5": -1.303,
+        "20": -10.407
       }
     },
     "8377": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "8377.T",
+      "retrieved_at": "2026-12-23T23:09:39.422168+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 665.4000244140625,
-      "volume": 2253700,
-      "volume_ratio": 0.68160510031877,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 657.0,
+      "previous_close": 665.4000244140625,
+      "previous_price_date": "2026-12-22",
+      "volume": 2454100,
+      "volume_ratio": 0.7547,
       "returns_pct": {
-        "1": -0.716,
-        "5": 3.163,
-        "20": -4.807
+        "1": -1.262,
+        "5": 2.336,
+        "20": -2.566
+      },
+      "split_dates": [
+        "2026-09-29"
+      ],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.583,
+        "5": -0.45,
+        "20": -6.001
+      }
+    },
+    "8473": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "8473.T",
+      "retrieved_at": "2026-12-23T23:09:39.489630+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2672.0,
+      "previous_close": 2670.5,
+      "previous_price_date": "2026-12-22",
+      "volume": 2542400,
+      "volume_ratio": 0.6316,
+      "returns_pct": {
+        "1": 0.056,
+        "5": 5.885,
+        "20": 0.169
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.735,
+        "5": 3.099,
+        "20": -3.266
       }
     },
     "8622": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "8622.T",
+      "retrieved_at": "2026-12-23T23:09:39.536709+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 725.0,
-      "volume": 114700,
-      "volume_ratio": 0.626023359895208,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 728.0,
+      "previous_close": 725.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 130600,
+      "volume_ratio": 0.7728,
       "returns_pct": {
-        "1": 0.555,
-        "5": 2.837,
-        "20": 2.401
+        "1": 0.414,
+        "5": 2.68,
+        "20": 4.0
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 1.093,
+        "5": -0.106,
+        "20": 0.565
       }
     },
     "8737": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "8737.T",
+      "retrieved_at": "2026-12-23T23:09:39.554823+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 554.0,
-      "volume": 104800,
-      "volume_ratio": 1.5873977582550742,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 562.0,
+      "previous_close": 554.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 61900,
+      "volume_ratio": 0.9298,
       "returns_pct": {
-        "1": 2.026,
-        "5": 2.214,
-        "20": 7.573
+        "1": 1.444,
+        "5": 5.047,
+        "20": 9.126
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 2.123,
+        "5": 2.261,
+        "20": 5.691
       }
     },
     "8766": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "8766.T",
+      "retrieved_at": "2026-12-23T23:09:39.638902+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 580.0,
-      "volume": 54455500,
-      "volume_ratio": 0.5992250585244553,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 579.4000244140625,
+      "previous_close": 580.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 50710700,
+      "volume_ratio": 0.5685,
       "returns_pct": {
-        "1": 1.523,
-        "5": 6.696,
-        "20": -0.872
+        "1": -0.103,
+        "5": 6.861,
+        "20": -3.046
+      },
+      "split_dates": [
+        "2026-09-29"
+      ],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": 0.576,
+        "5": 4.075,
+        "20": -6.481
       }
     },
     "9433": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "9433.T",
+      "retrieved_at": "2026-12-23T23:09:39.662334+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 2898.0,
-      "volume": 5577700,
-      "volume_ratio": 0.5141471823163678,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 2868.0,
+      "previous_close": 2898.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 5207000,
+      "volume_ratio": 0.4995,
       "returns_pct": {
-        "1": 0.0,
-        "5": 1.435,
-        "20": 4.357
+        "1": -1.035,
+        "5": 1.991,
+        "20": 1.81
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "intelligence_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.356,
+        "5": -0.795,
+        "20": -1.625
       }
     },
     "9553": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "9553.T",
+      "retrieved_at": "2026-12-23T23:09:39.666786+09:00",
+      "price_date": "2026-12-23",
       "status": "dated_quote",
-      "price_date": "2026-12-22",
-      "close": 561.0,
-      "volume": 68500,
-      "volume_ratio": 0.7633587786259542,
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 553.0,
+      "previous_close": 561.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 128400,
+      "volume_ratio": 1.4379,
       "returns_pct": {
-        "1": 0.0,
-        "5": 6.049,
-        "20": 10.433
+        "1": -1.426,
+        "5": 7.171,
+        "20": 7.797
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist",
+        "watchlist_master"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.747,
+        "5": 4.385,
+        "20": 4.362
+      }
+    },
+    "9697": {
+      "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
+      "ticker": "9697.T",
+      "retrieved_at": "2026-12-23T23:09:39.784898+09:00",
+      "price_date": "2026-12-23",
+      "status": "dated_quote",
+      "market_time": "2026-12-23T15:30:00+09:00",
+      "session_end": "2026-12-23T15:30:00+09:00",
+      "last_trade_before_close": false,
+      "close_verification": "provider_last_trade_at_or_after_close",
+      "close": 4630.0,
+      "previous_close": 4690.0,
+      "previous_price_date": "2026-12-22",
+      "volume": 1267400,
+      "volume_ratio": 0.6149,
+      "returns_pct": {
+        "1": -1.279,
+        "5": 6.022,
+        "20": 3.603
+      },
+      "split_dates": [],
+      "split_blocked_periods": [],
+      "history_count": 62,
+      "attempts": 1,
+      "universe_sources": [
+        "independent_watchlist"
+      ],
+      "relative_to_topix_etf_proxy_pct_points": {
+        "1": -0.6,
+        "5": 3.236,
+        "20": 0.168
       }
     }
   }
