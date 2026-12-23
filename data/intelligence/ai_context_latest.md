@@ -6,12 +6,12 @@ Generated quality score: **0.842** / actionable=True
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-23T02:25:36+00:00",
-  "generated_at_utc": "2026-12-23T02:25:36+00:00",
+  "generated_at": "2026-12-23T14:55:54+00:00",
+  "generated_at_utc": "2026-12-23T14:55:54+00:00",
   "date_jst": "2026-12-23",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 50.81,
+  "regime_score": 48.3,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -23,20 +23,22 @@ Generated quality score: **0.842** / actionable=True
   },
   "overheated_flag": false,
   "stress_flag": false,
-  "thin_liquidity_flag": false,
+  "thin_liquidity_flag": true,
   "treasury_volatility_shock_flag": false,
   "sq_execution_caution_flag": false,
-  "regime_flags": [],
+  "regime_flags": [
+    "THIN_LIQUIDITY"
+  ],
   "components": {
-    "trend": 37.0709037448585,
-    "stress": 76.32249971389771,
-    "participation": 42.10755308040376,
-    "liquidity": 38.45559670066722,
+    "trend": 36.141019175574876,
+    "stress": 76.58500000000001,
+    "participation": 42.478825849866574,
+    "liquidity": 22.683241614222034,
     "positioning": 64.15222772573635
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 17.350000381469727,
+    "vix": 17.0,
     "hy_oas": 3.57,
     "ig_oas": 0.96,
     "treasury_volatility_proxy": 82.454,
@@ -45,11 +47,11 @@ Generated quality score: **0.842** / actionable=True
     "treasury_volatility_as_of_date": "2026-12-22",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
-    "breadth_n": 9501,
+    "breadth_n": 9500,
     "breadth_status": "ok",
-    "breadth_source_as_of_utc": "2026-12-22T15:01:36.316342+00:00",
-    "nfci": -0.433,
-    "volume_ratio20_mean": 0.6356149175166805,
+    "breadth_source_as_of_utc": "2026-12-23T14:55:53.421994+00:00",
+    "nfci": -0.438,
+    "volume_ratio20_mean": 0.24043104035555085,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -69,8 +71,8 @@ Generated quality score: **0.842** / actionable=True
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-22",
-    "jpx_official_turnover_million_jpy": 7660526.0,
+    "jpx_official_turnover_date": "2026-12-23",
+    "jpx_official_turnover_million_jpy": 6799545.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -92,7 +94,7 @@ Generated quality score: **0.842** / actionable=True
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60452.671875,
+        "spot": 60196.62890625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -135,8 +137,8 @@ Generated quality score: **0.842** / actionable=True
   "regime_label": "neutral",
   "absolute_defense_cash_jpy": 500000,
   "cash_target_range": [
-    0.08,
-    0.12
+    0.15,
+    0.18
   ],
   "max_single_stock_weight": 0.05,
   "lifestyle_bucket_max_weight": 0.05,
@@ -148,7 +150,7 @@ Generated quality score: **0.842** / actionable=True
 
 ## Integration health
 {
-  "generated_at": "2026-12-23T02:26:49+00:00",
+  "generated_at": "2026-12-23T14:56:56+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -159,25 +161,25 @@ Generated quality score: **0.842** / actionable=True
     "v1_3_screening": {
       "status": "ok",
       "path": "data/screening_latest.csv",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_screening_full": {
       "status": "ok",
       "path": "data/screening_full.csv.gz",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_quality": {
       "status": "ok",
       "path": "data/quality_report.json",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_daily_report": {
       "status": "ok",
       "path": "data/daily_report.md",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "fundamentals": {
@@ -192,16 +194,16 @@ Generated quality score: **0.842** / actionable=True
 
 ## Source health
 - TDnet: ok / records=0 / tier=primary
-- EDINET: ok / records=13 / tier=primary
+- EDINET: ok / records=16 / tier=primary
 - SEC: partial / records=34 / tier=primary / RCBC:CIK missing
 - CompanyIR: ok / records=0 / tier=primary
-- NewsRSS: ok / records=58 / tier=secondary
+- NewsRSS: ok / records=59 / tier=secondary
 - yfinance: ok / records=40 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-12-22T15:01:36.316342+00:00
+- Data retrieved (UTC): 2026-12-23T14:55:53.421994+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -230,33 +232,33 @@ Generated quality score: **0.842** / actionable=True
 | JP | Financials | 6 |
 | JP | Other | 14 |
 | US | Financials | 4 |
-| US | Other | 10 |
-| US | Shipping | 6 |
+| US | Other | 9 |
+| US | Shipping | 7 |
 
 ## Research candidates
 
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
 | JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.7 | 100.0 | unchanged |
-| JP | 2 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 74.5 | 99.9 | unchanged |
-| JP | 3 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.4 | 99.9 | unchanged |
-| JP | 4 | 6196.T | Strike Group Co.,Ltd. | Other | 74.1 | 99.8 | unchanged |
-| JP | 5 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 73.9 | 99.8 | unchanged |
-| JP | 6 | 6750.T | ELECOM CO.,LTD. | Other | 73.7 | 99.7 | unchanged |
+| JP | 2 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.4 | 99.9 | unchanged |
+| JP | 3 | 6750.T | ELECOM CO.,LTD. | Other | 74.2 | 99.9 | unchanged |
+| JP | 4 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 74.1 | 99.8 | unchanged |
+| JP | 5 | 6196.T | Strike Group Co.,Ltd. | Other | 74.0 | 99.8 | unchanged |
+| JP | 6 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 73.7 | 99.7 | unchanged |
 | JP | 7 | 8622.T | Mito Securities Co.,Ltd. | Financials | 73.2 | 99.7 | unchanged |
-| JP | 9 | 3252.T | JINUSHI Co.,Ltd. | Other | 72.7 | 99.6 | unchanged |
-| JP | 10 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 72.5 | 99.5 | unchanged |
-| JP | 11 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 71.0 | 99.5 | unchanged |
-| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.1 | 100.0 | unchanged |
-| US | 2 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.3 | 100.0 | unchanged |
-| US | 3 | DHT | DHT Holdings, Inc. | Shipping | 82.3 | 99.9 | unchanged |
-| US | 4 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 82.0 | 99.9 | unchanged |
+| JP | 9 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 72.9 | 99.6 | unchanged |
+| JP | 10 | 3252.T | JINUSHI Co.,Ltd. | Other | 72.5 | 99.5 | unchanged |
+| JP | 11 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 71.3 | 99.5 | unchanged |
+| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.0 | 100.0 | unchanged |
+| US | 2 | DHT | DHT Holdings, Inc. | Shipping | 82.9 | 100.0 | unchanged |
+| US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.4 | 99.9 | unchanged |
+| US | 5 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 82.0 | 99.9 | unchanged |
 | US | 7 | TRMD | TORM plc - Class A Common Stock | Other | 81.0 | 99.8 | unchanged |
-| US | 8 | NHI | National Health Investors, Inc. Common Stock | Other | 80.4 | 99.8 | unchanged |
-| US | 10 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.2 | 99.7 | unchanged |
-| US | 11 | RCBC | River City Bank - Common stock | Financials | 79.0 | 99.7 | unchanged |
-| US | 12 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.9 | 99.7 | unchanged |
-| US | 14 | FRO | Frontline Plc Ordinary Shares | Other | 78.3 | 99.6 | unchanged |
+| US | 9 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.8 | 99.8 | unchanged |
+| US | 10 | NHI | National Health Investors, Inc. Common Stock | Other | 80.2 | 99.7 | unchanged |
+| US | 11 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 79.0 | 99.7 | unchanged |
+| US | 12 | RCBC | River City Bank - Common stock | Financials | 79.0 | 99.7 | unchanged |
+| US | 13 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.9 | 99.6 | unchanged |
 
 ## Required manual checks before an order
 
