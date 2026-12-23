@@ -1,0 +1,256 @@
+"""Independent dated price snapshot for public research codes only.
+
+Secondary Yahoo daily bars; no brokerage, account, order, or private PF inputs.
+No financial advice, trading signals, or IR completeness assertion.
+"""
+import argparse
+import csv
+import datetime as dt
+import json
+import math
+import pathlib
+import re
+import time
+from concurrent.futures import ThreadPoolExecutor
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote
+from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+
+JST = ZoneInfo("Asia/Tokyo")
+FILES = ("independent_watchlist", "watchlist_master", "intelligence_watchlist")
+BENCHMARKS = {"nikkei225": "^N225", "topix_etf_proxy": "1306.T"}
+SOURCE = "Yahoo Finance daily chart (secondary; not exchange-certified)"
+CLOSE_TIME = dt.time(15, 30)
+COLLECT_FROM = dt.time(15, 50)
+CODE = re.compile(r"^[0-9][0-9A-Z]{3}$")
+
+
+def number(x, positive=False):
+    return (isinstance(x, (int, float)) and not isinstance(x, bool)
+            and math.isfinite(x) and (x > 0 if positive else x >= 0))
+
+
+def load_codes(root):
+    sources = {}
+    for fname in FILES:
+        path = root / "config" / (fname + ".csv")
+        with path.open(encoding="utf-8-sig", newline="") as f:
+            reader = csv.DictReader(f)
+            if not {"market", "code"}.issubset(reader.fieldnames or []):
+                raise ValueError(f"Invalid headers: {fname}")
+            for row in reader:
+                if row["market"].strip().upper() != "JP":
+                    continue
+                code = row["code"].strip().upper()
+                if not CODE.fullmatch(code):
+                    raise ValueError(f"Invalid JP code in {fname}: {code}")
+                if row.get("ticker", "").strip() not in ("", code + ".T"):
+                    raise ValueError(f"Ticker/code mismatch in {fname}: {code}")
+                sources.setdefault(code, []).append(fname)
+    if not sources:
+        raise ValueError("Empty public watchlist")
+    return {c: sorted(set(s)) for c, s in sorted(sources.items())}
+
+
+def as_jst(ts):
+    return dt.datetime.fromtimestamp(ts, JST)
+
+
+def summarize(result, ticker, day, received):
+    meta = result["meta"]
+    if (meta.get("symbol") != ticker or meta.get("currency") != "JPY"
+            or meta.get("exchangeTimezoneName") != "Asia/Tokyo"):
+        raise ValueError("symbol/currency/timezone mismatch")
+    # Daily timestamps normally point at the session start, not the closing tick.
+    q = result["indicators"]["quote"][0]
+    bars = {}
+    history = list(zip(result["timestamp"], q["close"], q["volume"], strict=True))
+    for ts, price, vol in history:
+        d = as_jst(ts).date()
+        if d > day:
+            raise ValueError("future bar")
+        if number(price, positive=True):
+            if d in bars:
+                raise ValueError("duplicate daily bar")
+            bars[d] = (price, vol if number(vol) else None)
+    dates = sorted(bars)
+    latest = dates[-1] if dates else None
+    base = {"source": SOURCE, "ticker": ticker, "retrieved_at": received.isoformat(),
+            "price_date": latest.isoformat() if latest else None}
+    if latest != day:
+        return dict(base, status="missing_or_stale")
+    # The current daily bar alone does not establish that the session ended.
+    market_ts = meta.get("regularMarketTime")
+    if not number(market_ts, positive=True):
+        return dict(base, status="close_time_unverified")
+    market_time = as_jst(market_ts)
+    session_end_raw = (meta.get("currentTradingPeriod") or {}).get("regular", {}).get("end")
+    session_end = as_jst(session_end_raw) if number(session_end_raw, positive=True) else None
+    session_ended = (session_end is not None and session_end.date() == day
+                     and session_end.time() >= CLOSE_TIME and session_end <= received)
+    # Illiquid securities may have no closing-auction trade. Accept an explicitly
+    # ended same-day regular session, but mark the early last trade for review.
+    early_last_trade = market_time.time() < CLOSE_TIME
+    if (market_time.date() != day or (early_last_trade and not session_ended)
+            or market_time > received or received.date() != day
+            or received.time() < COLLECT_FROM):
+        return dict(base, status="close_time_unverified",
+                    market_time=market_time.isoformat())
+    prices = [bars[d][0] for d in dates]
+    vols = [bars[d][1] for d in dates]
+    if (not number(meta.get("regularMarketPrice"), positive=True)
+            or not math.isclose(meta["regularMarketPrice"], prices[-1], rel_tol=1e-5)):
+        return dict(base, status="close_price_mismatch",
+                    market_time=market_time.isoformat())
+    split_dates = sorted({as_jst(e["date"]).date() for e in
+                          (result.get("events", {}).get("splits") or {}).values()})
+    returns = {}
+    blocked = []
+    for n in (1, 5, 20):
+        if len(prices) <= n:
+            continue
+        if any(dates[-1-n] < s <= day for s in split_dates):
+            blocked.append(n)
+        else:
+            returns[str(n)] = round(100 * (prices[-1] / prices[-1-n] - 1), 3)
+    prior_vol = vols[-21:-1] if len(vols) >= 21 else []
+    volume_ratio = (round(vols[-1] / (sum(prior_vol) / 20), 4)
+                    if vols[-1] is not None and len(prior_vol) == 20
+                    and all(v is not None for v in prior_vol) and sum(prior_vol) > 0
+                    and not any(dates[-21] < s <= day for s in split_dates)
+                    else None)
+    return dict(base, status="dated_quote", market_time=market_time.isoformat(),
+                session_end=session_end.isoformat() if session_end else None,
+                last_trade_before_close=early_last_trade,
+                close_verification=("provider_session_ended_early_last_trade" if early_last_trade
+                                    else "provider_last_trade_at_or_after_close"),
+                close=prices[-1], previous_close=prices[-2] if len(prices) > 1 else None,
+                previous_price_date=dates[-2].isoformat() if len(prices) > 1 else None,
+                volume=vols[-1], volume_ratio=volume_ratio, returns_pct=returns,
+                split_dates=[d.isoformat() for d in split_dates], split_blocked_periods=blocked,
+                history_count=len(prices))
+
+
+def fetch(ticker, day):
+    # One provider, bounded retry. Do not evade denial or rate limiting.
+    url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
+           + quote(ticker, safe="") + "?interval=1d&range=3mo&events=div%2Csplits")
+    for attempt in range(2):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}),
+                         timeout=12) as f:
+                payload = json.load(f)
+            result = payload["chart"]["result"][0]
+            row = summarize(result, ticker, day, dt.datetime.now(JST))
+            row["attempts"] = attempt + 1
+            return row
+        except HTTPError as exc:
+            error = f"HTTP {exc.code}"
+            if exc.code < 500:
+                break
+        except (URLError, TimeoutError) as exc:
+            error = type(exc).__name__
+        except (ValueError, KeyError, IndexError, TypeError, OverflowError) as exc:
+            error = f"invalid_response:{type(exc).__name__}"
+            break
+        if attempt == 0:
+            time.sleep(2)
+    return {"status": "unavailable", "source": SOURCE, "ticker": ticker,
+            "price_date": None, "retrieved_at": dt.datetime.now(JST).isoformat(),
+            "attempts": attempt + 1, "error": error}
+
+
+def valid_current(row, day):
+    return (row.get("status") == "dated_quote" and row.get("price_date") == str(day)
+            and number(row.get("close"), positive=True)
+            and bool(row.get("market_time")) and bool(row.get("retrieved_at")))
+
+
+def retain_same_day(rows, previous, day):
+    # Never mix old-day or an old schema's unverified records.
+    if previous.get("schema_version") != 2 or previous.get("expected_date") != str(day):
+        return rows
+    for code, row in rows.items():
+        old = previous.get("quotes", {}).get(code, {})
+        if not valid_current(row, day) and valid_current(old, day):
+            rows[code] = dict(old, retained_from=previous.get("generated_at"),
+                              latest_attempt={k: row.get(k) for k in
+                                              ("status", "error", "retrieved_at", "attempts")})
+    return rows
+
+
+def snapshot(codes, rows, benchmarks, day, started, previous=None):
+    rows = retain_same_day(rows, previous or {}, day)
+    for code, row in rows.items():
+        row["universe_sources"] = codes[code]
+        ref = benchmarks.get("topix_etf_proxy", {})
+        if valid_current(row, day) and valid_current(ref, day):
+            row["relative_to_topix_etf_proxy_pct_points"] = {
+                k: round(v - ref["returns_pct"][k], 3)
+                for k, v in row["returns_pct"].items() if k in ref.get("returns_pct", {})}
+    good = [r for r in rows.values() if valid_current(r, day)]
+    n = len(rows)
+    count = len(good)
+    missing = [c for c, r in rows.items() if not valid_current(r, day)]
+    status = "complete" if count == n else ("partial" if count else "no_current_quotes")
+    return {"schema_version": 2, "source": SOURCE, "expected_date": str(day),
+            "started_at": started.isoformat(), "generated_at": dt.datetime.now(JST).isoformat(),
+            "status": status, "total": n, "attempted_count": n, "dated_count": count,
+            "volume_count": sum(number(r.get("volume")) for r in good),
+            "volume_ratio_count": sum(number(r.get("volume_ratio")) for r in good),
+            "return_counts": {str(i): sum(str(i) in r.get("returns_pct", {}) for r in good)
+                              for i in (1, 5, 20)},
+            "missing_codes": missing, "retained_count": sum("retained_from" in r for r in good),
+            "early_last_trade_codes": [c for c,r in rows.items() if r.get("last_trade_before_close")],
+            "benchmarks": benchmarks,
+            "coverage_scope": "public research universe only; not private PF",
+            "credit_status": "not_collected", "ir_status": "not_collected",
+            "quotes": rows}
+
+
+def read_previous(path):
+    if path.exists():
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            pass
+    return {}
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--root", type=pathlib.Path, default=pathlib.Path("."))
+    p.add_argument("--output", type=pathlib.Path, default=pathlib.Path("data/watch_close.json"))
+    p.add_argument("--workers", type=int, choices=(1, 2, 3, 4), default=3)
+    p.add_argument("--check-universe", action="store_true")
+    args = p.parse_args()
+    codes = load_codes(args.root)
+    print(f"Public research universe: {len(codes)}", flush=True)
+    if args.check_universe:
+        return
+    started = dt.datetime.now(JST)
+    day = started.date()
+    if day.weekday() >= 5 or started.time() < COLLECT_FROM:
+        raise SystemExit("Outside close collection window")
+    work = [(c, c + ".T") for c in codes] + list(BENCHMARKS.items())
+    with ThreadPoolExecutor(args.workers) as pool:
+        results = dict(zip((k for k, _ in work),
+                           pool.map(lambda x: fetch(x[1], day), work), strict=True))
+    if dt.datetime.now(JST).date() != day:
+        raise SystemExit("Date changed during collection; no mixed-day release")
+    rows = {c: results[c] for c in codes}
+    benchmarks = {k: results[k] for k in BENCHMARKS}
+    output = snapshot(codes, rows, benchmarks, day, started, read_previous(args.output))
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    temporary = args.output.with_suffix(".tmp")
+    temporary.write_text(json.dumps(output, ensure_ascii=False, indent=2,
+                                    allow_nan=False) + "\n", encoding="utf-8")
+    temporary.replace(args.output)
+    print(f"{day} dated {output['dated_count']}/{output['total']}; "
+          f"volume {output['volume_count']}/{output['total']}; {output['status']}",
+          flush=True)
+
+
+if __name__ == "__main__":
+    main()

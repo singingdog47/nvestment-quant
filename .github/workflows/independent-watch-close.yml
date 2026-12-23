@@ -2,102 +2,70 @@ name: Independent public watch close
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/independent-watch-close.yml']
+    paths:
+      - '.github/workflows/independent-watch-close.yml'
+      - 'src/independent_watch_close.py'
+      - 'tests/test_independent_watch_close.py'
+      - 'config/independent_watchlist.csv'
+      - 'config/watchlist_master.csv'
+      - 'config/intelligence_watchlist.csv'
+  pull_request:
+    paths:
+      - '.github/workflows/independent-watch-close.yml'
+      - 'src/independent_watch_close.py'
+      - 'tests/test_independent_watch_close.py'
+      - 'config/independent_watchlist.csv'
+      - 'config/watchlist_master.csv'
+      - 'config/intelligence_watchlist.csv'
   schedule:
-    - cron: '5 7 * * 1-5'
-    - cron: '55 7 * * 1-5'
+    - cron: '3 7 * * 1-5'
+    - cron: '48 7 * * 1-5'
+    - cron: '12 8 * * 1-5'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: independent-public-watch
+  group: independent-public-watch-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: false
 jobs:
-  watch:
+  test:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test data quality and public universe
+        run: |
+          python3 -m unittest discover -s tests -p test_independent_watch_close.py -v
+          python3 src/independent_watch_close.py --check-universe
+  collect:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Collect dated bars independently of ranking
+      - name: Check Japan collection window
+        id: window
         run: |
           python3 - <<'PY'
-          """Independent close snapshot for public watchlists. No portfolio inputs."""
-          import csv, json, datetime as dt, pathlib, time
-          from concurrent.futures import ThreadPoolExecutor
-          from urllib.request import Request, urlopen
+          from datetime import datetime, time
           from zoneinfo import ZoneInfo
-          
-          JST = ZoneInfo("Asia/Tokyo")
-          
-          def summarize(result, day):
-              bars = {}
-              q = result["indicators"]["quote"][0]
-              for ts, price, vol in zip(result["timestamp"], q["close"], q["volume"], strict=True):
-                  date = dt.datetime.fromtimestamp(ts, JST).date()
-                  if price and vol is not None and date <= day:
-                      bars[date] = (price, vol)
-              dates = sorted(bars)
-              last = dates[-1] if dates else None
-              if last != day:
-                  return {"status":"missing_or_stale","price_date":str(last) if last else None}
-              prices = [bars[d][0] for d in dates]
-              vols = [bars[d][1] for d in dates]
-              avg = sum(vols[-21:-1])/20 if len(vols)>=21 else 0
-              return {"status":"dated_quote","price_date":str(day),"close":prices[-1],
-                      "volume":vols[-1],"volume_ratio":vols[-1]/avg if avg else None,
-                      "returns_pct":{str(n):round(100*(prices[-1]/prices[-1-n]-1),3)
-                                     for n in (1,5,20) if len(prices)>n}}
-          
-          def fetch(code):
-              url = "https://query1.finance.yahoo.com/v8/finance/chart/"+code+".T?interval=1d&range=3mo"
-              for attempt in range(2):
-                  try:
-                      with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=10) as f:
-                          data = json.load(f)["chart"]["result"][0]
-                      if data["meta"]["symbol"] != code+".T":
-                          raise ValueError("symbol mismatch")
-                      return summarize(data, day)
-                  except Exception as exc:
-                      error = type(exc).__name__
-                      if not attempt:
-                          time.sleep(2)
-              return {"status":"unavailable","error":error}
-          
-          if __name__ == "__main__":
-              now = dt.datetime.now(JST)
-              day = now.date()
-              if now.hour < 16 or day.weekday()>=5:
-                  raise SystemExit(0 if __import__("os").get("GITHUB_EVENT_NAME")=="push" else "Outside close window")
-              codes = set()
-              for name in ("watchlist_master","intelligence_watchlist"):
-                  with open("config/"+name+".csv",encoding="utf-8-sig") as f:
-                      codes.update(r["code"] for r in csv.DictReader(f) if r["market"]=="JP" and r["code"].isalnum())
-              if not codes:
-                  raise SystemExit("Empty watchlist")
-              codes = sorted(codes)
-              with ThreadPoolExecutor(3) as pool:
-                  rows = dict(zip(codes,pool.map(fetch,codes)))
-              count = sum(r["status"]=="dated_quote" for r in rows.values())
-              path = pathlib.Path("data/watch_close.json")
-              if path.exists():
-                  previous = json.loads(path.read_text())
-                  if previous.get("expected_date")==str(day):
-                      for code, row in rows.items():
-                          old = previous["quotes"].get(code, {})
-                          if row["status"]!="dated_quote" and old.get("price_date")==str(day) and old.get("status")=="dated_quote":
-                              rows[code] = dict(old, retained_from=previous["generated_at"], source=old.get("source",previous["source"]))
-                  elif not count:
-                      raise SystemExit("No current quotes; preserving previous dated snapshot")
-              count = sum(r["status"]=="dated_quote" for r in rows.values())
-              output = dict(source="Yahoo Finance daily chart, secondary, verify corporate actions and finality",
-                            generated_at=dt.datetime.now(JST).isoformat(), expected_date=str(day),
-                            dated_count=count,total=len(rows),quotes=rows)
-              pathlib.Path("data/watch_close.json").write_text(json.dumps(output,indent=2)+"\n")
-              print(f"Dated bars {count}/{len(rows)}")
+          import os
+          now = datetime.now(ZoneInfo("Asia/Tokyo"))
+          enabled = now.weekday() < 5 and now.time() >= time(15, 50)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              print("enabled=" + str(enabled).lower(), file=f)
+          print("JST:", now, "collection enabled:", enabled)
           PY
-      - name: Publish only public watchlist observations
+      - name: Collect all public research codes
+        if: steps.window.outputs.enabled == 'true'
+        run: python3 src/independent_watch_close.py
+      - name: Publish current attempt (including missing coverage)
+        if: steps.window.outputs.enabled == 'true' && github.event_name != 'pull_request'
         run: |
           git config user.name github-actions
           git config user.email github-actions[bot]@users.noreply.github.com
@@ -106,13 +74,31 @@ jobs:
           git commit -m "data: independent public watch close"
           for attempt in 1 2 3; do
             git pull --rebase origin main
-            git push origin HEAD:main && break
-            if [ "$attempt" = 3 ]; then exit 1; fi
+            git push origin HEAD:main && exit 0
             sleep 5
           done
+          exit 1
+      - name: Audit actual coverage (not just successful execution)
+        if: steps.window.outputs.enabled == 'true'
+        run: |
           python3 - <<'PY'
-          import json
-          data=json.load(open("data/watch_close.json"))
-          if data["dated_count"] != data["total"]:
-              raise SystemExit("Incomplete daily bars; inspect missing symbols")
+          import json, os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          data = json.load(open("data/watch_close.json"))
+          print("date:", data["expected_date"], "status:", data["status"])
+          print("prices:", data["dated_count"], "/", data["total"])
+          print("volume:", data["volume_count"], "/", data["total"])
+          print("20-day ratios:", data["volume_ratio_count"], "/", data["total"])
+          print("missing:", data["missing_codes"], "retained:", data["retained_count"])
+          print("credit:", data["credit_status"], "IR:", data["ir_status"])
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              print("Independent watch coverage (public data only)", file=f)
+              for k in ("expected_date","status","dated_count","volume_count","total",
+                        "volume_ratio_count","return_counts","missing_codes","credit_status","ir_status"):
+                  print(f"- {k}: {data[k]}", file=f)
+          if (data["expected_date"] != str(datetime.now(ZoneInfo("Asia/Tokyo")).date())
+                  or data["status"] != "complete" or data["dated_count"] != data["total"]
+                  or data["attempted_count"] != data["total"]):
+              raise SystemExit("Current price coverage incomplete; partial results published on main")
           PY
