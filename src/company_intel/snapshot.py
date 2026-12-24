@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 import pandas as pd
 
-from .common import now_iso, SourceHealth
+from .common import now_iso, SourceHealth, normalize_code
 
 # Dedicated fundamentals are "primary/structured fundamentals".
 FUNDAMENTAL_FILES = [
@@ -39,12 +39,7 @@ def _code_column(df):
 
 def _normalize_code(df, code_col):
     tmp = df.copy()
-    tmp["_code"] = (
-        tmp[code_col]
-        .astype(str)
-        .str.extract(r"(\d{4})", expand=False)
-        .fillna(tmp[code_col].astype(str))
-    )
+    tmp["_code"] = tmp[code_col].astype(str).str.replace(r"\.T$", "", regex=True).map(normalize_code)
     return tmp
 
 
@@ -140,7 +135,13 @@ def _yf_fallback(df, max_targets=40):
     # is available, so inspect every monitored target (within the configured
     # cap).  Keep the supply fields separate from the fundamental status gate:
     # a float-share observation must never inflate fundamental coverage.
-    wanted = df.head(max_targets)
+    # All explicit public watchlist rows; limit only additional screening rows.
+    if "source" in df.columns:
+        required=df[df["source"].isin(["watchlist","portfolio"])]
+        optional=df[~df.index.isin(required.index)].head(max(0,max_targets-len(required)))
+        wanted=pd.concat([required,optional])
+    else:
+        wanted=df.head(max_targets)
 
     for idx, r in wanted.iterrows():
         ticker = str(r.get("ticker", "")).strip()
@@ -181,7 +182,7 @@ def _yf_fallback(df, max_targets=40):
             for k, v in fields.items():
                 df.loc[idx, k] = v
 
-            if any(v is not None for v in fundamental_fields.values()):
+            if any(v is not None for k,v in fundamental_fields.items() if k != "yf_price"):
                 df.loc[idx, "secondary_snapshot_status"] = "ok"
                 df.loc[idx, "secondary_snapshot_source"] = "yfinance"
             if any(v is not None for v in supply_fields.values()):
