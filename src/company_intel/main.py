@@ -3,7 +3,7 @@ import json, os
 from datetime import date, timedelta
 from pathlib import Path
 import pandas as pd, yaml
-from .common import ensure_dir, save_json, load_json
+from .common import ensure_dir, save_json, load_json, SourceHealth, now_iso
 from .targets import build_targets
 from .tdnet import fetch_tdnet
 from .edinet import fetch_edinet
@@ -29,6 +29,9 @@ def main():
     events=[]; health=[]
     if s["tdnet"].get("enabled"):
         e,h=fetch_tdnet(targets,s["tdnet"].get("lookback_days",7),s["tdnet"].get("pdf_extract",True),s["tdnet"].get("max_pdf_pages",5)); events+=e; health.append(h)
+    else:
+        health.append(SourceHealth("TDnet","not_implemented",now_iso(),0,
+            "Authorised TDnet feed not configured; disclosure coverage unverified","primary"))
     if s["edinet"].get("enabled"):
         e,h=fetch_edinet(targets,s["edinet"].get("lookback_days",7)); events+=e; health.append(h)
     if s["sec"].get("enabled"):
