@@ -1,0 +1,104 @@
+import csv
+import datetime as dt
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from unittest.mock import patch
+
+from src.shared_analysis_data import build, completed_session, PATHS
+from src.company_intel.targets import build_targets
+
+JST=ZoneInfo("Asia/Tokyo")
+SHA1="a"*40
+SHA2="b"*40
+NOW=dt.datetime(2026,12,24,13,0,tzinfo=JST)
+
+
+class SharedTests(unittest.TestCase):
+    def setUp(self):
+        self.t=tempfile.TemporaryDirectory()
+        self.root=Path(self.t.name)
+        for path in ("config/independent_watchlist.csv","config/watchlist_master.csv","config/intelligence_watchlist.csv"):
+            p=self.root/path;p.parent.mkdir(parents=True,exist_ok=True)
+            p.write_text("market,code,ticker\nJP,285A,285A.T\nJP,6072,6072.T\n")
+        self.watch={"schema_version":2,"expected_date":"2026-12-23","status":"complete","quotes":{
+            k:{"status":"dated_quote","ticker":k+".T","price_date":"2026-12-23",
+               "market_time":"2026-12-23T15:30:00+09:00","retrieved_at":"2026-12-23T16:00:00+09:00",
+               "close":100,"volume":50,"returns_pct":{"20":5}} for k in ("285A","6072")}}
+        self.write("prices",self.watch)
+
+    def tearDown(self): self.t.cleanup()
+
+    def write(self,key,obj):
+        p=self.root/PATHS[key];p.parent.mkdir(parents=True,exist_ok=True)
+        p.write_text(json.dumps(obj) if isinstance(obj,dict) else obj,encoding="utf-8")
+
+    def test_session_before_after_and_holidays(self):
+        self.assertEqual(str(completed_session(NOW)),"2026-12-23")
+        self.assertEqual(str(completed_session(NOW.replace(hour=16))),"2026-12-24")
+        self.assertEqual(str(completed_session(dt.datetime(2026,12,27,17,tzinfo=JST))),"2026-12-25")
+
+    def test_same_snapshot_id_no_pseudo_refresh(self):
+        a=build(self.root,SHA1,NOW)
+        b=build(self.root,SHA1,NOW+dt.timedelta(minutes=5),a)
+        self.assertEqual(a["snapshot_id"],b["snapshot_id"])
+        self.assertEqual(a["coverage"]["prices"]["current_count"],2)
+        self.assertEqual(a["coverage"]["events"]["completeness"],"unverified")
+        self.assertEqual(a["coverage"]["supply_demand"]["dated_short_interest_count"],0)
+
+    def test_stale_not_current_after_close(self):
+        a=build(self.root,SHA1,NOW.replace(hour=16))
+        self.assertEqual(a["coverage"]["prices"]["current_count"],0)
+        self.assertEqual(set(a["last_successful_price"]),{"285A","6072"})
+        self.assertEqual(a["coverage"]["prices"]["state"],"missing")
+
+    def test_last_good_retained_but_provenance_preserved(self):
+        a=build(self.root,SHA1,NOW)
+        self.write("prices",{"schema_version":2,"status":"no_current_quotes","quotes":{}})
+        b=build(self.root,SHA2,NOW,a)
+        self.assertEqual(b["coverage"]["prices"]["retained_same_session_count"],2)
+        self.assertEqual(b["price_observations"]["285A"]["source_ref"]["commit"],SHA1)
+        c=build(self.root,SHA2,NOW.replace(hour=17),b)
+        self.assertEqual(c["coverage"]["prices"]["current_count"],0)
+
+    def test_invalid_times_and_wrong_ticker(self):
+        self.watch["quotes"]["285A"]["ticker"]="9999.T"
+        self.watch["quotes"]["6072"]["market_time"]="2026-12-23T11:00:00+09:00"
+        self.write("prices",self.watch)
+        a=build(self.root,SHA1,NOW)
+        self.assertEqual(a["coverage"]["prices"]["current_count"],0)
+
+    def test_missing_file_keeps_historical_reference(self):
+        self.write("market_regime",{"date_jst":"2026-12-23","data_status":"ok"})
+        a=build(self.root,SHA1,NOW)
+        (self.root/PATHS["market_regime"]).unlink()
+        b=build(self.root,SHA2,NOW,a)
+        self.assertEqual(b["sources"]["market_regime"]["status"],"missing_or_invalid")
+        self.assertEqual(b["last_available_sources"]["market_regime"]["commit"],SHA1)
+        self.assertEqual(b["last_available_sources"]["market_regime"]["status"],"historical_reference_only")
+
+    def test_only_public_paths(self):
+        p=self.root/".private";p.mkdir()
+        (p/"account.json").write_text('{"confidential":"do-not-publish"}')
+        a=build(self.root,SHA1,NOW)
+        self.assertNotIn("do-not-publish",json.dumps(a))
+        self.assertTrue(all(not v["path"].startswith(".private") for v in a["sources"].values()))
+
+    def test_targets_never_drop_explicit_watch_due_to_cap(self):
+        # The watch scope wins over a smaller screened-leader limit.
+        import os
+        old=Path.cwd()
+        try:
+            os.chdir(self.root)
+            with patch.dict(os.environ,{"ALLOW_REPO_PORTFOLIO":"0"}):
+                d=build_targets(screening_top_n=30,max_targets=1)
+            self.assertEqual(set(d.code),{"285A","6072"})
+            self.assertEqual(d.loc[d.code=="285A","ticker"].iloc[0],"285A.T")
+        finally:
+            os.chdir(old)
+
+
+if __name__=="__main__":
+    unittest.main()
