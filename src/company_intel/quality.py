@@ -10,7 +10,7 @@ def _ok_ratio(snapshot, column, total):
 
 def _is_unconfigured_optional_source(h):
     err=str(h.error or "").lower()
-    return h.status in ("missing","error") and "not set" in err
+    return (h.status in ("missing","error") and "not set" in err) or h.status == "not_implemented"
 
 
 def quality_report(targets, events, health, snapshot, minimum=0.80):

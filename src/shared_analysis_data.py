@@ -1,0 +1,300 @@
+"""Public, version-pinned shared evidence index for PF analysis and independent watch.
+
+No network requests, private files, user holdings/orders, or trading decisions.
+An index pins the exact Git commit and byte hashes of allowlisted public inputs.
+Current and historical observations are kept distinct; unknown never means zero.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime as dt
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+from zoneinfo import ZoneInfo
+
+try:
+    from src.independent_watch_close import load_codes
+    from src.jpx_market_calendar import is_jpx_session
+except ModuleNotFoundError:
+    from independent_watch_close import load_codes
+    from jpx_market_calendar import is_jpx_session
+
+JST = ZoneInfo("Asia/Tokyo")
+SCHEMA_VERSION = 1
+OUTPUT = "data/shared_analysis_latest.json"
+PATHS = {
+    "prices": "data/watch_close.json",
+    "screening": "data/screening_latest.csv",
+    "screening_quality": "data/quality_report.json",
+    "fundamentals_primary": "data/fundamentals_latest.csv",
+    "company_valuation": "data/intelligence/company_snapshot_latest.csv",
+    "company_targets": "data/intelligence/intelligence_targets_latest.csv",
+    "events": "data/intelligence/company_events_latest.csv",
+    "event_source_health": "data/intelligence/source_health_latest.csv",
+    "supply_demand": "data/supply_demand/supply_demand_latest.csv",
+    "supply_summary": "data/supply_demand/supply_demand_summary_latest.json",
+    "market_regime": "data/regime/market_regime_latest.json",
+    "market_coverage": "data/data_coverage_latest.json",
+    "decision_context": "data/decision_context_latest.json",
+    "system_health": "data/health/latest.json",
+    "research_watchlist": "config/independent_watchlist.csv",
+    "master_watchlist": "config/watchlist_master.csv",
+    "intelligence_watchlist": "config/intelligence_watchlist.csv",
+}
+HASH = re.compile(r"^[a-f0-9]{40}$")
+JP = re.compile(r"^[0-9][0-9A-Z]{3}$")
+
+
+def completed_session(now):
+    now = now.astimezone(JST)
+    day = now.date()
+    if now.time() < dt.time(15, 30):
+        day -= dt.timedelta(days=1)
+    while not is_jpx_session(day):
+        day -= dt.timedelta(days=1)
+    return day
+
+
+def number(x, positive=False):
+    try:
+        if isinstance(x, bool) or x in (None, ""):
+            return False
+        n = float(x)
+        return math.isfinite(n) and (n > 0 if positive else n >= 0)
+    except (ValueError, TypeError):
+        return False
+
+
+def timestamp(v):
+    try:
+        z = dt.datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+        return z.astimezone(JST) if z.tzinfo else None
+    except (ValueError, TypeError):
+        return None
+
+
+def valid_close(row, code, day, now):
+    if not isinstance(row, dict) or row.get("status") != "dated_quote":
+        return False
+    if row.get("ticker") != code + ".T" or row.get("price_date") != str(day):
+        return False
+    t = timestamp(row.get("market_time"))
+    fetched = timestamp(row.get("retrieved_at"))
+    if not t or not fetched or t.date() != day or not t <= fetched <= now:
+        return False
+    if fetched.date() != day or fetched.time() < dt.time(15, 50):
+        return False
+    if t.time() < dt.time(15, 30):
+        end = timestamp(row.get("session_end"))
+        if (not row.get("last_trade_before_close") or not end or end.date() != day
+                or not dt.time(15,30) <= end.time() or end > fetched):
+            return False
+    return number(row.get("close"), True)
+
+
+def read_source(root, key, commit):
+    path = PATHS[key]
+    try:
+        raw = (root / path).read_bytes()
+        if path.endswith(".json"):
+            obj = json.loads(raw)
+            if not isinstance(obj, dict):
+                raise ValueError("not an object")
+        else:
+            reader = csv.DictReader(raw.decode("utf-8-sig").splitlines(keepends=True))
+            if not reader.fieldnames:
+                raise ValueError("missing CSV header")
+            obj = list(reader)
+        return obj, {"path": path, "commit": commit,
+                     "sha256": hashlib.sha256(raw).hexdigest(), "status": "available"}
+    except (OSError, ValueError, UnicodeError, csv.Error):
+        return None, {"path": path, "commit": commit, "status": "missing_or_invalid"}
+
+
+def jp_codes(rows, target, predicate=lambda r: True):
+    return set(str(r.get("code", "")).strip().upper() for r in (rows or [])
+               if (r.get("market") in ("JP", None) and str(r.get("code","")).strip().upper() in target
+                   and predicate(r)))
+
+
+def dated_strings(rows, key):
+    return sorted({str(r.get(key)) for r in (rows or []) if r.get(key)})
+
+
+def safe_previous(value):
+    return (value if isinstance(value, dict) and
+            value.get("schema_version") == SCHEMA_VERSION else {})
+
+
+def ref_valid(ref):
+    return (isinstance(ref, dict) and ref.get("path") == PATHS["prices"]
+            and HASH.fullmatch(str(ref.get("commit", ""))) is not None
+            and re.fullmatch(r"[a-f0-9]{64}", str(ref.get("sha256", ""))) is not None)
+
+
+def build(root, source_commit, now=None, previous=None):
+    if not HASH.fullmatch(source_commit):
+        raise ValueError("source commit must be an immutable Git SHA")
+    now = (now or dt.datetime.now(JST)).astimezone(JST)
+    day = completed_session(now)
+    target = load_codes(root)
+    previous = safe_previous(previous)
+    objects, refs = {}, {}
+    for key in PATHS:
+        objects[key], refs[key] = read_source(root, key, source_commit)
+
+    watch = objects["prices"] or {}
+    watch_ref = refs["prices"]
+    current, historical, missing = {}, {}, []
+    old = previous.get("price_observations", {})
+    old_history = previous.get("last_successful_price", {})
+    for code in target:
+        q = (watch.get("quotes") or {}).get(code, {})
+        if watch.get("schema_version") == 2 and ref_valid(watch_ref) and q.get("price_date"):
+            try:
+                qday = dt.date.fromisoformat(q["price_date"])
+            except (TypeError, ValueError):
+                qday = None
+            if qday and qday <= day and valid_close(q, code, qday, now):
+                historical[code] = {"quote": q, "source_ref": watch_ref}
+        for prior in (old.get(code), old_history.get(code)):
+            if not isinstance(prior, dict) or not ref_valid(prior.get("source_ref")):
+                continue
+            pq = prior.get("quote") or {}
+            try:
+                pday = dt.date.fromisoformat(pq["price_date"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if pday > day or not valid_close(pq, code, pday, now):
+                continue
+            new = historical.get(code, {}).get("quote", {})
+            if not new or (pq["price_date"], pq["retrieved_at"]) > (new["price_date"], new["retrieved_at"]):
+                historical[code] = {"quote": pq, "source_ref": prior["source_ref"]}
+        if code in historical and historical[code]["quote"]["price_date"] == str(day):
+            h = historical[code]
+            current[code] = dict(h, status=("current_source" if h["source_ref"]["commit"] == source_commit
+                                            else "retained_verified_same_session"))
+        else:
+            missing.append(code)
+
+    target_set = set(target)
+    valuations = objects["company_valuation"] or []
+    primary = objects["fundamentals_primary"] or []
+    supply = objects["supply_demand"] or []
+    events = objects["events"] or []
+    targets = objects["company_targets"] or []
+    source_health = objects["event_source_health"] or []
+    quality = objects["screening_quality"] or {}
+    regime = objects["market_regime"] or {}
+    ref_status = {k: v["status"] for k, v in refs.items()}
+    price_coverage = {"expected_jpx_session": str(day), "target_count": len(target),
+                      "current_count": len(current), "missing_codes": missing,
+                      "volume_count": sum(number(v["quote"].get("volume")) for v in current.values()),
+                      "return_20d_count": sum("20" in (v["quote"].get("returns_pct") or {}) for v in current.values()),
+                      "retained_same_session_count": sum(v["status"] != "current_source" for v in current.values()),
+                      "state": "complete" if not missing else ("partial" if current else "missing"),
+                      "source_status": watch.get("status", "missing"),
+                      "source_expected_date": watch.get("expected_date"),
+                      "source_generated_at": watch.get("generated_at")}
+    coverage = {
+        "prices": price_coverage,
+        "company_targets": {"covered_count": len(jp_codes(targets,target_set)),
+                            "missing_codes": sorted(target_set-jp_codes(targets,target_set))},
+        "fundamentals_primary": {
+            "covered_count": len(jp_codes(primary,target_set,lambda r:
+                r.get("source_tier")=="primary" and bool(r.get("document_id")) and bool(r.get("filed_date"))
+                and any(number(r.get(k)) for k in ("net_sales_jpy","assets_jpy","liabilities_jpy")))),
+            "filed_dates": dated_strings(primary,"filed_date"),
+            "note": "Filing observations, not a guarantee for latest period or complete statements"},
+        "company_valuation": {
+            "covered_count": len(jp_codes(valuations,target_set,lambda r:
+                any(number(r.get(k),True) for k in ("yf_trailing_pe","yf_forward_pe","yf_pbr")))),
+            "retrieved_at": dated_strings(valuations,"fetched_at"),
+            "note": "Secondary valuation and own price timestamp; never substitute as verified session close"},
+        "supply_demand": {
+            "target_rows_count": len(jp_codes(supply,target_set)),
+            "dated_short_interest_count": len(jp_codes(supply,target_set,lambda r:
+                bool(r.get("short_interest_as_of")) and number(r.get("shares_short")))),
+            "price_as_of": dated_strings(supply,"price_as_of"),
+            "note": "Short-interest is not Japanese exchange margin balance; missing margin remains unverified"},
+        "events": {"matched_company_count":len(jp_codes(events,target_set)),
+                   "event_rows": len(events), "completeness": "unverified",
+                   "source_health": [{k:h.get(k) for k in ("source","status","records","fetched_at","source_tier")}
+                                     for h in source_health],
+                   "note": "Zero matches or transport success do not establish no disclosures"},
+        "screening": {"rows":len(objects["screening"] or []),
+                      "generated_at":quality.get("generated_at_utc"),
+                      "price_timestamp_status":quality.get("price_timestamp_status","unverified"),
+                      "run_status":quality.get("run_status","unknown"),
+                      "note":"Research ranking only; price_date may be missing"},
+        "market_regime": {"generated_at":regime.get("generated_at_utc"),
+                          "date_jst":regime.get("date_jst"),
+                          "data_status":regime.get("data_status","unknown"),
+                          "note":"Component timestamps and proxy labels remain in source"},
+    }
+    # Keep historical source references when an input disappears or becomes
+    # malformed. A previously readable file is not necessarily decision-quality.
+    last_available = {}
+    prior_refs = previous.get("sources", {})
+    prior_last = previous.get("last_available_sources", {})
+    for key, ref in refs.items():
+        if ref["status"] == "available":
+            continue
+        for oldref in (prior_refs.get(key), prior_last.get(key)):
+            if (isinstance(oldref,dict) and oldref.get("path")==PATHS[key]
+                    and HASH.fullmatch(str(oldref.get("commit","")))
+                    and re.fullmatch(r"[a-f0-9]{64}",str(oldref.get("sha256","")))):
+                last_available[key]=dict(oldref,status="historical_reference_only")
+                break
+
+    # One version ID for the underlying evidence, not a time-based pseudo refresh.
+    identity = {"expected_jpx_session":str(day),
+                "hashes":{k:v.get("sha256",v["status"]) for k,v in refs.items()},
+                "retained":{c:(h["source_ref"]["sha256"],h["quote"]["price_date"])
+                            for c,h in historical.items()}}
+    snapshot_id = hashlib.sha256(json.dumps(identity,sort_keys=True).encode()).hexdigest()[:24]
+    return {"schema_version":SCHEMA_VERSION,"snapshot_id":snapshot_id,
+            "generated_at_jst":now.isoformat(),"source_commit":source_commit,
+            "expected_jpx_session":str(day),"scope":"public research evidence only; no private portfolio",
+            "status":"complete_price_only" if not missing else "partial_price_evidence",
+            "sources":refs,"last_available_sources":last_available,"coverage":coverage,"research_codes":sorted(target),
+            "price_observations":current,
+            "last_successful_price":{c:h for c,h in historical.items() if c not in current},
+            "consumer_contract":{
+                "use": "PF analysis, independent watch, dot: same snapshot_id and immutable source commit",
+                "dates":"Respect actual observation dates, not generated_at; current prior session before close",
+                "price":"Use price_observations for completed JP research prices; not executable quote",
+                "other":"Read allowlisted pinned files and coverage; missing is unknown, not adverse or zero",
+                "private":"Join latest authorized Drive originals/decision ledgers locally; never publish holdings or user-specific analysis",
+                "interpretation":"Independent analysis; no trade or portfolio allocation instruction",
+            }}
+
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--root",type=Path,default=Path("."))
+    p.add_argument("--source-commit",required=True)
+    p.add_argument("--output",type=Path)
+    args=p.parse_args()
+    out=args.output or args.root/OUTPUT
+    try:
+        previous=json.loads(out.read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        previous={}
+    value=build(args.root,args.source_commit,previous=previous)
+    if previous.get("snapshot_id")==value["snapshot_id"]:
+        print("Unchanged public evidence:",value["snapshot_id"])
+        return
+    out.parent.mkdir(parents=True,exist_ok=True)
+    tmp=out.with_suffix(".tmp")
+    tmp.write_text(json.dumps(value,ensure_ascii=False,indent=2,allow_nan=False)+"\n",encoding="utf-8")
+    tmp.replace(out)
+    print("Shared evidence:",value["snapshot_id"],value["coverage"]["prices"])
+
+
+if __name__=="__main__":
+    main()

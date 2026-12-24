@@ -1,0 +1,75 @@
+name: Shared public analysis data
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/shared_analysis_data.py'
+      - '.github/workflows/shared-analysis-data.yml'
+      - 'config/independent_watchlist.csv'
+      - 'config/watchlist_master.csv'
+      - 'config/intelligence_watchlist.csv'
+  pull_request:
+    paths:
+      - 'src/shared_analysis_data.py'
+      - 'tests/test_shared_analysis_data.py'
+      - '.github/workflows/shared-analysis-data.yml'
+      - 'src/company_intel/**'
+      - 'config/intelligence_v1_6.yml'
+  workflow_run:
+    workflows:
+      - Independent public watch close
+      - Investment Quant Post-Close Pipeline v2.13
+      - Investment Intelligence v1.6
+      - Daily Quant Screen
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '55 7 * * 1-5'
+    - cron: '23 8 * * 1-5'
+    - cron: '10 9 * * 1-5'
+    - cron: '50 22 * * 0-4'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shared-analysis-public-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+      - run: python -m pip install pandas
+      - run: python -m unittest discover -s tests -p test_shared_analysis_data.py -v
+  publish:
+    if: github.event_name != 'pull_request' && (github.event_name != 'workflow_run' || github.event.workflow_run.event != 'pull_request')
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Pin a consistent source commit and publish only public metadata/observations
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions[bot]@users.noreply.github.com
+          for attempt in 1 2 3; do
+            # Runner-only checkout; never modifies repository source files.
+            git fetch origin main
+            git reset --hard origin/main
+            source_commit=$(git rev-parse HEAD)
+            python -m src.shared_analysis_data --source-commit "$source_commit"
+            git add -- data/shared_analysis_latest.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "data: refresh shared public analysis evidence"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

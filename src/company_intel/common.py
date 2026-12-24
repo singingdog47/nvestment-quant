@@ -33,6 +33,8 @@ def normalize_code(code: Any) -> str:
     s = str(code or "").strip()
     s = re.sub(r"\.0$", "", s)
     if s.isdigit() and len(s) >= 4: return s[:4]
+    # EDINET security codes append a zero to four-character JPX codes.
+    if re.fullmatch(r"[0-9][0-9A-Z]{3}0",s.upper()): return s[:4].upper()
     return s.upper()
 
 @dataclass
