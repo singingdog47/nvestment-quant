@@ -7,7 +7,9 @@ universe:
   max_targets: 80
 sources:
   tdnet:
-    enabled: true
+    # JPX asks users to refrain from automated scraping of public TDnet.
+    # A licensed/authorised feed must be configured before enabling.
+    enabled: false
     lookback_days: 7
     pdf_extract: true
     max_pdf_pages: 5
@@ -27,7 +29,7 @@ sources:
     max_items_per_company: 5
   yfinance:
     enabled: true
-    max_targets: 40
+    max_targets: 85
 freshness:
   market_days: 3
   event_days: 14
