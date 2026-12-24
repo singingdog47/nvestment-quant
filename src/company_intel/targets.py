@@ -1,5 +1,5 @@
 from __future__ import annotations
-import os
+import os, re
 from pathlib import Path
 import pandas as pd
 from .common import normalize_code
@@ -34,7 +34,9 @@ def _canonical(df: pd.DataFrame, source: str, default_priority="normal") -> pd.D
         df["market"]=df["code"].map(lambda x:"JP" if str(x).isdigit() else "US")
     df["market"]=df["market"].astype(str).str.upper().replace({"JAPAN":"JP","USA":"US","UNITED STATES":"US"})
     if "ticker" not in df: df["ticker"]=df["code"]
-    df["ticker"]=df.apply(lambda r: f"{r['code']}.T" if r["market"]=="JP" and str(r["code"]).isdigit() else str(r["ticker"]),axis=1)
+    # Four-character JPX codes can contain letters (e.g. 285A).
+    df["code"]=df.apply(lambda r: re.sub(r"\.T$", "", str(r["code"]).upper()) if r["market"]=="JP" else str(r["code"]), axis=1)
+    df["ticker"]=df.apply(lambda r: f"{r['code']}.T" if r["market"]=="JP" and re.fullmatch(r"[0-9][0-9A-Z]{3}",str(r["code"])) else str(r["ticker"]),axis=1)
     if "name" not in df: df["name"]=""
     if "priority" not in df: df["priority"]=default_priority
     df["source"]=source
@@ -49,22 +51,47 @@ def build_targets(screening_top_n=30, max_targets=80) -> pd.DataFrame:
             if Path(p).exists():
                 x=_canonical(_read_csv(p),"portfolio","critical")
                 if not x.empty: pieces.append(x)
-    watchlist_path = "config/watchlist_master.csv" if Path("config/watchlist_master.csv").exists() else "config/intelligence_watchlist.csv"
-    if Path(watchlist_path).exists():
-        w = _read_csv(watchlist_path)
-        if "status" in w.columns:
-            w = w[w["status"].fillna("active").astype(str).str.lower().eq("active")]
-        x=_canonical(w,"watchlist","high")
-        if not x.empty: pieces.append(x)
+    # Public research lists are the same three inputs as the close collector.
+    # Keep watchlist metadata on overlapping codes; screened leaders are additive,
+    # never allowed to displace explicitly monitored tickers.
+    for watchlist_path in ("config/watchlist_master.csv",
+                           "config/intelligence_watchlist.csv",
+                           "config/independent_watchlist.csv"):
+        if Path(watchlist_path).exists():
+            w = _read_csv(watchlist_path)
+            x=_canonical(w,"watchlist","normal")
+            if not x.empty: pieces.append(x)
+    rank={"critical":0,"high":1,"normal":2,"low":3}
+    cols=["market","code","ticker","name","priority","source"]
+    base=pd.concat(pieces,ignore_index=True) if pieces else pd.DataFrame(columns=cols)
+    base["_r"]=base["priority"].astype(str).str.lower().map(rank).fillna(2)
+    # Preserve all explicitly monitored codes, regardless of screening cap.
+    base=base.sort_values("_r",kind="stable").drop_duplicates(["market","code"],keep="first")
+    leaders=pd.DataFrame(columns=cols)
     for p in ["data/screening_latest.csv","data/screening_full.csv.gz"]:
         if Path(p).exists():
-            s=_read_csv(p).head(screening_top_n)
-            x=_canonical(s,"screening","normal")
-            if not x.empty: pieces.append(x)
+            leaders=_canonical(_read_csv(p).head(screening_top_n),"screening","normal")
             break
-    if not pieces: return pd.DataFrame(columns=["market","code","ticker","name","priority","source"])
-    out=pd.concat(pieces,ignore_index=True)
-    rank={"critical":0,"high":1,"normal":2,"low":3}
-    out["_r"]=out["priority"].astype(str).str.lower().map(rank).fillna(2)
-    out=out.sort_values(["_r","source"]).drop_duplicates(["market","code"],keep="first")
-    return out.head(max_targets).drop(columns="_r").reset_index(drop=True)
+    # Enrich watchlist code-only entries using existing public universe labels,
+    # but do not make the full-universe rows new targets.
+    if len(base):
+        empty=base["name"].fillna("").astype(str).str.strip().eq("")
+        if empty.any():
+            name_frames=[]
+            for path in ("data/screening_latest.csv","data/screening_full.csv.gz"):
+                if Path(path).exists():
+                    d=_canonical(_read_csv(path),"screening","normal")
+                    if len(d): name_frames.append(d)
+            if name_frames:
+                lookup=pd.concat(name_frames,ignore_index=True)
+                lookup=lookup[lookup["name"].fillna("").astype(str).str.strip().ne("")]
+                by_key={(r["market"],r["code"]):r["name"] for _,r in lookup.drop_duplicates(["market","code"]).iterrows()}
+                base.loc[empty,"name"]=base.loc[empty].apply(
+                    lambda r:by_key.get((r["market"],r["code"]),r["ticker"]),axis=1)
+            else:
+                base.loc[empty,"name"]=base.loc[empty,"ticker"]
+    keys=set(zip(base["market"],base["code"]))
+    leaders=leaders[~leaders.apply(lambda r:(r["market"],r["code"]) in keys,axis=1)] if len(leaders) else leaders
+    leaders=leaders.drop_duplicates(["market","code"]).head(max(0,max_targets-len(base)))
+    # The only cap applies to additional screened leaders, not the public watch universe.
+    return pd.concat([base.drop(columns="_r"),leaders],ignore_index=True)[cols]
