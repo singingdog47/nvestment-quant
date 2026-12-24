@@ -11,27 +11,53 @@ code,ticker,name,source,document_id,filed_date,status,net_sales_jpy,operating_in
 8377,8377.T,ほくほくフィナンシャルグループ,watchlist,S100YBV5,2026-06-16,partial,0,0,1,1,1,1
 8622,8622.T,水戸証券,watchlist,,,missing,0,0,0,0,0,0
 3563,3563.T,FOOD & LIFE COMPANIES,watchlist,,,missing,0,0,0,0,0,0
-575A,575A.T,"MAEZAWA Holdings CO.,LTD.",screening,,,missing,0,0,0,0,0,0
-8704,8704.T,"TRADERS HOLDINGS CO.,LTD.",screening,,,missing,0,0,0,0,0,0
-6750,6750.T,"ELECOM CO.,LTD.",screening,S100YK25,2026-06-25,complete,1,1,1,1,1,1
-8624,8624.T,"Ichiyoshi Securities Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
-6196,6196.T,"Strike Group Co.,Ltd.",screening,S100ZO9B,2026-12-16,complete,1,1,1,1,1,1
-4595,4595.T,"MIZUHO MEDY CO.,LTD.",screening,,,missing,0,0,0,0,0,0
-6927,6927.T,"Helios Techno Holding Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
-3252,3252.T,"JINUSHI Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
-8707,8707.T,"IwaiCosmo Holdings,Inc.",screening,S100YG9I,2026-06-23,partial,0,1,1,1,1,1
-5351,5351.T,"SHINAGAWA REFRA CO.,LTD.",screening,S100YFV6,2026-06-22,complete,1,1,1,1,1,1
-4771,4771.T,"F&M CO.,LTD.",screening,,,missing,0,0,0,0,0,0
-2121,2121.T,"MIXI,Inc.",screening,S100YE1D,2026-06-19,complete,1,1,1,1,1,1
 2726,2726.T,パルグループホールディングス,watchlist,,,missing,0,0,0,0,0,0
 215A,215A.T,タイミー,watchlist,,,missing,0,0,0,0,0,0
 4996,4996.T,クミアイ化学工業,watchlist,S100XH23,2026-01-27,complete,1,1,1,1,1,1
 3678,3678.T,メディアドゥ,watchlist,,,missing,0,0,0,0,0,0
 9553,9553.T,マイクロアド,watchlist,S100ZOSN,2026-12-17,complete,1,1,1,1,1,1
+6750,6750.T,エレコム,watchlist,S100YK25,2026-06-25,complete,1,1,1,1,1,1
 5706,5706.T,三井金属,watchlist,S100YBQV,2026-06-24,complete,1,1,1,1,1,1
 6976,6976.T,太陽誘電,watchlist,S100YHU5,2026-06-23,complete,1,1,1,1,1,1
 2802,2802.T,味の素,watchlist,,,missing,0,0,0,0,0,0
 7564,7564.T,ワークマン,watchlist,,,missing,0,0,0,0,0,0
-8737,8737.T,あかつき本社,watchlist,S100YBUN,2026-06-17,partial,0,1,1,1,1,1
+1967,1967.T,YAMATO CORPORATION,watchlist,,,missing,0,0,0,0,0,0
+2326,2326.T,Digital Arts Inc.,watchlist,,,missing,0,0,0,0,0,0
+285A,285A.T,Kioxia Holdings Corporation,watchlist,,,missing,0,0,0,0,0,0
+2929,2929.T,"Pharma Foods International Co.,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+3395,3395.T,"Saint Marc Holdings Co.,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+3778,3778.T,SAKURA internet Inc.,watchlist,,,missing,0,0,0,0,0,0
+3991,3991.T,"Wantedly,Inc",watchlist,,,missing,0,0,0,0,0,0
+409A,409A.T,"ORION BREWERIES,LTD.",watchlist,,,missing,0,0,0,0,0,0
+4490,4490.T,VisasQ Inc.,watchlist,,,missing,0,0,0,0,0,0
+4666,4666.T,"PARK24 Co.,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+4689,4689.T,LY Corporation,watchlist,,,missing,0,0,0,0,0,0
+5013,5013.T,Yushiro Inc.,watchlist,,,missing,0,0,0,0,0,0
+5132,5132.T,"pluszero,Inc.",watchlist,,,missing,0,0,0,0,0,0
+5590,5590.T,"NETSTARS Co.,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+5591,5591.T,AVILEN Inc.,watchlist,,,missing,0,0,0,0,0,0
+5838,5838.T,"Rakuten Bank,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+6036,6036.T,"KeePer Technical Laboratory Co.,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+6072,6072.T,"ERTH Group Co.,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+6235,6235.T,"OPTORUN CO.,LTD.",watchlist,,,missing,0,0,0,0,0,0
+6958,6958.T,CMK CORPORATION,watchlist,,,missing,0,0,0,0,0,0
+7552,7552.T,HAPPINET CORPORATION,watchlist,,,missing,0,0,0,0,0,0
+7832,7832.T,Bandai Namco Holdings Inc.,watchlist,,,missing,0,0,0,0,0,0
+7906,7906.T,"YONEX CO.,LTD.",watchlist,,,missing,0,0,0,0,0,0
+7974,7974.T,"Nintendo Co.,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+8136,8136.T,"Sanrio Company,Ltd.",watchlist,,,missing,0,0,0,0,0,0
+8473,8473.T,"SBI Holdings,Inc.",watchlist,,,missing,0,0,0,0,0,0
+8737,8737.T,Akatsuki Corp.,watchlist,S100YBUN,2026-06-17,partial,0,1,1,1,1,1
+9697,9697.T,"CAPCOM CO.,LTD.",watchlist,,,missing,0,0,0,0,0,0
 6561,6561.T,HANATOUR JAPAN,watchlist,S100XU2F,2026-03-26,complete,1,1,1,1,1,1
-409A,409A.T,オリオンビール,watchlist,,,missing,0,0,0,0,0,0
+575A,575A.T,"MAEZAWA Holdings CO.,LTD.",screening,,,missing,0,0,0,0,0,0
+8704,8704.T,"TRADERS HOLDINGS CO.,LTD.",screening,,,missing,0,0,0,0,0,0
+6196,6196.T,"Strike Group Co.,Ltd.",screening,S100ZO9B,2026-12-16,complete,1,1,1,1,1,1
+8624,8624.T,"Ichiyoshi Securities Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
+4595,4595.T,"MIZUHO MEDY CO.,LTD.",screening,,,missing,0,0,0,0,0,0
+3252,3252.T,"JINUSHI Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
+6927,6927.T,"Helios Techno Holding Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
+8707,8707.T,"IwaiCosmo Holdings,Inc.",screening,S100YG9I,2026-06-23,partial,0,1,1,1,1,1
+8892,8892.T,ES-CON JAPAN Ltd.,screening,,,missing,0,0,0,0,0,0
+5351,5351.T,"SHINAGAWA REFRA CO.,LTD.",screening,S100YFV6,2026-06-22,complete,1,1,1,1,1,1
+4771,4771.T,"F&M CO.,LTD.",screening,,,missing,0,0,0,0,0,0

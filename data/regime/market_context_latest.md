@@ -1,17 +1,17 @@
 # Market Regime v1.5
 
 - Label: **NEUTRAL**
-- Score: **54.06**
+- Score: **56.32**
 - Confidence: **1.0**
 - Actionable: **True**
 - Data status: **ok**
-- Flags: none
+- Flags: THIN_LIQUIDITY
 
 ## Components
-- trend: 49.57881843212931
-- stress: 77.89749977111816
-- participation: 42.478825849866574
-- liquidity: 35.160710872575876
+- trend: 62.51310367892953
+- stress: 78.17499968528747
+- participation: 44.20487521764365
+- liquidity: 21.574436608863838
 - positioning: 59.422081278935224
 
 ## SQ execution overlay
@@ -28,7 +28,7 @@
 ## Evidence
 {
   "trend_series": 4,
-  "vix": 15.680000305175781,
+  "vix": 15.3100004196167,
   "hy_oas": 3.58,
   "ig_oas": 0.97,
   "treasury_volatility_proxy": 81.718,
@@ -37,11 +37,11 @@
   "treasury_volatility_as_of_date": "2026-12-23",
   "treasury_volatility_status": "ok",
   "treasury_volatility_is_ice_move": false,
-  "breadth_n": 9500,
+  "breadth_n": 9498,
   "breadth_status": "ok",
-  "breadth_source_as_of_utc": "2026-12-23T14:55:53.421994+00:00",
+  "breadth_source_as_of_utc": "2026-12-24T14:52:51.900199+00:00",
   "nfci": -0.438,
-  "volume_ratio20_mean": 0.5523677718143968,
+  "volume_ratio20_mean": 0.21271091522159596,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22
@@ -61,8 +61,8 @@
   },
   "base_weighted_coverage": 1.0,
   "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-  "jpx_official_turnover_date": "2026-12-23",
-  "jpx_official_turnover_million_jpy": 6799545.0,
+  "jpx_official_turnover_date": "2026-12-24",
+  "jpx_official_turnover_million_jpy": 6014408.0,
   "jpx_official_turnover_status": "ok"
 }
 

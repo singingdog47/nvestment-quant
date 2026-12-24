@@ -1,6 +1,6 @@
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-12-23T14:55:53.421994+00:00
+- Data retrieved (UTC): 2026-12-24T14:52:51.900199+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -29,33 +29,33 @@
 | JP | Financials | 6 |
 | JP | Other | 14 |
 | US | Financials | 4 |
-| US | Other | 9 |
-| US | Shipping | 7 |
+| US | Other | 10 |
+| US | Shipping | 6 |
 
 ## Research candidates
 
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
-| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.7 | 100.0 | unchanged |
-| JP | 2 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.4 | 99.9 | unchanged |
-| JP | 3 | 6750.T | ELECOM CO.,LTD. | Other | 74.2 | 99.9 | unchanged |
-| JP | 4 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 74.1 | 99.8 | unchanged |
-| JP | 5 | 6196.T | Strike Group Co.,Ltd. | Other | 74.0 | 99.8 | unchanged |
-| JP | 6 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 73.7 | 99.7 | unchanged |
-| JP | 7 | 8622.T | Mito Securities Co.,Ltd. | Financials | 73.2 | 99.7 | unchanged |
-| JP | 9 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 72.9 | 99.6 | unchanged |
-| JP | 10 | 3252.T | JINUSHI Co.,Ltd. | Other | 72.5 | 99.5 | unchanged |
-| JP | 11 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 71.3 | 99.5 | unchanged |
-| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.0 | 100.0 | unchanged |
-| US | 2 | DHT | DHT Holdings, Inc. | Shipping | 82.9 | 100.0 | unchanged |
-| US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.4 | 99.9 | unchanged |
-| US | 5 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 82.0 | 99.9 | unchanged |
-| US | 7 | TRMD | TORM plc - Class A Common Stock | Other | 81.0 | 99.8 | unchanged |
-| US | 9 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.8 | 99.8 | unchanged |
+| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.9 | 100.0 | unchanged |
+| JP | 2 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.7 | 99.9 | unchanged |
+| JP | 3 | 6196.T | Strike Group Co.,Ltd. | Other | 74.1 | 99.9 | unchanged |
+| JP | 4 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.8 | 99.8 | unchanged |
+| JP | 5 | 6750.T | ELECOM CO.,LTD. | Other | 73.8 | 99.8 | unchanged |
+| JP | 6 | 8622.T | Mito Securities Co.,Ltd. | Financials | 73.8 | 99.7 | unchanged |
+| JP | 7 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 73.4 | 99.7 | unchanged |
+| JP | 9 | 3252.T | JINUSHI Co.,Ltd. | Other | 72.7 | 99.6 | unchanged |
+| JP | 10 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 72.7 | 99.5 | unchanged |
+| JP | 12 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 71.5 | 99.4 | unchanged |
+| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 83.8 | 100.0 | unchanged |
+| US | 2 | DHT | DHT Holdings, Inc. | Shipping | 82.8 | 100.0 | unchanged |
+| US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.6 | 99.9 | unchanged |
+| US | 5 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 81.9 | 99.9 | unchanged |
+| US | 7 | TRMD | TORM plc - Class A Common Stock | Other | 80.9 | 99.8 | unchanged |
+| US | 9 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.4 | 99.8 | unchanged |
 | US | 10 | NHI | National Health Investors, Inc. Common Stock | Other | 80.2 | 99.7 | unchanged |
-| US | 11 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 79.0 | 99.7 | unchanged |
-| US | 12 | RCBC | River City Bank - Common stock | Financials | 79.0 | 99.7 | unchanged |
-| US | 13 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.9 | 99.6 | unchanged |
+| US | 11 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.9 | 99.7 | unchanged |
+| US | 12 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 78.8 | 99.7 | unchanged |
+| US | 13 | MCHB | Mechanics Bancorp - Class A Common Stock | Financials | 78.6 | 99.6 | new_entry |
 
 ## Required manual checks before an order
 

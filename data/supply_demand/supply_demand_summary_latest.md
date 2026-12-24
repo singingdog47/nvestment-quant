@@ -1,31 +1,31 @@
 # Supply / Demand Context v1.0
 
-Generated (UTC): 2026-12-24T02:42:25+00:00
-Data status: **partial**
+Generated (UTC): 2026-12-24T14:54:07+00:00
+Data status: **ok**
 Scope: public watchlist plus screening leaders; private portfolio excluded
 
 ## Coverage
 
-- Targets: 53
-- Status: ok=40, partial=0, missing=13
-- Free-float ratio: 75.5%
-- Short-interest context: 32.1%
-- Current/average volume: 75.5%
+- Targets: 79
+- Status: ok=79, partial=0, missing=0
+- Free-float ratio: 100.0%
+- Short-interest context: 21.5%
+- Current/average volume: 100.0%
 - Company snapshot input: ok
 - Manual override input: not_provided
 
 ## Notable contexts
 
-- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=80.9%, float turnover=3.3%, volume ratio=0.5523202932561081)
-- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.4%, float turnover=1.0%, volume ratio=0.4801562811761922)
-- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.5586472704586729)
-- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_CROWDING (float=99.3%, float turnover=1.8%, volume ratio=1.2513083812331354)
-- [US] Ironwood Pharmaceuticals, Inc. - Class A Common Stock: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=82.2%, float turnover=2.1%, volume ratio=0.8866802778558363)
-- [US] Canadian Natural Resources Limited Common Stock: SHORT_CROWDING|SHORT_INTEREST_RISING (float=97.6%, float turnover=0.3%, volume ratio=0.9190764510233822)
-- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=0.13619729029261654)
-- [US] Scorpio Tankers Inc. Common Shares: HIGH_FLOAT_TURNOVER|SHORT_INTEREST_RISING (float=77.0%, float turnover=2.4%, volume ratio=0.4063531892371416)
-- [US] Frontline Plc Ordinary Shares: HIGH_FLOAT_TURNOVER (float=64.1%, float turnover=2.6%, volume ratio=0.5482698472331351)
-- [US] Star Bulk Carriers Corp. - Common Shares: SHORT_INTEREST_FALLING (float=72.2%, float turnover=1.8%, volume ratio=0.5476727670592393)
+- [JP] ワークマン: TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER (float=25.5%, float turnover=2.3%, volume ratio=0.5194026664038859)
+- [JP] Wantedly,Inc: TIGHT_FLOAT|VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION (float=12.6%, float turnover=0.3%, volume ratio=2.012136697540722)
+- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING (float=80.9%, float turnover=3.3%, volume ratio=0.04466554930809451)
+- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.4%, float turnover=1.0%, volume ratio=0.010126655318657857)
+- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.009060179026163524)
+- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_CROWDING (float=99.3%, float turnover=1.8%, volume ratio=0.05957222792078456)
+- [US] Mechanics Bancorp - Class A Common Stock: TIGHT_FLOAT|SHORT_CROWDING (float=22.4%, float turnover=1.2%, volume ratio=0.012523779052930395)
+- [US] Canadian Natural Resources Limited Common Stock: SHORT_CROWDING|SHORT_INTEREST_RISING (float=97.6%, float turnover=0.3%, volume ratio=0.027934468871819496)
+- [US] Imperial Petroleum Inc. - Common Shares: SHORT_CROWDING (float=44.5%, float turnover=1.6%, volume ratio=0.05025786320750349)
+- [JP] コーエーテクモホールディングス: TIGHT_FLOAT (float=27.7%, float turnover=1.3%, volume ratio=0.4320369130717757)
 
 ## Governance
 

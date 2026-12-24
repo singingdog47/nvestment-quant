@@ -11,44 +11,70 @@ JP,3099,3099.T,三越伊勢丹ホールディングス,high,watchlist
 JP,8377,8377.T,ほくほくフィナンシャルグループ,high,watchlist
 JP,8622,8622.T,水戸証券,high,watchlist
 JP,3563,3563.T,FOOD & LIFE COMPANIES,high,watchlist
-US,LTC,LTC,"LTC Properties, Inc. Common Stock",normal,screening
-JP,575A,575A.T,"MAEZAWA Holdings CO.,LTD.",normal,screening
-US,DHT,DHT,"DHT Holdings, Inc.",normal,screening
-JP,8704,8704.T,"TRADERS HOLDINGS CO.,LTD.",normal,screening
-US,STNG,STNG,Scorpio Tankers Inc. Common Shares,normal,screening
-JP,6750,6750.T,"ELECOM CO.,LTD.",normal,screening
-US,CARE,CARE,"Carter Bankshares, Inc. - Common Stock",normal,screening
-JP,8624,8624.T,"Ichiyoshi Securities Co.,Ltd.",normal,screening
-US,TRMD,TRMD,TORM plc - Class A Common Stock,normal,screening
-JP,6196,6196.T,"Strike Group Co.,Ltd.",normal,screening
-US,TEN,TEN,Tsakos Energy Navigation Ltd Common Shares,normal,screening
-JP,4595,4595.T,"MIZUHO MEDY CO.,LTD.",normal,screening
-US,NHI,NHI,"National Health Investors, Inc. Common Stock",normal,screening
-US,MRP,MRP,"Millrose Properties, Inc. Class A Common Stock",normal,screening
-US,RCBC,RCBC,River City Bank - Common stock,normal,screening
-US,CMBT,CMBT,CMB.TECH NV Ordinary Shares,normal,screening
-JP,6927,6927.T,"Helios Techno Holding Co.,Ltd.",normal,screening
-US,FRO,FRO,Frontline Plc Ordinary Shares,normal,screening
-US,SD,SD,"SandRidge Energy, Inc. Common Stock",normal,screening
-JP,3252,3252.T,"JINUSHI Co.,Ltd.",normal,screening
-US,SBLK,SBLK,Star Bulk Carriers Corp. - Common Shares,normal,screening
-JP,8707,8707.T,"IwaiCosmo Holdings,Inc.",normal,screening
-US,SU,SU,Suncor Energy  Inc. Common Stock,normal,screening
-JP,5351,5351.T,"SHINAGAWA REFRA CO.,LTD.",normal,screening
-JP,4771,4771.T,"F&M CO.,LTD.",normal,screening
-US,IRWD,IRWD,"Ironwood Pharmaceuticals, Inc. - Class A Common Stock",normal,screening
-US,HAFN,HAFN,Hafnia Limited Common Shares,normal,screening
-US,CNQ,CNQ,Canadian Natural Resources Limited Common Stock,normal,screening
-JP,2121,2121.T,"MIXI,Inc.",normal,screening
 JP,2726,2726.T,パルグループホールディングス,normal,watchlist
 JP,215A,215A.T,タイミー,normal,watchlist
 JP,4996,4996.T,クミアイ化学工業,normal,watchlist
 JP,3678,3678.T,メディアドゥ,normal,watchlist
 JP,9553,9553.T,マイクロアド,normal,watchlist
+JP,6750,6750.T,エレコム,normal,watchlist
 JP,5706,5706.T,三井金属,normal,watchlist
 JP,6976,6976.T,太陽誘電,normal,watchlist
 JP,2802,2802.T,味の素,normal,watchlist
 JP,7564,7564.T,ワークマン,normal,watchlist
-JP,8737,8737.T,あかつき本社,low,watchlist
+JP,1967,1967.T,YAMATO CORPORATION,normal,watchlist
+JP,2326,2326.T,Digital Arts Inc.,normal,watchlist
+JP,285A,285A.T,Kioxia Holdings Corporation,normal,watchlist
+JP,2929,2929.T,"Pharma Foods International Co.,Ltd.",normal,watchlist
+JP,3395,3395.T,"Saint Marc Holdings Co.,Ltd.",normal,watchlist
+JP,3778,3778.T,SAKURA internet Inc.,normal,watchlist
+JP,3991,3991.T,"Wantedly,Inc",normal,watchlist
+JP,409A,409A.T,"ORION BREWERIES,LTD.",normal,watchlist
+JP,4490,4490.T,VisasQ Inc.,normal,watchlist
+JP,4666,4666.T,"PARK24 Co.,Ltd.",normal,watchlist
+JP,4689,4689.T,LY Corporation,normal,watchlist
+JP,5013,5013.T,Yushiro Inc.,normal,watchlist
+JP,5132,5132.T,"pluszero,Inc.",normal,watchlist
+JP,5590,5590.T,"NETSTARS Co.,Ltd.",normal,watchlist
+JP,5591,5591.T,AVILEN Inc.,normal,watchlist
+JP,5838,5838.T,"Rakuten Bank,Ltd.",normal,watchlist
+JP,6036,6036.T,"KeePer Technical Laboratory Co.,Ltd.",normal,watchlist
+JP,6072,6072.T,"ERTH Group Co.,Ltd.",normal,watchlist
+JP,6235,6235.T,"OPTORUN CO.,LTD.",normal,watchlist
+JP,6958,6958.T,CMK CORPORATION,normal,watchlist
+JP,7552,7552.T,HAPPINET CORPORATION,normal,watchlist
+JP,7832,7832.T,Bandai Namco Holdings Inc.,normal,watchlist
+JP,7906,7906.T,"YONEX CO.,LTD.",normal,watchlist
+JP,7974,7974.T,"Nintendo Co.,Ltd.",normal,watchlist
+JP,8136,8136.T,"Sanrio Company,Ltd.",normal,watchlist
+JP,8473,8473.T,"SBI Holdings,Inc.",normal,watchlist
+JP,8737,8737.T,Akatsuki Corp.,normal,watchlist
+JP,9697,9697.T,"CAPCOM CO.,LTD.",normal,watchlist
 JP,6561,6561.T,HANATOUR JAPAN,low,watchlist
-JP,409A,409A.T,オリオンビール,low,watchlist
+US,LTC,LTC,"LTC Properties, Inc. Common Stock",normal,screening
+JP,575A,575A.T,"MAEZAWA Holdings CO.,LTD.",normal,screening
+US,DHT,DHT,"DHT Holdings, Inc.",normal,screening
+JP,8704,8704.T,"TRADERS HOLDINGS CO.,LTD.",normal,screening
+US,STNG,STNG,Scorpio Tankers Inc. Common Shares,normal,screening
+JP,6196,6196.T,"Strike Group Co.,Ltd.",normal,screening
+US,CARE,CARE,"Carter Bankshares, Inc. - Common Stock",normal,screening
+JP,8624,8624.T,"Ichiyoshi Securities Co.,Ltd.",normal,screening
+US,TRMD,TRMD,TORM plc - Class A Common Stock,normal,screening
+US,TEN,TEN,Tsakos Energy Navigation Ltd Common Shares,normal,screening
+US,NHI,NHI,"National Health Investors, Inc. Common Stock",normal,screening
+US,CMBT,CMBT,CMB.TECH NV Ordinary Shares,normal,screening
+JP,4595,4595.T,"MIZUHO MEDY CO.,LTD.",normal,screening
+US,MRP,MRP,"Millrose Properties, Inc. Class A Common Stock",normal,screening
+US,MCHB,MCHB,Mechanics Bancorp - Class A Common Stock,normal,screening
+JP,3252,3252.T,"JINUSHI Co.,Ltd.",normal,screening
+US,FRO,FRO,Frontline Plc Ordinary Shares,normal,screening
+US,SD,SD,"SandRidge Energy, Inc. Common Stock",normal,screening
+JP,6927,6927.T,"Helios Techno Holding Co.,Ltd.",normal,screening
+US,SBLK,SBLK,Star Bulk Carriers Corp. - Common Shares,normal,screening
+JP,8707,8707.T,"IwaiCosmo Holdings,Inc.",normal,screening
+US,SU,SU,Suncor Energy  Inc. Common Stock,normal,screening
+JP,8892,8892.T,ES-CON JAPAN Ltd.,normal,screening
+US,CNQ,CNQ,Canadian Natural Resources Limited Common Stock,normal,screening
+JP,5351,5351.T,"SHINAGAWA REFRA CO.,LTD.",normal,screening
+US,HAFN,HAFN,Hafnia Limited Common Shares,normal,screening
+JP,4771,4771.T,"F&M CO.,LTD.",normal,screening
+US,IMPP,IMPP,Imperial Petroleum Inc. - Common Shares,normal,screening

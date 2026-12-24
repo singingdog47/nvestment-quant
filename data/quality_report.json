@@ -1,26 +1,26 @@
 {
   "run_status": "ok",
   "failure_reason": null,
-  "generated_at_utc": "2026-12-23T14:55:54.491323+00:00",
+  "generated_at_utc": "2026-12-24T14:52:53.484363+00:00",
   "mode": "v1.3: official universe cross-check + full-universe TradingView snapshot + concentration guard",
-  "universe_count": 9500,
+  "universe_count": 9498,
   "universe_by_market": {
     "JP": 3689,
-    "US": 5811
+    "US": 5809
   },
   "universe_errors": [],
-  "price_ok_count": 8619,
-  "price_missing_count": 881,
-  "price_missing_rate": 0.09273684210526316,
-  "eligible_count": 5202,
-  "data_retrieved_at_utc": "2026-12-23T14:55:53.421994+00:00",
+  "price_ok_count": 8615,
+  "price_missing_count": 883,
+  "price_missing_rate": 0.09296694040850706,
+  "eligible_count": 5204,
+  "data_retrieved_at_utc": "2026-12-24T14:52:51.900199+00:00",
   "price_timestamp_status": "unverified_exact_exchange_timestamp",
   "fundamental_status": {
-    "ok": 4824,
-    "partial": 355,
+    "ok": 4832,
+    "partial": 349,
     "missing": 23
   },
-  "scored_count": 5195,
+  "scored_count": 5197,
   "settings": {
     "output_top_n": 100,
     "max_tickers": 0,
