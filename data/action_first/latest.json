@@ -1,14 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-25T06:26:43.900648+00:00",
+  "generated_at_utc": "2026-12-25T18:50:17.981047+00:00",
   "risk_level": "UNVERIFIED",
   "market_decision": "VERIFY_DATA",
   "risk_drivers": [],
-  "verified_feeds": [
-    "NASDAQ",
-    "SP500",
-    "VIX"
-  ],
+  "verified_feeds": [],
   "feeds": {
     "NIKKEI_FUT": {
       "name": "NIKKEI_FUT",
@@ -16,41 +12,35 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:14:55+00:00",
-      "age_minutes": 731.8,
+      "age_minutes": 1475.4,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
+      "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T19:15:59+00:00",
-      "age_minutes": 670.7,
-      "price": 25187.15,
-      "previous_close": 24420.18,
-      "change_pct": 3.141
+      "age_minutes": 1414.3,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
+      "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:41:06+00:00",
-      "age_minutes": 705.6,
-      "price": 7430.93,
-      "previous_close": 7196.6,
-      "change_pct": 3.256
+      "age_minutes": 1449.2,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
+      "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:15:00+00:00",
-      "age_minutes": 731.7,
-      "price": 14.82,
-      "previous_close": 17.39,
-      "change_pct": -14.779
+      "age_minutes": 1475.3,
+      "reason": "stale or future timestamp; excluded from decisions"
     }
   },
   "recommended_actions": [
