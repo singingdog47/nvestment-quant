@@ -1,7 +1,7 @@
 ﻿source,status,fetched_at,records,error,source_tier
-TDnet,not_implemented,2026-12-25T02:37:12+00:00,0,Authorised TDnet feed not configured; disclosure coverage unverified,primary
-EDINET,ok,2026-12-25T02:37:12+00:00,14,,primary
-SEC,ok,2026-12-25T02:37:15+00:00,31,,primary
-CompanyIR,missing,2026-12-25T02:37:18+00:00,0,official pages checked=0/62; not full disclosure coverage | ,primary
-NewsRSS,ok,2026-12-25T02:37:18+00:00,59,,secondary
-yfinance,ok,2026-12-25T02:37:43+00:00,79,,secondary
+TDnet,not_implemented,2026-12-25T14:49:41+00:00,0,Authorised TDnet feed not configured; disclosure coverage unverified,primary
+EDINET,ok,2026-12-25T14:49:41+00:00,14,,primary
+SEC,ok,2026-12-25T14:49:45+00:00,31,,primary
+CompanyIR,missing,2026-12-25T14:49:46+00:00,0,official pages checked=0/62; not full disclosure coverage | ,primary
+NewsRSS,ok,2026-12-25T14:49:46+00:00,60,,secondary
+yfinance,ok,2026-12-25T14:50:02+00:00,79,,secondary

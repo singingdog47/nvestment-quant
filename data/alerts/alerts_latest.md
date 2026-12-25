@@ -1,55 +1,53 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-25T02:37:44+00:00
+Generated: 2026-12-25T14:50:03+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
 - WARNING: 3
-- WATCH: 17
+- WATCH: 16
 - INFO: 0
 
 ## Alerts
+- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [東京海上ホールディングス]: 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース
+  - New company event detected for 東京海上ホールディングス.
 - **WARNING** DATA_QUALITY/NOT_ACTIONABLE: Data quality blocks investment conclusions
   - Data quality is not actionable; missing data must not be converted into buy/sell conclusions.
-- **WARNING** LIQUIDITY/LIQUIDITY_WEAK: Market liquidity is weak
-  - Liquidity component fell below 25/100.
 - **WARNING** LIQUIDITY/THIN_LIQUIDITY: Thin liquidity flag active
   - Market Regime Engine reports thin_liquidity_flag=true.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ANYCOLORの新プロジェクト「SHICS」より、バーチャルボーイズグループ「SKI:PHIX」のデビュー記念グッズの販売が決定！ - PR TIMES
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ChroNoiR ニューシングルのタイトルが「白夜城」に決定！ジャケット写真、収録内容、店舗別オリジナル特典デザインを一挙公開！ | ANYCOLOR株式会社のプレスリリース - PR TIMES
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: au以外でも使える？ 写真は送れる？ 「INFOBAR ZERO」でできること、できないこと - Spark Journal by KDDI
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ショップチャンネル、30周年イヤーはいよいよクライマックスへ！ - Excite エキサイト
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、「INFOBAR ZERO」の海外展開を目指すと発表 - CNET Japan
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: インフラ点検のドローン拠点で、茂みのヒグマを発見。KDDIスマートドローン、北海道で常設ドローンポートによるクマの定期パトロールを推進 - デジコン
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 世界の通信政策分析から変化の兆しを読み解く 経営判断を支えるシンクタンク部門の専門性 - 株式会社KDDI総合研究所
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDIが示す勤務間インターバル定着の道 導入義務化に高いハードル - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、「INFOBAR ZERO」発売 通話・SMS特化の“ダムフォン” - Impress Watch
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDIとVNPT、ベトナムでデジタルモバイルブランド提供開始［日系］ - VIETJOベトナムニュース
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステム開発の「工場化」 - ZDNET Japan
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 【バレー】NEC川崎にアウェイで2連勝のAstemo・上坂瑠子主将「全員で役割を全うできた」SV女子（バレーボールマガジン） - Yahoo!ニュース
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: AWS re:Invent 2025 参加レポート - NEC
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: テクノロジーの社会実装を加速するNECの技術戦略 ～「革新」と「安心」の未来へ～ - NEC wisdom
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: マーケット速報 - 山陽新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 信頼できるAIで、事業は進化する : BluStellar AI - NEC
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ 様 「ほくぎんスポーツ応援定期預金」実施についてのお知らせ - カターレ富山公式ウェブサイト
   - New company event detected for ほくほくフィナンシャルグループ.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 2024年度「科学研究費助成事業」304件（6億3635万円）が採択 ｜明治大学 - Meiji NOW
-  - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンクカンパニー（2585）、2027年3月期は増産+20％、増収+37％、営業増益+22％を目指す - ログミーFinance
-  - New company event detected for ライフドリンク カンパニー.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: マーケット速報 - 山陽新聞
-  - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 北海道の食文化と大地に根ざした工芸が集結。日本橋三越本店「北海道展 2027」1月7日（木）から開催 - PR TIMES
-  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ[8377]：コーポレート・ガバナンスに関する報告書 2026/12/25 2026年12月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for ほくほくフィナンシャルグループ.
 - **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: IPF JAPAN 2026で発見した！ゴム関連企業の技術・製品／信越化学工業 - ゴム報知新聞ＮＥＸＴ
   - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: $信越化学工業 (ADR) (SHECY.US)$ 中国以外で希土類を保有しているのは一部のみ。99.99%の純度まで精製できないなら、残りは単に土や砂を採掘しているに過ぎない。 $クリティカル・メタルズ (CRML.US)$$USA・レア・アース (USAR.US)$$リアロイズ (ALOY.US)$$エナ - Moomoo
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業、2027年3月期1Qは営業利益+4%。半導体は+23%増益、塩ビは▲34%、綱引きの決算をどう捉える？ - LIMO | くらしとお金の経済メディア
   - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上HD（8766）、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - ログミーFinance
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングスが「1株→15株」の株式分割を発表、最低投資額は70万円台から5万円台に。上場来初の株主優待も同時導入 - LIMO | くらしとお金の経済メディア
   - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 設備保全DXのM2X、東京海上ホールディングスと資本業務提携 | 株式会社M2Xのプレスリリース - PR TIMES
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス主役へ 「光でなければ成り立たない」 - 日経テックフォーサイト - 日本経済新聞
-  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 【株式】ソニーグループが続落 水戸証券は投資判断を「A」から「B+」に格下げ - gamebiz【ゲームビズ】
+  - New company event detected for 水戸証券.
+- **WATCH** LIQUIDITY/LIQUIDITY_SOFT: Market liquidity is soft
+  - Liquidity component fell below 40/100.
 
 ## Governance
 - Alerts are deterministic exception flags, not buy/sell signals.

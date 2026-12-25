@@ -51,13 +51,13 @@ code,ticker,name,source,document_id,filed_date,status,net_sales_jpy,operating_in
 9697,9697.T,"CAPCOM CO.,LTD.",watchlist,,,missing,0,0,0,0,0,0
 6561,6561.T,HANATOUR JAPAN,watchlist,S100XU2F,2026-03-26,complete,1,1,1,1,1,1
 575A,575A.T,"MAEZAWA Holdings CO.,LTD.",screening,,,missing,0,0,0,0,0,0
-8704,8704.T,"TRADERS HOLDINGS CO.,LTD.",screening,,,missing,0,0,0,0,0,0
 6196,6196.T,"Strike Group Co.,Ltd.",screening,S100ZO9B,2026-12-16,complete,1,1,1,1,1,1
-8624,8624.T,"Ichiyoshi Securities Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
 4595,4595.T,"MIZUHO MEDY CO.,LTD.",screening,,,missing,0,0,0,0,0,0
-3252,3252.T,"JINUSHI Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
+8624,8624.T,"Ichiyoshi Securities Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
+8704,8704.T,"TRADERS HOLDINGS CO.,LTD.",screening,,,missing,0,0,0,0,0,0
 6927,6927.T,"Helios Techno Holding Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
+3252,3252.T,"JINUSHI Co.,Ltd.",screening,,,missing,0,0,0,0,0,0
 8707,8707.T,"IwaiCosmo Holdings,Inc.",screening,S100YG9I,2026-06-23,partial,0,1,1,1,1,1
-8892,8892.T,ES-CON JAPAN Ltd.,screening,,,missing,0,0,0,0,0,0
 5351,5351.T,"SHINAGAWA REFRA CO.,LTD.",screening,S100YFV6,2026-06-22,complete,1,1,1,1,1,1
+8892,8892.T,ES-CON JAPAN Ltd.,screening,,,missing,0,0,0,0,0,0
 4771,4771.T,"F&M CO.,LTD.",screening,,,missing,0,0,0,0,0,0

@@ -1,17 +1,17 @@
 # Market Regime v1.5
 
 - Label: **NEUTRAL**
-- Score: **56.77**
+- Score: **57.22**
 - Confidence: **1.0**
 - Actionable: **True**
 - Data status: **ok**
 - Flags: THIN_LIQUIDITY
 
 ## Components
-- trend: 61.57730975520832
+- trend: 61.19196511834816
 - stress: 79.77750022888183
-- participation: 44.20487521764365
-- liquidity: 23.78156689114317
+- participation: 44.72264129047232
+- liquidity: 26.85166278568113
 - positioning: 59.422081278935224
 
 ## SQ execution overlay
@@ -39,9 +39,9 @@
   "treasury_volatility_is_ice_move": false,
   "breadth_n": 9498,
   "breadth_status": "ok",
-  "breadth_source_as_of_utc": "2026-12-24T14:52:51.900199+00:00",
+  "breadth_source_as_of_utc": "2026-12-25T14:48:58.642514+00:00",
   "nfci": -0.438,
-  "volume_ratio20_mean": 0.26788917227857934,
+  "volume_ratio20_mean": 0.3446415696420282,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22
@@ -61,8 +61,8 @@
   },
   "base_weighted_coverage": 1.0,
   "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-  "jpx_official_turnover_date": "2026-12-24",
-  "jpx_official_turnover_million_jpy": 6014408.0,
+  "jpx_official_turnover_date": "2026-12-25",
+  "jpx_official_turnover_million_jpy": 4819125.0,
   "jpx_official_turnover_status": "ok"
 }
 

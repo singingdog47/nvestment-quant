@@ -4,21 +4,21 @@
 
 **今日は売買判断を止め、データ品質の確認を優先します。**
 
-市場レジームは**NEUTRAL**、総合スコアは56.3です。
-地合いの分類は変わっていませんが、流動性が前回より低下しています。VIXは落ち着いている一方、売買の厚みは弱めです。指数が穏やかでも、個別株では値が飛びやすい状態です。
+市場レジームは**NEUTRAL**、総合スコアは57.2です。
+市場レジームは前回からほぼ横ばいです。VIXは落ち着いている一方、売買の厚みは弱めです。指数が穏やかでも、個別株では値が飛びやすい状態です。
 
 ## 前回から何が変わった？
 
-- 総合スコア：+2.3ポイント
-- トレンド：+12.9ポイント
-- 市場参加の広がり：+1.7ポイント
-- 流動性：-13.6ポイント
+- 総合スコア：+0.4ポイント
+- トレンド：-0.4ポイント
+- 市場参加の広がり：+0.5ポイント
+- 流動性：+3.1ポイント
 - 上位候補に大きな順位上昇はなく、新しい強いトレンドが出たというより、既存の選好が続いています。
 
 ## 今の相場を人間の言葉で
 
 日本はFinancialsが6銘柄。米国はShippingが6銘柄で、上位銘柄に偏りがあります。VIXは落ち着いている一方、売買の厚みは弱めです。指数が穏やかでも、個別株では値が飛びやすい状態です。
-米国債金利の実現ボラproxyは67パーセンタイルで、ICE MOVEとは別の公式米財務省データによる参考値です。
+米国債金利の実現ボラproxyは62パーセンタイルで、ICE MOVEとは別の公式米財務省データによる参考値です。
 同じテーマの上位銘柄を複数買うと、銘柄数が増えても実質的な分散にならない点に注意してください。
 
 ## SQ・短期需給
@@ -28,19 +28,19 @@ SQは短期需給の補助レイヤーです。銘柄ランキング、ファン
 
 ## 個別銘柄の需給
 
-監視対象の浮動株比率カバレッジは100.0%、空売り需給は21.5%、当日出来高比較は100.0%です。 例外観測はワークマン（TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER）、Wantedly,Inc（TIGHT_FLOAT|VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION）、DHT Holdings, Inc.（HIGH_FLOAT_TURNOVER|SHORT_CROWDING）、Carter Bankshares, Inc. - Common Stock（SHORT_CROWDING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
+監視対象の浮動株比率カバレッジは100.0%、空売り需給は21.5%、当日出来高比較は100.0%です。 例外観測はワークマン（TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER）、LTC Properties, Inc. Common Stock（SHORT_CROWDING|SHORT_INTEREST_RISING）、DHT Holdings, Inc.（HIGH_FLOAT_TURNOVER|SHORT_CROWDING|SHORT_INTEREST_RISING）、Carter Bankshares, Inc. - Common Stock（SHORT_CROWDING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
 浮動株・出来高・空売りの観測は、銘柄ランキング、ファンダメンタルズ評価、投資仮説を変更しません。
 
 ## 今日の注意点
 
-- **WARNING** (株)三越伊勢丹ホールディングス【3099】：配当情報 - Yahoo!ファイナンス — 売買指示ではなく確認対象です。
-- **WARNING** 訂正有価証券届出書（参照方式） — 売買指示ではなく確認対象です。
-- **WARNING** SEC 6-K filing — 売買指示ではなく確認対象です。
-- **WARNING** SEC 8-K filing — 売買指示ではなく確認対象です。
+- **WARNING** 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース — 売買指示ではなく確認対象です。
+- **WARNING** Data quality blocks investment conclusions — 売買指示ではなく確認対象です。
+- **WARNING** Thin liquidity flag active — 売買指示ではなく確認対象です。
+- **WATCH** ChroNoiR ニューシングルのタイトルが「白夜城」に決定！ジャケット写真、収録内容、店舗別オリジナル特典デザインを一挙公開！ | ANYCOLOR株式会社のプレスリリース - PR TIMES — 売買指示ではなく確認対象です。
 
 ## 調査の入口
 
-- 日本：MAEZAWA Holdings CO.,LTD.、TRADERS HOLDINGS CO.,LTD.、Strike Group Co.,Ltd.、Ichiyoshi Securities Co.,Ltd.
+- 日本：MAEZAWA Holdings CO.,LTD.、Mito Securities Co.,Ltd.、Strike Group Co.,Ltd.、MIZUHO MEDY CO.,LTD.
 - 米国：LTC Properties, Inc. Common Stock、DHT Holdings, Inc.、Scorpio Tankers Inc. Common Shares、Carter Bankshares, Inc. - Common Stock
 
 上記は買いリストではありません。現在価格、最新決算、開示、保有資産との重複を確認するための調査対象です。
@@ -57,15 +57,15 @@ SQは短期需給の補助レイヤーです。銘柄ランキング、ファン
 <!-- PAYPAY_SWING_START -->
 ## PayPay Swing
 
-- 監視判定: **REVIEW_LEADER** — スタンダードが74.2点、2位との差15.8点。週次レビュー候補
-- 上位: スタンダード 74.2 / テクノロジー 58.4 / 金（ゴールド） 34.8
+- 監視判定: **REVIEW_LEADER** — スタンダードが74.4点、2位との差16.1点。週次レビュー候補
+- 上位: スタンダード 74.4 / テクノロジー 58.2 / ビットコイン 35.7
 - 数か月スイングのため日次は監視、週次でまとめて再評価。WAITを常に有効な選択肢とします。
 - 暗号資産コースはスプレッド負担をコストスコアに反映しています。
 <!-- PAYPAY_SWING_END -->
 
 ## 判断の確からしさ
 
-データ品質は66.9%。9498銘柄中5197銘柄を採点し、価格欠損率は9.3%です。
+データ品質は66.9%。9498銘柄中5204銘柄を採点し、価格欠損率は9.3%です。
 公式財務データが不足する場合は、証券会社画面と企業の公式開示を確認するまで注文しません。
 
-生成時刻（UTC）：2026-12-24T14:55:11+00:00
+生成時刻（UTC）：2026-12-25T14:50:59+00:00

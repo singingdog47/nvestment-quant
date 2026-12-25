@@ -6,12 +6,12 @@ Generated quality score: **0.669** / actionable=False
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-25T02:36:28+00:00",
-  "generated_at_utc": "2026-12-25T02:36:28+00:00",
+  "generated_at": "2026-12-25T14:49:00+00:00",
+  "generated_at_utc": "2026-12-25T14:49:00+00:00",
   "date_jst": "2026-12-25",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 56.77,
+  "regime_score": 57.22,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -30,10 +30,10 @@ Generated quality score: **0.669** / actionable=False
     "THIN_LIQUIDITY"
   ],
   "components": {
-    "trend": 61.57730975520832,
+    "trend": 61.19196511834816,
     "stress": 79.77750022888183,
-    "participation": 44.20487521764365,
-    "liquidity": 23.78156689114317,
+    "participation": 44.72264129047232,
+    "liquidity": 26.85166278568113,
     "positioning": 59.422081278935224
   },
   "evidence": {
@@ -49,9 +49,9 @@ Generated quality score: **0.669** / actionable=False
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9498,
     "breadth_status": "ok",
-    "breadth_source_as_of_utc": "2026-12-24T14:52:51.900199+00:00",
+    "breadth_source_as_of_utc": "2026-12-25T14:48:58.642514+00:00",
     "nfci": -0.438,
-    "volume_ratio20_mean": 0.26788917227857934,
+    "volume_ratio20_mean": 0.3446415696420282,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -71,8 +71,8 @@ Generated quality score: **0.669** / actionable=False
     },
     "base_weighted_coverage": 1.0,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
-    "jpx_official_turnover_date": "2026-12-24",
-    "jpx_official_turnover_million_jpy": 6014408.0,
+    "jpx_official_turnover_date": "2026-12-25",
+    "jpx_official_turnover_million_jpy": 4819125.0,
     "jpx_official_turnover_status": "ok"
   },
   "execution_overlay": {
@@ -94,7 +94,7 @@ Generated quality score: **0.669** / actionable=False
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60359.37890625,
+        "spot": 60245.0390625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -150,7 +150,7 @@ Generated quality score: **0.669** / actionable=False
 
 ## Integration health
 {
-  "generated_at": "2026-12-25T02:37:43+00:00",
+  "generated_at": "2026-12-25T14:50:02+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -161,25 +161,25 @@ Generated quality score: **0.669** / actionable=False
     "v1_3_screening": {
       "status": "ok",
       "path": "data/screening_latest.csv",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_screening_full": {
       "status": "ok",
       "path": "data/screening_full.csv.gz",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_quality": {
       "status": "ok",
       "path": "data/quality_report.json",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "v1_3_daily_report": {
       "status": "ok",
       "path": "data/daily_report.md",
-      "age_hours": 0.03,
+      "age_hours": 0.02,
       "stale_limit_hours": 36
     },
     "fundamentals": {
@@ -197,13 +197,13 @@ Generated quality score: **0.669** / actionable=False
 - EDINET: ok / records=14 / tier=primary
 - SEC: ok / records=31 / tier=primary
 - CompanyIR: missing / records=0 / tier=primary / official pages checked=0/62; not full disclosure coverage | 
-- NewsRSS: ok / records=59 / tier=secondary
+- NewsRSS: ok / records=60 / tier=secondary
 - yfinance: ok / records=79 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
 # Daily Quant Report
 
-- Data retrieved (UTC): 2026-12-24T14:52:51.900199+00:00
+- Data retrieved (UTC): 2026-12-25T14:48:58.642514+00:00
 - Price basis: TradingView scanner close; exact exchange timestamp unavailable.
 - This report is for research. A high score is not a buy signal.
 
@@ -239,26 +239,26 @@ Generated quality score: **0.669** / actionable=False
 
 | Market | Mkt Rank | Ticker | Name | Theme | Raw score | Cross-mkt pct | Daily change |
 |---|---:|---|---|---|---:|---:|---|
-| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 79.9 | 100.0 | unchanged |
-| JP | 2 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 74.7 | 99.9 | unchanged |
-| JP | 3 | 6196.T | Strike Group Co.,Ltd. | Other | 74.1 | 99.9 | unchanged |
-| JP | 4 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.8 | 99.8 | unchanged |
+| JP | 1 | 575A.T | MAEZAWA Holdings CO.,LTD. | Other | 80.0 | 100.0 | unchanged |
+| JP | 2 | 8622.T | Mito Securities Co.,Ltd. | Financials | 74.5 | 99.9 | unchanged |
+| JP | 3 | 6196.T | Strike Group Co.,Ltd. | Other | 74.2 | 99.9 | unchanged |
+| JP | 4 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 74.1 | 99.8 | unchanged |
 | JP | 5 | 6750.T | ELECOM CO.,LTD. | Other | 73.8 | 99.8 | unchanged |
-| JP | 6 | 8622.T | Mito Securities Co.,Ltd. | Financials | 73.8 | 99.7 | unchanged |
-| JP | 7 | 4595.T | MIZUHO MEDY CO.,LTD. | Other | 73.4 | 99.7 | unchanged |
-| JP | 9 | 3252.T | JINUSHI Co.,Ltd. | Other | 72.7 | 99.6 | unchanged |
-| JP | 10 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 72.7 | 99.5 | unchanged |
-| JP | 12 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 71.5 | 99.4 | unchanged |
-| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 83.8 | 100.0 | unchanged |
-| US | 2 | DHT | DHT Holdings, Inc. | Shipping | 82.8 | 100.0 | unchanged |
+| JP | 6 | 8624.T | Ichiyoshi Securities Co.,Ltd. | Financials | 73.7 | 99.7 | unchanged |
+| JP | 7 | 8704.T | TRADERS HOLDINGS CO.,LTD. | Other | 73.7 | 99.7 | unchanged |
+| JP | 9 | 6927.T | Helios Techno Holding Co.,Ltd. | Other | 72.6 | 99.6 | unchanged |
+| JP | 10 | 3252.T | JINUSHI Co.,Ltd. | Other | 72.4 | 99.5 | unchanged |
+| JP | 11 | 8707.T | IwaiCosmo Holdings,Inc. | Other | 71.5 | 99.5 | unchanged |
+| US | 1 | LTC | LTC Properties, Inc. Common Stock | Other | 84.0 | 100.0 | unchanged |
+| US | 2 | DHT | DHT Holdings, Inc. | Shipping | 82.7 | 100.0 | unchanged |
 | US | 3 | STNG | Scorpio Tankers Inc. Common Shares | Shipping | 82.6 | 99.9 | unchanged |
 | US | 5 | CARE | Carter Bankshares, Inc. - Common Stock | Financials | 81.9 | 99.9 | unchanged |
 | US | 7 | TRMD | TORM plc - Class A Common Stock | Other | 80.9 | 99.8 | unchanged |
 | US | 9 | TEN | Tsakos Energy Navigation Ltd Common Shares | Other | 80.4 | 99.8 | unchanged |
 | US | 10 | NHI | National Health Investors, Inc. Common Stock | Other | 80.2 | 99.7 | unchanged |
 | US | 11 | CMBT | CMB.TECH NV Ordinary Shares | Other | 78.9 | 99.7 | unchanged |
-| US | 12 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 78.8 | 99.7 | unchanged |
-| US | 13 | MCHB | Mechanics Bancorp - Class A Common Stock | Financials | 78.6 | 99.6 | new_entry |
+| US | 12 | MCHB | Mechanics Bancorp - Class A Common Stock | Financials | 78.6 | 99.7 | unchanged |
+| US | 13 | MRP | Millrose Properties, Inc. Class A Common Stock | Other | 78.6 | 99.6 | unchanged |
 
 ## Required manual checks before an order
 
@@ -272,7 +272,6 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
-- [CRITICAL] 8377 ほくほくフィナンシャルグループ | Mon, 07 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Thu, 24 Dec 2026 | mna | ほくほくフィナンシャルグループ[8377]：連結子会社による孫会社の吸収合併に関するお知らせ 2026年12月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE5aeUN2aGRDYnZqSWZNNmgyNDZtdElSaHdOSkkyUXhjNUQwSVpvdGJFbWw5emVLd2JkTUtjTVhsNXJCTzBqSDRwWS1TdXlXbXoyVWdUN3Iwbm1sQjNUSHJQRFJVRXhldnpSUHc?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Tue, 15 Dec 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5
 - [CRITICAL] 8622 水戸証券 | Tue, 28 Apr 2026 | earnings | 水戸証券[8622]：2026年３月期決算短信〔日本基準〕(非連結) 2026年4月28日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UWpSZ2ZPQk5zd0k2Y0lfMzZuZUx3TTVLT2kxY000UElhaEc2MmViNEc2Zl9SZ2hIYVVHTmtfSTd3Uk9DVmdmM050WlJhcUFpVktoYjk2c1FSM3VmcWV5bklLQXg4OFFVX2c?oc=5
@@ -321,6 +320,7 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] 3563 FOOD & LIFE COMPANIES | 2026-12-23 | filing | 訂正発行登録書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQ3R
 - [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-24 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQKT
 - [HIGH] 1967 YAMATO CORPORATION | 2026-12-24 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQKN
+- [HIGH] 8766 東京海上ホールディングス | Sun, 06 Dec 2026 | dividend | 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMif0FVX3lxTFBBbmVkblRmU3BKeHZzX0pPSm1qb0NiN0s4ZWlGSWtHMWgxdUhMYWVVekRXQXVuSjBPdEY0Yl9hWFNuM0huY2I2QnFPaUtWeHYwU2Z4QlYwdGcyVEFCbFYyYTRhZ293N2NRcGVjVjhJeFFETmE3QW5NV2RkU1RjZTQ?oc=5
 - [HIGH] 3099 三越伊勢丹ホールディングス | Thu, 12 Nov 2026 | dividend | (株)三越伊勢丹ホールディングス【3099】：配当情報 - Yahoo!ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUllPOGcyWnJkM2NJNDhVRzlNZXc3T1ZtZlphMHJBMTBmVjdhUWxNcExZb1BRWTM3M1hPWkpXMXBEaWpNT25BTTRRdHFWSTBkTU1HTDhVSGtsOUdxYnc?oc=5
 
 ## Mandatory AI rules
