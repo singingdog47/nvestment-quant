@@ -1,11 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-24T20:44:53.430677+00:00",
-  "risk_level": "NORMAL",
-  "market_decision": "NO_FORCED_TRADE",
+  "generated_at_utc": "2026-12-25T02:41:13.621658+00:00",
+  "risk_level": "UNVERIFIED",
+  "market_decision": "VERIFY_DATA",
   "risk_drivers": [],
   "verified_feeds": [
-    "NIKKEI_FUT",
     "NASDAQ",
     "SP500",
     "VIX"
@@ -15,12 +14,10 @@
       "name": "NIKKEI_FUT",
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "OK",
+      "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:14:55+00:00",
-      "age_minutes": 150.0,
-      "price": 60955.0,
-      "previous_close": 61415.0,
-      "change_pct": -0.749
+      "age_minutes": 506.3,
+      "reason": "stale or future timestamp; excluded from decisions"
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -28,7 +25,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-24T19:15:59+00:00",
-      "age_minutes": 88.9,
+      "age_minutes": 445.2,
       "price": 25187.15,
       "previous_close": 24420.18,
       "change_pct": 3.141
@@ -39,7 +36,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-24T18:41:06+00:00",
-      "age_minutes": 123.8,
+      "age_minutes": 480.1,
       "price": 7430.93,
       "previous_close": 7196.6,
       "change_pct": 3.256
@@ -50,14 +47,15 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-24T18:15:00+00:00",
-      "age_minutes": 149.9,
+      "age_minutes": 506.2,
       "price": 14.82,
       "previous_close": 17.39,
       "change_pct": -14.779
     }
   },
   "recommended_actions": [
-    "新規注文はPF・最新株価・会社情報の別検証を条件に判断"
+    "データ未確認。安全と断定しない",
+    "板・取引所の先物・信頼できる現在値で照合"
   ],
   "execution": "ADVISORY_ONLY",
   "private_portfolio_used": false,
