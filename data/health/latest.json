@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-25T02:38:03.069882+00:00",
+  "generated_at_utc": "2026-12-25T19:27:01.437139+00:00",
   "mode": "OBSERVATION_ONLY",
   "overall_status": "ACTION_REQUIRED",
   "incident_signature": "2ae1d1f42e9c27e9",
@@ -67,7 +67,7 @@
     },
     "pipeline": {
       "status": "HEALTHY",
-      "as_of_date": "2026-12-24"
+      "as_of_date": "2026-12-25"
     },
     "shadow_v2": {
       "status": "ARCHIVED",
