@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-25T02:41:13.621658+00:00",
+  "generated_at_utc": "2026-12-25T06:26:43.900648+00:00",
   "risk_level": "UNVERIFIED",
   "market_decision": "VERIFY_DATA",
   "risk_drivers": [],
@@ -16,7 +16,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:14:55+00:00",
-      "age_minutes": 506.3,
+      "age_minutes": 731.8,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "NASDAQ": {
@@ -25,7 +25,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-24T19:15:59+00:00",
-      "age_minutes": 445.2,
+      "age_minutes": 670.7,
       "price": 25187.15,
       "previous_close": 24420.18,
       "change_pct": 3.141
@@ -36,7 +36,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-24T18:41:06+00:00",
-      "age_minutes": 480.1,
+      "age_minutes": 705.6,
       "price": 7430.93,
       "previous_close": 7196.6,
       "change_pct": 3.256
@@ -47,7 +47,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
       "as_of_utc": "2026-12-24T18:15:00+00:00",
-      "age_minutes": 506.2,
+      "age_minutes": 731.7,
       "price": 14.82,
       "previous_close": 17.39,
       "change_pct": -14.779
