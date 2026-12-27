@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-25T18:50:17.981047+00:00",
+  "generated_at_utc": "2026-12-27T19:54:22.391825+00:00",
   "risk_level": "UNVERIFIED",
   "market_decision": "VERIFY_DATA",
   "risk_drivers": [],
@@ -12,7 +12,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:14:55+00:00",
-      "age_minutes": 1475.4,
+      "age_minutes": 4419.5,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "NASDAQ": {
@@ -21,7 +21,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T19:15:59+00:00",
-      "age_minutes": 1414.3,
+      "age_minutes": 4358.4,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
@@ -30,7 +30,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:41:06+00:00",
-      "age_minutes": 1449.2,
+      "age_minutes": 4393.3,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
@@ -39,7 +39,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:15:00+00:00",
-      "age_minutes": 1475.3,
+      "age_minutes": 4419.4,
       "reason": "stale or future timestamp; excluded from decisions"
     }
   },
