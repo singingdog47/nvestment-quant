@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-25T14:49:37+00:00",
+  "fetched_at": "2026-12-28T02:11:32+00:00",
   "source": "data/screening_full.csv.gz",
   "n": 9498,
   "source_as_of_utc": "2026-12-25T14:48:58.642514+00:00",
   "source_date_jst": "2026-12-25",
-  "business_age_days": 0,
+  "business_age_days": 1,
   "pct_positive_return_1m": 0.616920041777881,
   "pct_positive_return_3m": 0.31855634211442496,
   "pct_positive_return_6m": 0.4080306371126842,

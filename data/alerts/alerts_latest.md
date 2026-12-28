@@ -1,51 +1,59 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-25T14:50:03+00:00
+Generated: 2026-12-28T02:12:13+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 3
-- WATCH: 16
+- WARNING: 2
+- WATCH: 21
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_DIVIDEND [東京海上ホールディングス]: 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース
-  - New company event detected for 東京海上ホールディングス.
 - **WARNING** DATA_QUALITY/NOT_ACTIONABLE: Data quality blocks investment conclusions
   - Data quality is not actionable; missing data must not be converted into buy/sell conclusions.
 - **WARNING** LIQUIDITY/THIN_LIQUIDITY: Thin liquidity flag active
   - Market Regime Engine reports thin_liquidity_flag=true.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ChroNoiR ニューシングルのタイトルが「白夜城」に決定！ジャケット写真、収録内容、店舗別オリジナル特典デザインを一挙公開！ | ANYCOLOR株式会社のプレスリリース - PR TIMES
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：決算情報 - Yahoo!ファイナンス
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじから「にじいろクローゼット もこもこスタイル」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - PR TIMES
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ショップチャンネル、30周年イヤーはいよいよクライマックスへ！ - Excite エキサイト
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじから「開運!?Oriens福袋 2027」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - ANYCOLOR株式会社
+  - New company event detected for ANYCOLOR.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：株主優待 - Yahoo!ファイナンス
   - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、「INFOBAR ZERO」の海外展開を目指すと発表 - CNET Japan
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: FOOD & LIFE COMPANIES（3563）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
+  - New company event detected for FOOD & LIFE COMPANIES.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: ＫＤＤＩ(株)【9433】：株主優待 - Yahoo!ファイナンス
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 世界の通信政策分析から変化の兆しを読み解く 経営判断を支えるシンクタンク部門の専門性 - 株式会社KDDI総合研究所
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: au/KDDI、スーパーGTとスーパーフォーミュラサポートチームファン感謝祭 坪井翔/山下健太選手や小林可夢偉/小林利徠斗選手らと交流 - Car Watch
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: KDDI、「INFOBAR ZERO」発売 通話・SMS特化の“ダムフォン” - Impress Watch
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 【バレー】NEC川崎にアウェイで2連勝のAstemo・上坂瑠子主将「全員で役割を全うできた」SV女子（バレーボールマガジン） - Yahoo!ニュース
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始 - NEC
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: テクノロジーの社会実装を加速するNECの技術戦略 ～「革新」と「安心」の未来へ～ - NEC wisdom
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 群馬グリーンウイングス vs. NECレッドロケッツ川崎(12/26) 女子 東地区 第10節 【限定】大同生命SVリーグ 2026-27｜視聴画面 - J Sports オンデマンド
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 信頼できるAIで、事業は進化する : BluStellar AI - NEC
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: AWS Ambassador Global Summit 2025 - NEC
   - New company event detected for NEC.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ 様 「ほくぎんスポーツ応援定期預金」実施についてのお知らせ - カターレ富山公式ウェブサイト
-  - New company event detected for ほくほくフィナンシャルグループ.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: ほくほくフィナンシャルグループ[8377]：コーポレート・ガバナンスに関する報告書 2026/12/25 2026年12月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  - New company event detected for ほくほくフィナンシャルグループ.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: IPF JAPAN 2026で発見した！ゴム関連企業の技術・製品／信越化学工業 - ゴム報知新聞ＮＥＸＴ
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業、2027年3月期1Qは営業利益+4%。半導体は+23%増益、塩ビは▲34%、綱引きの決算をどう捉える？ - LIMO | くらしとお金の経済メディア
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングスが「1株→15株」の株式分割を発表、最低投資額は70万円台から5万円台に。上場来初の株主優待も同時導入 - LIMO | くらしとお金の経済メディア
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 【株式】ソニーグループが続落 水戸証券は投資判断を「A」から「B+」に格下げ - gamebiz【ゲームビズ】
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 「KT App 2026-27年末年始キャンペーン」開催！人気タイトルのグッズが満載のプレゼント＆KT Appくじ、連携ウィークリーミッションポイントも期間限定で2倍に - コーエーテクモゲームス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: コーエーテクモホールディングス[3635]の株価・株主優待など。 - 日本経済新聞
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: (株)コーエーテクモホールディングス【3635】：株主優待 - Yahoo!ファイナンス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンク カンパニー（2585）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
+  - New company event detected for ライフドリンク カンパニー.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: (株)三越伊勢丹ホールディングス【3099】：株主優待 - Yahoo!ファイナンス
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券（8622）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
   - New company event detected for 水戸証券.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: マーケット速報 - 山陽新聞
+  - New company event detected for 水戸証券.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券(株)【8622】：決算情報 - Yahoo!ファイナンス
+  - New company event detected for 水戸証券.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス(株)【6965】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 特集「謎多き浜ホト」まとめ読み 光でゲームチェンジ - 日本経済新聞
+  - New company event detected for 浜松ホトニクス.
 - **WATCH** LIQUIDITY/LIQUIDITY_SOFT: Market liquidity is soft
   - Liquidity component fell below 40/100.
 

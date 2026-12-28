@@ -1,23 +1,23 @@
 # Market Regime v1.5
 
 - Label: **NEUTRAL**
-- Score: **57.22**
+- Score: **56.26**
 - Confidence: **1.0**
 - Actionable: **True**
 - Data status: **ok**
 - Flags: THIN_LIQUIDITY
 
 ## Components
-- trend: 61.19196511834816
+- trend: 58.49509933362043
 - stress: 79.77750022888183
 - participation: 44.72264129047232
-- liquidity: 26.85166278568113
+- liquidity: 25.880670935320005
 - positioning: 59.422081278935224
 
 ## SQ execution overlay
 - Active: **False**
 - Next major SQ: **2027-03-12**
-- Days to SQ: **77**
+- Days to SQ: **74**
 - Execution caution: **0.0/15.0**
 - Confidence: **0.4**
 - Data status: **partial**
@@ -41,7 +41,7 @@
   "breadth_status": "ok",
   "breadth_source_as_of_utc": "2026-12-25T14:48:58.642514+00:00",
   "nfci": -0.438,
-  "volume_ratio20_mean": 0.3446415696420282,
+  "volume_ratio20_mean": 0.32036677338300024,
   "positioning_sources": {
     "jpx_raw_healthy": 4,
     "cftc_normalized_values": 22
