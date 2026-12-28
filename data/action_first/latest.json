@@ -1,19 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-27T19:54:22.391825+00:00",
-  "risk_level": "UNVERIFIED",
-  "market_decision": "VERIFY_DATA",
-  "risk_drivers": [],
-  "verified_feeds": [],
+  "generated_at_utc": "2026-12-28T02:16:18.606741+00:00",
+  "risk_level": "CAUTION",
+  "market_decision": "NO_FORCED_TRADE",
+  "risk_drivers": [
+    "日経円建て先物(CME)が-1.5%以下"
+  ],
+  "verified_feeds": [
+    "NIKKEI_FUT"
+  ],
   "feeds": {
     "NIKKEI_FUT": {
       "name": "NIKKEI_FUT",
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
-      "status": "UNVERIFIED",
-      "as_of_utc": "2026-12-24T18:14:55+00:00",
-      "age_minutes": 4419.5,
-      "reason": "stale or future timestamp; excluded from decisions"
+      "status": "OK",
+      "as_of_utc": "2026-12-28T02:06:06+00:00",
+      "age_minutes": 10.2,
+      "price": 60110.0,
+      "previous_close": 61415.0,
+      "change_pct": -2.125
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -21,7 +27,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T19:15:59+00:00",
-      "age_minutes": 4358.4,
+      "age_minutes": 4740.3,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "SP500": {
@@ -30,7 +36,7 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:41:06+00:00",
-      "age_minutes": 4393.3,
+      "age_minutes": 4775.2,
       "reason": "stale or future timestamp; excluded from decisions"
     },
     "VIX": {
@@ -39,13 +45,13 @@
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "UNVERIFIED",
       "as_of_utc": "2026-12-24T18:15:00+00:00",
-      "age_minutes": 4419.4,
+      "age_minutes": 4801.3,
       "reason": "stale or future timestamp; excluded from decisions"
     }
   },
   "recommended_actions": [
-    "データ未確認。安全と断定しない",
-    "板・取引所の先物・信頼できる現在値で照合"
+    "新規買いは期待値とリスクを再検討",
+    "保有銘柄の損失制限条件を点検"
   ],
   "execution": "ADVISORY_ONLY",
   "private_portfolio_used": false,
