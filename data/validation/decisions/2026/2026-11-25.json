@@ -79,6 +79,81 @@
   "market_regime": "DEFENSIVE",
   "model_version": "1.7.0",
   "outcomes": {
+    "1m": {
+      "average_benchmark_return": 0.015367104318078528,
+      "average_excess_return": -0.021039907483635555,
+      "average_return": -0.005672803165557028,
+      "benchmark_coverage_n": 5,
+      "evaluated_at": "2026-12-28T17:53:57+00:00",
+      "n": 5,
+      "symbols": [
+        {
+          "benchmark_return": 0.01538227160764949,
+          "benchmark_symbol": "SPY",
+          "end_price": 25.6299991607666,
+          "evaluated_price_date": "2026-12-28",
+          "excess_return": -0.12791690091661134,
+          "max_down": -0.11530470985019459,
+          "max_up": 0.0,
+          "rank": 1.0,
+          "return": -0.11253462930896185,
+          "start_price": 28.8799991607666,
+          "symbol": "CARE"
+        },
+        {
+          "benchmark_return": 0.01535469471752049,
+          "benchmark_symbol": "SPY",
+          "end_price": 45.434898376464844,
+          "evaluated_price_date": "2026-12-28",
+          "excess_return": 0.03434150069885211,
+          "max_down": -0.048309260489681316,
+          "max_up": 0.0496961954163726,
+          "rank": 2.0,
+          "return": 0.0496961954163726,
+          "start_price": 43.28385543823242,
+          "symbol": "LTC"
+        },
+        {
+          "benchmark_return": 0.01535469471752049,
+          "benchmark_symbol": "SPY",
+          "end_price": 82.38999938964844,
+          "evaluated_price_date": "2026-12-28",
+          "excess_return": 0.016196532982596823,
+          "max_down": -0.10279202206267601,
+          "max_up": 0.03731057499765256,
+          "rank": 3.0,
+          "return": 0.03155122770011731,
+          "start_price": 79.87000274658203,
+          "symbol": "STNG"
+        },
+        {
+          "benchmark_return": 0.01535469471752049,
+          "benchmark_symbol": "SPY",
+          "end_price": 24.350000381469727,
+          "evaluated_price_date": "2026-12-28",
+          "excess_return": 0.10008279802507469,
+          "max_down": -0.10581765799430276,
+          "max_up": 0.11543749274259518,
+          "rank": 4.0,
+          "return": 0.11543749274259518,
+          "start_price": 21.829999923706055,
+          "symbol": "DHT"
+        },
+        {
+          "benchmark_return": 0.015389165830181684,
+          "benchmark_symbol": "SPY",
+          "end_price": 23.190000534057617,
+          "evaluated_price_date": "2026-12-28",
+          "excess_return": -0.12790346820809007,
+          "max_down": -0.15116720177785625,
+          "max_up": 0.0,
+          "rank": 6.0,
+          "return": -0.11251430237790838,
+          "start_price": 26.1299991607666,
+          "symbol": "MRP"
+        }
+      ]
+    },
     "1w": {
       "average_benchmark_return": 0.06132787966329811,
       "average_excess_return": -0.039872018782944774,

@@ -1,6 +1,6 @@
 # Investment Quant Daily Integrated Report v2.13
 
-Generated (UTC): 2026-12-25T14:50:59+00:00
+Generated (UTC): 2026-12-28T17:55:18+00:00
 
 ## 1. 結論 / 今日の優先アクション
 - **WAIT / DATA QUALITY REVIEW**
@@ -11,11 +11,11 @@ Generated (UTC): 2026-12-25T14:50:59+00:00
 
 ## 2. 市場レジーム
 - Regime: **NEUTRAL**
-- Score: 57.22
+- Score: 56.3
 - Confidence: 1.0
 - Data status: ok
 - Actionability reasons: none
-- VIX: 14.819999694824219
+- VIX: 15.90999984741211
 - Treasury realized-vol proxy (not ICE MOVE): 79.29 bps annualized; percentile=0.6151
 - Flags: THIN_LIQUIDITY
 
@@ -24,14 +24,14 @@ Generated (UTC): 2026-12-25T14:50:59+00:00
 - Scope: public watchlist plus screening leaders; private portfolio excluded
 - Coverage: free-float=100.0%, short-interest=21.5%, current/average volume=100.0%
 - 用途は監視・執行注意・退出流動性の確認に限定し、銘柄順位・ファンダメンタルズ評価・投資仮説は変更しません。
+- [JP] 三越伊勢丹ホールディングス: VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION
 - [JP] ワークマン: TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER
+- [JP] Wantedly,Inc: TIGHT_FLOAT|VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION
 - [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING|SHORT_INTEREST_RISING
 - [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING|SHORT_INTEREST_RISING
 - [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING
 - [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING
-- [US] Mechanics Bancorp - Class A Common Stock: TIGHT_FLOAT|SHORT_CROWDING
 - [US] Millrose Properties, Inc. Class A Common Stock: SHORT_CROWDING
-- [US] Canadian Natural Resources Limited Common Stock: SHORT_CROWDING|SHORT_INTEREST_RISING
 
 ## 3a. 短中長期の需給仮説（研究用）
 - short / 1-2 weeks: RANGE_OR_UNDECIDED; 仮説=Volume-supported directional continuation is plausible for individually flagged watchlist names; cross-market risk can override.; 反証=A contrary relative return at the predetermined endpoint or worsening rates/credit stress.; 方針=Existing orders unchanged. New purchase only after liquidity, risk and human review.
@@ -42,54 +42,54 @@ Generated (UTC): 2026-12-25T14:50:59+00:00
 
 ## 4. 例外検知 / アラート
 - Highest severity: **WARNING**
-- Counts: {'INFO': 0, 'WATCH': 16, 'WARNING': 3, 'CRITICAL': 0}
-- [WARNING] COMPANY_EVENT / 5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース
+- Counts: {'INFO': 0, 'WATCH': 25, 'WARNING': 9, 'CRITICAL': 0}
+- [WARNING] COMPANY_EVENT / 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- [WARNING] COMPANY_EVENT / SEC 8-K filing
+- [WARNING] COMPANY_EVENT / 臨時報告書
+- [WARNING] COMPANY_EVENT / 臨時報告書
+- [WARNING] COMPANY_EVENT / コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- [WARNING] COMPANY_EVENT / ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance
+- [WARNING] COMPANY_EVENT / ほくほくフィナンシャルグループ[8377]：連結子会社による孫会社の吸収合併に関するお知らせ 2026年12月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
 - [WARNING] DATA_QUALITY / Data quality blocks investment conclusions
-- [WARNING] LIQUIDITY / Thin liquidity flag active
-- [WATCH] COMPANY_EVENT / ChroNoiR ニューシングルのタイトルが「白夜城」に決定！ジャケット写真、収録内容、店舗別オリジナル特典デザインを一挙公開！ | ANYCOLOR株式会社のプレスリリース - PR TIMES
-- [WATCH] COMPANY_EVENT / ＡＮＹＣＯＬＯＲ(株)【5032】：決算情報 - Yahoo!ファイナンス
-- [WATCH] COMPANY_EVENT / ショップチャンネル、30周年イヤーはいよいよクライマックスへ！ - Excite エキサイト
-- [WATCH] COMPANY_EVENT / KDDI、「INFOBAR ZERO」の海外展開を目指すと発表 - CNET Japan
-- [WATCH] COMPANY_EVENT / 世界の通信政策分析から変化の兆しを読み解く 経営判断を支えるシンクタンク部門の専門性 - 株式会社KDDI総合研究所
 
 ## 5. スクリーニング上位候補
 
 ### 日本株（市場内順位）
-- 1. MAEZAWA Holdings CO.,LTD. 575A.T | market_rank=1.0 | raw=80.01267068165974 | cross_pct=100.0
-- 2. Mito Securities Co.,Ltd. 8622.T | market_rank=2.0 | raw=74.47263926021016 | cross_pct=99.94821336095288
-- 3. Strike Group Co.,Ltd. 6196.T | market_rank=3.0 | raw=74.20193056584998 | cross_pct=99.89642672190575
-- 4. MIZUHO MEDY CO.,LTD. 4595.T | market_rank=4.0 | raw=74.1231101081873 | cross_pct=99.84464008285863
-- 5. ELECOM CO.,LTD. 6750.T | market_rank=5.0 | raw=73.7623825647851 | cross_pct=99.7928534438115
+- 1. MAEZAWA Holdings CO.,LTD. 575A.T | market_rank=1.0 | raw=79.57343518434153 | cross_pct=100.0
+- 2. Mito Securities Co.,Ltd. 8622.T | market_rank=2.0 | raw=74.61160430178094 | cross_pct=99.94853319608852
+- 3. Strike Group Co.,Ltd. 6196.T | market_rank=3.0 | raw=74.02493079252717 | cross_pct=99.89706639217705
+- 4. ELECOM CO.,LTD. 6750.T | market_rank=4.0 | raw=73.86495223166207 | cross_pct=99.84559958826557
+- 5. TRADERS HOLDINGS CO.,LTD. 8704.T | market_rank=5.0 | raw=73.80078017792265 | cross_pct=99.79413278435409
 
 ### 米国株（市場内順位）
-- 1. LTC Properties, Inc. Common Stock LTC | market_rank=1.0 | raw=83.95401511518168 | cross_pct=100.0
-- 2. DHT Holdings, Inc. DHT | market_rank=2.0 | raw=82.73139098932015 | cross_pct=99.96944699052857
-- 3. Scorpio Tankers Inc. Common Shares STNG | market_rank=3.0 | raw=82.5588624544515 | cross_pct=99.93889398105713
-- 4. Carter Bankshares, Inc. - Common Stock CARE | market_rank=5.0 | raw=81.9374110178839 | cross_pct=99.87778796211427
-- 5. TORM plc - Class A Common Stock TRMD | market_rank=7.0 | raw=80.91210528494159 | cross_pct=99.8166819431714
+- 1. LTC Properties, Inc. Common Stock LTC | market_rank=1.0 | raw=84.07073801737154 | cross_pct=100.0
+- 2. Scorpio Tankers Inc. Common Shares STNG | market_rank=2.0 | raw=82.91741472185258 | cross_pct=99.96938150642988
+- 3. DHT Holdings, Inc. DHT | market_rank=3.0 | raw=82.61628413705276 | cross_pct=99.93876301285977
+- 4. Carter Bankshares, Inc. - Common Stock CARE | market_rank=4.0 | raw=82.04362082975764 | cross_pct=99.90814451928965
+- 5. TORM plc - Class A Common Stock TRMD | market_rank=7.0 | raw=80.89234053467118 | cross_pct=99.8162890385793
 
 ### 市場横断リサーチ候補（市場内パーセンタイル比較）
-- 1. [US] LTC Properties, Inc. Common Stock | cross_pct=100.0 | raw=83.95401511518168
-- 2. [JP] MAEZAWA Holdings CO.,LTD. | cross_pct=100.0 | raw=80.01267068165974
-- 3. [US] DHT Holdings, Inc. | cross_pct=99.96944699052857 | raw=82.73139098932015
-- 4. [JP] Mito Securities Co.,Ltd. | cross_pct=99.94821336095288 | raw=74.47263926021016
-- 5. [US] Scorpio Tankers Inc. Common Shares | cross_pct=99.93889398105713 | raw=82.5588624544515
-- 6. [JP] Strike Group Co.,Ltd. | cross_pct=99.89642672190575 | raw=74.20193056584998
-- 7. [US] Carter Bankshares, Inc. - Common Stock | cross_pct=99.87778796211427 | raw=81.9374110178839
-- 8. [JP] MIZUHO MEDY CO.,LTD. | cross_pct=99.84464008285863 | raw=74.1231101081873
-- 9. [US] TORM plc - Class A Common Stock | cross_pct=99.8166819431714 | raw=80.91210528494159
-- 10. [JP] ELECOM CO.,LTD. | cross_pct=99.7928534438115 | raw=73.7623825647851
+- 1. [US] LTC Properties, Inc. Common Stock | cross_pct=100.0 | raw=84.07073801737154
+- 2. [JP] MAEZAWA Holdings CO.,LTD. | cross_pct=100.0 | raw=79.57343518434153
+- 3. [US] Scorpio Tankers Inc. Common Shares | cross_pct=99.96938150642988 | raw=82.91741472185258
+- 4. [JP] Mito Securities Co.,Ltd. | cross_pct=99.94853319608852 | raw=74.61160430178094
+- 5. [US] DHT Holdings, Inc. | cross_pct=99.93876301285977 | raw=82.61628413705276
+- 6. [US] Carter Bankshares, Inc. - Common Stock | cross_pct=99.90814451928965 | raw=82.04362082975764
+- 7. [JP] Strike Group Co.,Ltd. | cross_pct=99.89706639217705 | raw=74.02493079252717
+- 8. [JP] ELECOM CO.,LTD. | cross_pct=99.84559958826557 | raw=73.86495223166207
+- 9. [US] TORM plc - Class A Common Stock | cross_pct=99.8162890385793 | raw=80.89234053467118
+- 10. [JP] TRADERS HOLDINGS CO.,LTD. | cross_pct=99.79413278435409 | raw=73.80078017792265
 - 注: cross_pct は各市場内での相対順位。日米の絶対的な割安度・事業品質が同一尺度という意味ではありません。
 
 ## 6. 過去判断の検証 / 学習
-- Matured observations: 1643
+- Matured observations: 1688
 - Eligible for model-change review: True
-- [WATCH] action / REVIEW|1m: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] regime / CONSTRUCTIVE|1m: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [WATCH] regime / DEFENSIVE|1m: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] rank_bucket / top1|1m: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] rank_bucket / top1|1w: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] rank_bucket / top1|3m: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
+- [INFO] rank_bucket / top10|3m: Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
+- [WATCH] rank_bucket / top3|1m: Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 
 ## 7. データ品質 / 反証
 - Quality score: 0.669
@@ -110,8 +110,8 @@ Generated (UTC): 2026-12-25T14:50:59+00:00
 <!-- PAYPAY_SWING_START -->
 ## PayPay Swing
 
-- 監視判定: **REVIEW_LEADER** — スタンダードが74.4点、2位との差16.1点。週次レビュー候補
-- 上位: スタンダード 74.4 / テクノロジー 58.2 / ビットコイン 35.7
+- 監視判定: **WAIT_RESEARCH** — 首位テクノロジーは57.0点だが確認閾値未達
+- 上位: テクノロジー 57.0 / スタンダード 54.8 / 金（ゴールド） 33.7
 - 数か月スイングのため日次は監視、週次でまとめて再評価。WAITを常に有効な選択肢とします。
 - 暗号資産コースはスプレッド負担をコストスコアに反映しています。
 <!-- PAYPAY_SWING_END -->

@@ -1,6 +1,6 @@
 # Investment Quant Validation Report v2.1
 
-Generated: 2026-12-25T14:50:09+00:00
+Generated: 2026-12-28T17:54:21+00:00
 
 This report evaluates recorded decisions ex post. It is diagnostic evidence, not a trading instruction.
 Benchmark-relative metrics are preferred for judging signal quality; missing benchmark data is not imputed.
@@ -9,9 +9,9 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 
 | Horizon | N | Avg return | Win rate | Benchmark N | Avg excess return | Outperform rate |
 |---|---:|---:|---:|---:|---:|---:|
-| 1w | 781 | 0.02% | 50.06% | 763 | -0.15% | 47.05% |
-| 1m | 663 | -2.11% | 33.79% | 663 | -0.57% | 45.10% |
-| 3m | 199 | -4.36% | 34.67% | 190 | 0.58% | 47.37% |
+| 1w | 786 | 0.05% | 50.25% | 768 | -0.13% | 47.27% |
+| 1m | 678 | -2.08% | 34.37% | 678 | -0.60% | 45.43% |
+| 3m | 224 | -4.20% | 35.27% | 215 | 0.54% | 48.84% |
 
 ## Outcome by market regime
 
@@ -19,11 +19,11 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 |---|---|---:|---:|---:|---:|---:|
 | CONSTRUCTIVE | 1m | 442 | -2.00% | 442 | -0.87% | 42.99% |
 | CONSTRUCTIVE | 1w | 434 | 0.14% | 434 | -0.12% | 47.93% |
-| CONSTRUCTIVE | 3m | 182 | -4.10% | 177 | 0.76% | 48.59% |
-| DEFENSIVE | 1m | 54 | -0.89% | 54 | -1.75% | 42.59% |
+| CONSTRUCTIVE | 3m | 207 | -3.96% | 202 | 0.70% | 50.00% |
+| DEFENSIVE | 1m | 69 | -0.80% | 69 | -1.76% | 46.38% |
 | DEFENSIVE | 1w | 118 | 1.95% | 118 | 0.09% | 44.07% |
 | NEUTRAL | 1m | 157 | -2.89% | 157 | 0.64% | 50.32% |
-| NEUTRAL | 1w | 224 | -1.31% | 206 | -0.45% | 46.12% |
+| NEUTRAL | 1w | 229 | -1.19% | 211 | -0.37% | 46.92% |
 | NEUTRAL | 3m | 12 | -7.59% | 8 | -1.96% | 25.00% |
 | RISK_ON | 1m | 10 | -1.42% | 10 | -0.27% | 70.00% |
 | RISK_ON | 1w | 5 | 4.42% | 5 | 3.45% | 80.00% |
@@ -33,9 +33,9 @@ Benchmark-relative metrics are preferred for judging signal quality; missing ben
 
 | Action | Horizon | N | Avg return | Benchmark N | Avg excess | Outperform |
 |---|---|---:|---:|---:|---:|---:|
-| REVIEW | 1m | 633 | -2.15% | 633 | -0.52% | 44.87% |
-| REVIEW | 1w | 769 | -0.04% | 751 | -0.19% | 46.21% |
-| REVIEW | 3m | 181 | -3.79% | 172 | 1.16% | 47.09% |
+| REVIEW | 1m | 648 | -2.11% | 648 | -0.55% | 45.22% |
+| REVIEW | 1w | 774 | -0.01% | 756 | -0.16% | 46.43% |
+| REVIEW | 3m | 206 | -3.69% | 197 | 1.05% | 48.73% |
 | WAIT_DATA_QUALITY | 1m | 30 | -1.31% | 30 | -1.81% | 50.00% |
 | WAIT_DATA_QUALITY | 1w | 12 | 4.05% | 12 | 1.98% | 100.00% |
 | WAIT_DATA_QUALITY | 3m | 18 | -10.02% | 18 | -5.03% | 50.00% |
