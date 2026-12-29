@@ -1,0 +1,5 @@
+market,code,action_type,ex_date,effective_date,ratio_from,ratio_to,source_url,calendar_source_url
+JP,2814,share_allotment,2026-12-29,2027-01-01,1,0.1,https://www.jpx.co.jp/markets/equities/rights/01.html,https://www.rakuten-sec.co.jp/ITS/Companyfile/sonota.html
+JP,6072,warrant_allotment,2026-12-29,2027-01-04,1,1,https://www.jpx.co.jp/markets/equities/rights/01.html,https://www.rakuten-sec.co.jp/ITS/Companyfile/sonota.html
+JP,6282,share_allotment,2026-12-29,2027-01-01,1,0.05,https://www.jpx.co.jp/markets/equities/rights/01.html,https://www.rakuten-sec.co.jp/ITS/Companyfile/sonota.html
+JP,9104,stock_split,2026-12-29,2027-01-01,1,3,https://ir.mol.co.jp/ja/ir/stock/announce/main/0/teaserItems1/0/linkList/0/link/20261211.pdf,https://www.rakuten-sec.co.jp/ITS/Companyfile/stock_split_20264.html

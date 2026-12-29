@@ -6,6 +6,8 @@ on:
       - '.github/workflows/independent-watch-close.yml'
       - 'src/independent_watch_close.py'
       - 'tests/test_independent_watch_close.py'
+      - 'src/jpx_market_calendar.py'
+      - 'config/public_corporate_actions.csv'
       - 'config/independent_watchlist.csv'
       - 'config/watchlist_master.csv'
       - 'config/intelligence_watchlist.csv'
@@ -14,6 +16,8 @@ on:
       - '.github/workflows/independent-watch-close.yml'
       - 'src/independent_watch_close.py'
       - 'tests/test_independent_watch_close.py'
+      - 'src/jpx_market_calendar.py'
+      - 'config/public_corporate_actions.csv'
       - 'config/independent_watchlist.csv'
       - 'config/watchlist_master.csv'
       - 'config/intelligence_watchlist.csv'
@@ -51,16 +55,15 @@ jobs:
       - name: Check Japan collection window
         id: window
         run: |
-          python3 - <<'PY'
-          from datetime import datetime, time
-          from zoneinfo import ZoneInfo
-          import os
-          now = datetime.now(ZoneInfo("Asia/Tokyo"))
-          enabled = now.weekday() < 5 and now.time() >= time(15, 50)
-          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              print("enabled=" + str(enabled).lower(), file=f)
-          print("JST:", now, "collection enabled:", enabled)
-          PY
+          session="$(python3 src/independent_watch_close.py --collection-session)"
+          echo "session=$session" >> "$GITHUB_OUTPUT"
+          if [[ "$session" == none ]]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "No safe collection window. Check existing completed-session evidence."
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+            echo "Target JPX session: $session"
+          fi
       - name: Collect all public research codes
         if: steps.window.outputs.enabled == 'true'
         run: python3 src/independent_watch_close.py
@@ -80,7 +83,10 @@ jobs:
           exit 1
       - name: Audit actual coverage (not just successful execution)
         if: steps.window.outputs.enabled == 'true'
+        env:
+          TARGET_SESSION: ${{ steps.window.outputs.session }}
         run: |
+          python3 src/independent_watch_close.py --audit-session "$TARGET_SESSION"
           python3 - <<'PY'
           import json, os
           from datetime import datetime
@@ -97,8 +103,41 @@ jobs:
               for k in ("expected_date","status","dated_count","volume_count","total",
                         "volume_ratio_count","return_counts","missing_codes","credit_status","ir_status"):
                   print(f"- {k}: {data[k]}", file=f)
-          if (data["expected_date"] != str(datetime.now(ZoneInfo("Asia/Tokyo")).date())
+          if (data["expected_date"] != os.environ["TARGET_SESSION"]
                   or data["status"] != "complete" or data["dated_count"] != data["total"]
                   or data["attempted_count"] != data["total"]):
               raise SystemExit("Current price coverage incomplete; partial results published on main")
           PY
+
+      - name: Mark a scheduled or manual collection outside the safe window
+        if: steps.window.outputs.enabled != 'true'
+        run: |
+          echo "No collection performed; inspect shared evidence for the latest completed session." >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+
+  live-public-evidence:
+    if: github.event_name == 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect real public quotes without modifying repository data
+        run: |
+          session="$(python3 src/independent_watch_close.py --collection-session)"
+          if [[ "$session" == none ]]; then
+            echo "Outside safe market window; rerun for real-data approval."
+            exit 1
+          fi
+          python3 src/independent_watch_close.py --output /tmp/live-watch-close.json
+          python3 src/independent_watch_close.py --output /tmp/live-watch-close.json --audit-session "$session"
+      - name: Preserve real-data coverage (public only)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-public-watch-evidence
+          path: /tmp/live-watch-close.json
+          if-no-files-found: ignore
+          retention-days: 3

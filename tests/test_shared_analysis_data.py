@@ -70,6 +70,45 @@ class SharedTests(unittest.TestCase):
         a=build(self.root,SHA1,NOW)
         self.assertEqual(a["coverage"]["prices"]["current_count"],0)
 
+    def test_overnight_source_is_valid_only_for_actual_previous_session(self):
+        for row in self.watch["quotes"].values():
+            row["retrieved_at"] = "2026-12-24T03:35:00+09:00"
+        self.write("prices", self.watch)
+        a = build(self.root, SHA1, NOW)
+        self.assertEqual(a["coverage"]["prices"]["current_count"], 2)
+        self.assertEqual(build(self.root,SHA1,NOW.replace(hour=17))["coverage"]["prices"]["current_count"], 0)
+        self.watch["quotes"]["285A"]["retrieved_at"] = "2026-12-24T09:01:00+09:00"
+        self.write("prices", self.watch)
+        self.assertEqual(build(self.root,SHA1,NOW)["coverage"]["prices"]["current_count"], 1)
+
+    def test_credit_row_loss_and_unknown_corporate_actions(self):
+        self.write("jpx_margin_raw", "code,raw\n285A,10\n")
+        self.write("jpx_source_index", "dataset,rows,fetched_at,download_url\nmargin,3,2026-12-23,https://example.invalid\n")
+        self.write("events", "market,code,title,event_date,source_tier\nJP,6072,Example warrant offering,2026-12-23,secondary\n")
+        a=build(self.root,SHA1,NOW)
+        self.assertEqual(a["coverage"]["jpx_margin"]["state"], "row_count_mismatch")
+        self.assertEqual(a["coverage"]["jpx_margin"]["verified_security_balance_count"],0)
+        self.assertEqual(a["coverage"]["corporate_actions"]["state"],"unverified")
+        self.assertEqual(a["coverage"]["corporate_actions"]["event_candidates"][0]["code"],"6072")
+        self.assertEqual(a["coverage"]["supply_demand"]["missing_dated_short_interest_codes"],["285A","6072"])
+
+    def test_authoritative_registry_separates_raw_quote_and_comparison(self):
+        self.watch["quotes"]["6072"]["previous_price_date"] = "2026-12-22"
+        self.watch["quotes"]["6072"]["comparison_base_dates"] = {"20":"2026-11-25"}
+        self.write("prices",self.watch)
+        self.write("public_corporate_actions",
+            "market,code,action_type,ex_date,effective_date,ratio_from,ratio_to,source_url,calendar_source_url\n"
+            "JP,6072,warrant_allotment,2026-12-23,2026-12-24,1,1,https://example.invalid,https://example.invalid\n")
+        a=build(self.root,SHA1,NOW)
+        v=a["price_observations"]["6072"]
+        self.assertEqual(v["quote"]["returns_pct"],{"20":5})
+        self.assertEqual(v["comparison_assessment"]["returns_pct"],{})
+        self.assertEqual(v["comparison_assessment"]["known_action_blocked_periods"],[1,5,20])
+        self.assertEqual(a["coverage"]["prices"]["current_count"],2)
+        self.assertEqual(a["coverage"]["prices"]["return_20d_count"],1)
+        self.assertEqual(a["coverage"]["corporate_actions"]["comparison_blocked_codes"],["6072"])
+        self.assertEqual(a["coverage"]["corporate_actions"]["state"],"unverified")
+
     def test_missing_file_keeps_historical_reference(self):
         self.write("market_regime",{"date_jst":"2026-12-23","data_status":"ok"})
         a=build(self.root,SHA1,NOW)

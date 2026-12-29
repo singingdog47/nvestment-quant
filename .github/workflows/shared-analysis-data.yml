@@ -4,14 +4,22 @@ on:
     branches: [main]
     paths:
       - 'src/shared_analysis_data.py'
+      - 'src/independent_watch_close.py'
+      - 'src/jpx_market_calendar.py'
+      - 'src/market_regime/jpx.py'
       - '.github/workflows/shared-analysis-data.yml'
+      - 'config/public_corporate_actions.csv'
       - 'config/independent_watchlist.csv'
       - 'config/watchlist_master.csv'
       - 'config/intelligence_watchlist.csv'
   pull_request:
     paths:
       - 'src/shared_analysis_data.py'
+      - 'src/independent_watch_close.py'
+      - 'src/jpx_market_calendar.py'
+      - 'src/market_regime/jpx.py'
       - 'tests/test_shared_analysis_data.py'
+      - 'config/public_corporate_actions.csv'
       - '.github/workflows/shared-analysis-data.yml'
       - 'src/company_intel/**'
       - 'config/intelligence_v1_6.yml'
@@ -73,3 +81,60 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Audit completed-session price coverage separately from publication
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, time
+          from src.shared_analysis_data import completed_session, JST
+          from src.independent_watch_close import COLLECT_FROM
+          now = datetime.now(JST)
+          data = json.load(open("data/shared_analysis_latest.json"))
+          coverage = data["coverage"]["prices"]
+          expected = str(completed_session(now))
+          current = (data["expected_jpx_session"] == expected and
+                     coverage["expected_jpx_session"] == expected and
+                     coverage["target_count"] > 0 and
+                     coverage["current_count"] == coverage["target_count"] and
+                     not coverage["missing_codes"])
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              print(f"Public price evidence: {coverage['current_count']}/{coverage['target_count']}; expected {expected}; source {coverage['source_expected_date']}", file=f)
+              print("IR/credit/corporate actions are separate and not certified by a successful price check.", file=f)
+          if not current:
+              # The close has a brief provider settlement window; later runs audit it.
+              if expected == str(now.date()) and time(15, 30) <= now.time() < COLLECT_FROM:
+                  print("Price evidence pending collection window.")
+              else:
+                  raise SystemExit("Latest completed-session price coverage is incomplete; partial index was published.")
+          PY
+
+  live-margin-evidence:
+    if: github.event_name == 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install -r requirements-regime.txt
+      - name: Verify all rows from real JPX margin download (no publication)
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import os, yaml
+          from market_regime.jpx import fetch_jpx_sources
+          with open("config/market_regime_v1_5.yml") as f:
+              margin = yaml.safe_load(f)["jpx_sources"]["margin"]
+          frames, index, health = fetch_jpx_sources({"margin": margin})
+          if "margin" not in frames or len(index) != 1:
+              raise SystemExit("JPX margin source unavailable")
+          row = index.iloc[0]
+          reported, saved = int(row["rows"]), len(frames["margin"])
+          print(f"JPX margin real source rows={reported}; retained rows={saved}; source={row['download_url']}")
+          if row["data_status"] != "ok" or saved != reported or saved == 0:
+              raise SystemExit("JPX margin raw row retention is incomplete")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              print(f"JPX margin raw rows retained: {saved}/{reported}. Security-level credit normalization is NOT certified.", file=f)
+          PY

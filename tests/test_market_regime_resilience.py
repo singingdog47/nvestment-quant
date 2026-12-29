@@ -166,3 +166,16 @@ def test_coverage_manifest_preserves_missing_partial_stale_and_planned_sources()
         "MOVE":"not_implemented",
     }
     assert set(manifest["summary"]["critical_missing"]) == {"FRED:HY","FRED:IG"}
+
+
+def test_jpx_margin_preserves_all_rows_instead_of_tail_sample(monkeypatch):
+    import pandas as pd
+    from market_regime import jpx
+    df = pd.DataFrame({"code": [str(i) for i in range(1000, 1121)],
+                       "balance": list(range(121))})
+    monkeypatch.setattr(jpx, "_candidate_links", lambda *args: ["https://example.invalid/20261225.xlsx"])
+    monkeypatch.setattr(jpx, "_read_url", lambda *args: df)
+    frames, index, health = jpx.fetch_jpx_sources({"margin": {"page": "https://example.invalid"}})
+    assert len(frames["margin"]) == 121
+    assert len(frames["margin"]) == int(index.iloc[0]["rows"])
+    assert frames["margin"].iloc[0]["code"] == "1000"

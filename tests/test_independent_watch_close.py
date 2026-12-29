@@ -61,6 +61,40 @@ class WatchTests(unittest.TestCase):
         self.assertAlmostEqual(r["returns_pct"]["20"], 20)
         self.assertEqual(r["price_date"], str(DAY))
 
+    def test_delayed_schedule_validates_previous_session_without_relabeling(self):
+        later = dt.datetime.combine(DAY + dt.timedelta(days=1), dt.time(3, 5), JST)
+        self.assertEqual(w.collection_session(later), DAY)
+        result = w.summarize(fixture(), "285A.T", DAY, later)
+        self.assertEqual(result["status"], "dated_quote")
+        self.assertEqual(result["price_date"], str(DAY))
+        self.assertTrue(w.valid_current(result, DAY, "285A.T"))
+        self.assertIsNone(w.collection_session(later.replace(hour=9)))
+        self.assertEqual(w.summarize(fixture(), "285A.T", DAY, later.replace(hour=9))["status"],
+                         "close_time_unverified")
+        r = fixture()
+        r["meta"]["regularMarketTime"] = epoch(DAY + dt.timedelta(days=1))
+        self.assertEqual(w.summarize(r, "285A.T", DAY, later)["status"], "close_time_unverified")
+
+    def test_early_last_trade_needs_same_session_end_even_overnight(self):
+        r = fixture()
+        r["meta"]["regularMarketTime"] = epoch(DAY, 15, 20)
+        later = dt.datetime.combine(DAY + dt.timedelta(days=1), dt.time(3), JST)
+        r["meta"]["currentTradingPeriod"] = {"regular": {"end": epoch(DAY + dt.timedelta(days=1), 15, 30)}}
+        self.assertEqual(w.summarize(r, "285A.T", DAY, later)["status"], "close_time_unverified")
+
+    def test_audit_rejects_fabricated_summary_or_wrong_security(self):
+        row = w.summarize(fixture(), "285A.T", DAY, NOW)
+        data = w.snapshot({"285A": ["test"]}, {"285A": row}, {}, DAY, NOW)
+        self.assertEqual(w.audit_coverage(data, {"285A"}, DAY), 1)
+        data["quotes"]["285A"]["ticker"] = "6072.T"
+        with self.assertRaises(ValueError):
+            w.audit_coverage(data, {"285A"}, DAY)
+
+    def test_session_year_end_and_holiday(self):
+        self.assertIsNone(w.collection_session(dt.datetime(2026,12,31,17,tzinfo=JST)))
+        self.assertEqual(w.collection_session(dt.datetime(2026,12,31,3,tzinfo=JST)),
+                         dt.date(2026,12,30))
+
     def test_stale(self):
         r = fixture()
         r["timestamp"].pop()
@@ -112,6 +146,31 @@ class WatchTests(unittest.TestCase):
         self.assertEqual(v["returns_pct"], {})
         self.assertIsNone(v["volume_ratio"])
         self.assertEqual(v["split_blocked_periods"], [1, 5, 20])
+        self.assertEqual(v["previous_close_comparison"], "split_crossing_not_comparable")
+        self.assertIn("rights_and_other_actions_unverified", v["corporate_action_coverage"])
+
+    def test_known_rights_event_blocks_only_crossing_periods(self):
+        row = w.summarize(fixture(), "285A.T", DAY, NOW)
+        event = {"code":"285A","action_type":"warrant_allotment",
+                 "ex_date": str(DAY - dt.timedelta(days=3))}
+        result = w.apply_public_actions(row,[event],DAY)
+        self.assertEqual(result["close"],row["close"])
+        self.assertEqual(result["known_action_blocked_periods"],[5,20])
+        self.assertEqual(set(result["returns_pct"]),{"1"})
+        self.assertIsNone(result["volume_ratio"])
+        event["ex_date"] = str(DAY)
+        right_day = w.apply_public_actions(row,[event],DAY)
+        self.assertEqual(right_day["returns_pct"],{})
+        self.assertEqual(right_day["previous_close_comparison"],"known_corporate_action_crossing_not_comparable")
+        self.assertEqual(row["returns_pct"]["1"],round(100*(120/119-1),3))
+        event["ex_date"] = str(DAY + dt.timedelta(days=1))
+        self.assertEqual(w.apply_public_actions(row,[event],DAY)["returns_pct"],row["returns_pct"])
+
+    def test_public_action_register_validation(self):
+        root=pathlib.Path(__file__).resolve().parents[1]
+        actions=w.load_public_actions(root)
+        self.assertTrue(all(a["source_url"].startswith("https://") for a in actions))
+        self.assertTrue(all(a["calendar_source_url"].startswith("https://") for a in actions))
 
     def test_no_prior_day_or_legacy_reuse(self):
         good = w.summarize(fixture(), "285A.T", DAY, NOW)

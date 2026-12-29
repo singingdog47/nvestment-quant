@@ -315,7 +315,9 @@ def fetch_jpx_sources(cfg: dict):
                 )
 
             df, validation = _validate_frame(name, df, s.get("validation"))
-            frames[name] = df.tail(80).copy()
+            # Retain every margin row: a tail sample silently loses security codes.
+            # Other series remain bounded as before.
+            frames[name] = df.copy() if name == "margin" else df.tail(80).copy()
             overall_status = "ok" if validation["valid"] else "partial"
             validation_error = "; ".join(validation["issues"])
             index_rows.append(
