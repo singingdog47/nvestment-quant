@@ -1,93 +1,93 @@
 {
-  "generated_at_jst": "2026-12-29T02:55:18+09:00",
+  "generated_at_jst": "2026-12-30T00:51:11+09:00",
   "data_status": "ok",
   "review_day": false,
   "research_status": {
     "status": "WAIT_RESEARCH",
     "leader": null,
-    "reason": "首位テクノロジーは57.0点だが確認閾値未達",
-    "margin": 2.23
+    "reason": "首位テクノロジーは56.5点だが確認閾値未達",
+    "margin": 4.75
   },
   "ranking": [
     {
       "key": "TECH",
       "label": "テクノロジー",
       "ticker": "QQQ",
-      "close": 675.4099731445312,
-      "data_date": "2026-12-28",
-      "momentum": 52.11,
-      "macro": 60.41,
-      "trend": 37.35,
-      "risk": 71.05,
+      "close": 678.22998046875,
+      "data_date": "2026-12-29",
+      "momentum": 50.95,
+      "macro": 59.8,
+      "trend": 37.57,
+      "risk": 71.58,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 57.02
+      "total": 56.55
     },
     {
       "key": "STANDARD",
       "label": "スタンダード",
       "ticker": "SPY",
-      "close": 737.1649780273438,
-      "data_date": "2026-12-28",
-      "momentum": 42.35,
-      "macro": 68.07,
-      "trend": 28.77,
-      "risk": 80.98,
+      "close": 736.89501953125,
+      "data_date": "2026-12-29",
+      "momentum": 41.1,
+      "macro": 67.46,
+      "trend": 16.75,
+      "risk": 81.05,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 54.79
+      "total": 51.8
     },
     {
       "key": "GOLD",
       "label": "金（ゴールド）",
       "ticker": "GLD",
-      "close": 328.75,
-      "data_date": "2026-12-28",
-      "momentum": 24.51,
-      "macro": 40.93,
+      "close": 326.0199890136719,
+      "data_date": "2026-12-29",
+      "momentum": 24.24,
+      "macro": 40.6,
       "trend": 0.0,
-      "risk": 58.29,
+      "risk": 57.87,
       "cost": 91.0,
       "round_trip_cost_pct": 1.0,
-      "total": 33.74
+      "total": 33.52
     },
     {
       "key": "BTC",
       "label": "ビットコイン",
       "ticker": "BTC-USD",
-      "close": 48588.2890625,
-      "data_date": "2026-12-28",
-      "momentum": 26.27,
-      "macro": 65.74,
+      "close": 48196.421875,
+      "data_date": "2026-12-29",
+      "momentum": 17.71,
+      "macro": 66.47,
       "trend": 2.0,
-      "risk": 29.19,
+      "risk": 33.28,
       "cost": 20.82,
       "round_trip_cost_pct": 8.8,
-      "total": 31.03
+      "total": 28.63
     }
   ],
   "source_health": [
     {
       "source": "yfinance:GLD",
       "status": "ok",
-      "records": 251,
-      "fetched_at": "2026-12-28T17:55:18+00:00",
+      "records": 252,
+      "fetched_at": "2026-12-29T15:51:11+00:00",
       "error": "",
       "source_tier": "secondary"
     },
     {
       "source": "yfinance:QQQ",
       "status": "ok",
-      "records": 251,
-      "fetched_at": "2026-12-28T17:55:18+00:00",
+      "records": 252,
+      "fetched_at": "2026-12-29T15:51:11+00:00",
       "error": "",
       "source_tier": "secondary"
     },
     {
       "source": "yfinance:SPY",
       "status": "ok",
-      "records": 251,
-      "fetched_at": "2026-12-28T17:55:18+00:00",
+      "records": 252,
+      "fetched_at": "2026-12-29T15:51:11+00:00",
       "error": "",
       "source_tier": "secondary"
     },
@@ -95,31 +95,31 @@
       "source": "yfinance:BTC-USD",
       "status": "ok",
       "records": 366,
-      "fetched_at": "2026-12-28T17:55:18+00:00",
+      "fetched_at": "2026-12-29T15:51:11+00:00",
       "error": "",
       "source_tier": "secondary"
     },
     {
       "source": "yfinance:^TNX",
       "status": "ok",
-      "records": 251,
-      "fetched_at": "2026-12-28T17:55:18+00:00",
+      "records": 252,
+      "fetched_at": "2026-12-29T15:51:11+00:00",
       "error": "",
       "source_tier": "secondary"
     },
     {
       "source": "yfinance:DX-Y.NYB",
       "status": "ok",
-      "records": 251,
-      "fetched_at": "2026-12-28T17:55:18+00:00",
+      "records": 252,
+      "fetched_at": "2026-12-29T15:51:11+00:00",
       "error": "",
       "source_tier": "secondary"
     },
     {
       "source": "yfinance:^VIX",
       "status": "ok",
-      "records": 254,
-      "fetched_at": "2026-12-28T17:55:18+00:00",
+      "records": 255,
+      "fetched_at": "2026-12-29T15:51:11+00:00",
       "error": "",
       "source_tier": "secondary"
     }

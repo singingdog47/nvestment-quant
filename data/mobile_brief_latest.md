@@ -4,21 +4,21 @@
 
 **今日は売買判断を止め、データ品質の確認を優先します。**
 
-市場レジームは**NEUTRAL**、総合スコアは56.3です。
+市場レジームは**NEUTRAL**、総合スコアは55.6です。
 市場レジームは前回からほぼ横ばいです。VIXは落ち着いている一方、売買の厚みは弱めです。指数が穏やかでも、個別株では値が飛びやすい状態です。
 
 ## 前回から何が変わった？
 
-- 総合スコア：+0.0ポイント
-- トレンド：-1.9ポイント
-- 市場参加の広がり：-1.3ポイント
-- 流動性：+6.9ポイント
+- 総合スコア：-0.4ポイント
+- トレンド：-2.3ポイント
+- 市場参加の広がり：+0.6ポイント
+- 流動性：+1.4ポイント
 - 上位候補に大きな順位上昇はなく、新しい強いトレンドが出たというより、既存の選好が続いています。
 
 ## 今の相場を人間の言葉で
 
 日本はFinancialsが6銘柄。米国はShippingが7銘柄で、上位銘柄に偏りがあります。VIXは落ち着いている一方、売買の厚みは弱めです。指数が穏やかでも、個別株では値が飛びやすい状態です。
-米国債金利の実現ボラproxyは62パーセンタイルで、ICE MOVEとは別の公式米財務省データによる参考値です。
+米国債金利の実現ボラproxyは49パーセンタイルで、ICE MOVEとは別の公式米財務省データによる参考値です。
 同じテーマの上位銘柄を複数買うと、銘柄数が増えても実質的な分散にならない点に注意してください。
 
 ## SQ・短期需給
@@ -28,19 +28,19 @@ SQは短期需給の補助レイヤーです。銘柄ランキング、ファン
 
 ## 個別銘柄の需給
 
-監視対象の浮動株比率カバレッジは100.0%、空売り需給は21.5%、当日出来高比較は100.0%です。 例外観測は三越伊勢丹ホールディングス（VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION）、ワークマン（TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER）、Wantedly,Inc（TIGHT_FLOAT|VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION）、LTC Properties, Inc. Common Stock（SHORT_CROWDING|SHORT_INTEREST_RISING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
+監視対象の浮動株比率カバレッジは100.0%、空売り需給は21.5%、当日出来高比較は100.0%です。 例外観測はワークマン（TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER）、LTC Properties, Inc. Common Stock（SHORT_CROWDING|SHORT_INTEREST_RISING）、DHT Holdings, Inc.（HIGH_FLOAT_TURNOVER|SHORT_CROWDING|SHORT_INTEREST_RISING）、Carter Bankshares, Inc. - Common Stock（SHORT_CROWDING）です。 これは方向予測ではなく、値動きの増幅と執行難易度を確認する補助情報です。
 浮動株・出来高・空売りの観測は、銘柄ランキング、ファンダメンタルズ評価、投資仮説を変更しません。
 
 ## 今日の注意点
 
-- **WARNING** 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 — 売買指示ではなく確認対象です。
-- **WARNING** SEC 8-K filing — 売買指示ではなく確認対象です。
-- **WARNING** 臨時報告書 — 売買指示ではなく確認対象です。
-- **WARNING** 臨時報告書 — 売買指示ではなく確認対象です。
+- **WARNING** 東京海上ホールディングス、上限2800億円の自社株買い開始当初に275億円投じる - Tokyo Brief — 売買指示ではなく確認対象です。
+- **WARNING** SEC 6-K filing — 売買指示ではなく確認対象です。
+- **WARNING** 【行政DXホワイトペーパー】2040年に向けたデジタル共創ガバメント - NEC — 売買指示ではなく確認対象です。
+- **WARNING** Data quality blocks investment conclusions — 売買指示ではなく確認対象です。
 
 ## 調査の入口
 
-- 日本：MAEZAWA Holdings CO.,LTD.、Mito Securities Co.,Ltd.、Strike Group Co.,Ltd.、ELECOM CO.,LTD.
+- 日本：MAEZAWA Holdings CO.,LTD.、Mito Securities Co.,Ltd.、Strike Group Co.,Ltd.、TRADERS HOLDINGS CO.,LTD.
 - 米国：LTC Properties, Inc. Common Stock、Scorpio Tankers Inc. Common Shares、DHT Holdings, Inc.、Carter Bankshares, Inc. - Common Stock
 
 上記は買いリストではありません。現在価格、最新決算、開示、保有資産との重複を確認するための調査対象です。
@@ -57,15 +57,15 @@ SQは短期需給の補助レイヤーです。銘柄ランキング、ファン
 <!-- PAYPAY_SWING_START -->
 ## PayPay Swing
 
-- 監視判定: **WAIT_RESEARCH** — 首位テクノロジーは57.0点だが確認閾値未達
-- 上位: テクノロジー 57.0 / スタンダード 54.8 / 金（ゴールド） 33.7
+- 監視判定: **WAIT_RESEARCH** — 首位テクノロジーは56.5点だが確認閾値未達
+- 上位: テクノロジー 56.5 / スタンダード 51.8 / 金（ゴールド） 33.5
 - 数か月スイングのため日次は監視、週次でまとめて再評価。WAITを常に有効な選択肢とします。
 - 暗号資産コースはスプレッド負担をコストスコアに反映しています。
 <!-- PAYPAY_SWING_END -->
 
 ## 判断の確からしさ
 
-データ品質は66.9%。9498銘柄中5209銘柄を採点し、価格欠損率は9.3%です。
+データ品質は66.9%。9498銘柄中5212銘柄を採点し、価格欠損率は9.3%です。
 公式財務データが不足する場合は、証券会社画面と企業の公式開示を確認するまで注文しません。
 
-生成時刻（UTC）：2026-12-28T17:55:18+00:00
+生成時刻（UTC）：2026-12-29T15:51:11+00:00
