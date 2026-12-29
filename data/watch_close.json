@@ -2,8 +2,8 @@
   "schema_version": 2,
   "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
   "expected_date": "2026-12-29",
-  "started_at": "2026-12-30T00:39:47.906787+09:00",
-  "generated_at": "2026-12-30T00:39:50.368778+09:00",
+  "started_at": "2026-12-30T00:58:33.684568+09:00",
+  "generated_at": "2026-12-30T00:58:35.625857+09:00",
   "status": "complete",
   "total": 51,
   "attempted_count": 51,
@@ -22,7 +22,7 @@
     "nikkei225": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
       "ticker": "^N225",
-      "retrieved_at": "2026-12-30T00:39:50.313133+09:00",
+      "retrieved_at": "2026-12-30T00:58:35.469396+09:00",
       "price_date": "2026-12-28",
       "status": "missing_or_stale",
       "attempts": 1
@@ -30,7 +30,7 @@
     "topix_etf_proxy": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
       "ticker": "1306.T",
-      "retrieved_at": "2026-12-30T00:39:50.313968+09:00",
+      "retrieved_at": "2026-12-30T00:58:35.542094+09:00",
       "price_date": "2026-12-28",
       "status": "missing_or_stale",
       "attempts": 1
@@ -85,11 +85,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.017317+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.796092+09:00",
         "attempts": 1
       }
     },
@@ -135,11 +135,11 @@
         "intelligence_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.048184+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.772492+09:00",
         "attempts": 1
       }
     },
@@ -184,11 +184,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.011081+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.841119+09:00",
         "attempts": 1
       }
     },
@@ -234,11 +234,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.103527+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.846391+09:00",
         "attempts": 1
       }
     },
@@ -285,11 +285,11 @@
         "intelligence_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.163291+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.894698+09:00",
         "attempts": 1
       }
     },
@@ -335,11 +335,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.192996+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.931477+09:00",
         "attempts": 1
       }
     },
@@ -386,11 +386,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.250414+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.949179+09:00",
         "attempts": 1
       }
     },
@@ -435,11 +435,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.291348+09:00",
+        "retrieved_at": "2026-12-30T00:58:33.978903+09:00",
         "attempts": 1
       }
     },
@@ -487,11 +487,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.432691+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.111810+09:00",
         "attempts": 1
       }
     },
@@ -536,11 +536,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.386657+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.068098+09:00",
         "attempts": 1
       }
     },
@@ -585,11 +585,11 @@
       "universe_sources": [
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.388037+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.078663+09:00",
         "attempts": 1
       }
     },
@@ -636,11 +636,11 @@
         "intelligence_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.493386+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.217361+09:00",
         "attempts": 1
       }
     },
@@ -686,11 +686,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.515943+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.200102+09:00",
         "attempts": 1
       }
     },
@@ -735,11 +735,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.517160+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.297438+09:00",
         "attempts": 1
       }
     },
@@ -784,11 +784,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.581135+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.277071+09:00",
         "attempts": 1
       }
     },
@@ -835,11 +835,11 @@
         "intelligence_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.688776+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.326602+09:00",
         "attempts": 1
       }
     },
@@ -885,11 +885,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.667099+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.399571+09:00",
         "attempts": 1
       }
     },
@@ -934,11 +934,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.668612+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.371112+09:00",
         "attempts": 1
       }
     },
@@ -983,11 +983,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.807223+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.414480+09:00",
         "attempts": 1
       }
     },
@@ -1032,11 +1032,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.972205+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.458178+09:00",
         "attempts": 1
       }
     },
@@ -1082,11 +1082,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.872322+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.487356+09:00",
         "attempts": 1
       }
     },
@@ -1131,11 +1131,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.933930+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.504421+09:00",
         "attempts": 1
       }
     },
@@ -1181,11 +1181,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:48.993943+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.524957+09:00",
         "attempts": 1
       }
     },
@@ -1230,11 +1230,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.066772+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.556955+09:00",
         "attempts": 1
       }
     },
@@ -1279,11 +1279,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.064820+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.576506+09:00",
         "attempts": 1
       }
     },
@@ -1328,11 +1328,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.120727+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.601218+09:00",
         "attempts": 1
       }
     },
@@ -1380,11 +1380,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.235656+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.654579+09:00",
         "attempts": 1
       }
     },
@@ -1429,11 +1429,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.193939+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.645068+09:00",
         "attempts": 1
       }
     },
@@ -1480,11 +1480,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.287218+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.704213+09:00",
         "attempts": 1
       }
     },
@@ -1537,11 +1537,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.305054+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.726937+09:00",
         "attempts": 1
       }
     },
@@ -1586,11 +1586,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.328462+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.742961+09:00",
         "attempts": 1
       }
     },
@@ -1635,11 +1635,11 @@
       "universe_sources": [
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.392224+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.779965+09:00",
         "attempts": 1
       }
     },
@@ -1685,11 +1685,11 @@
         "intelligence_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.479970+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.832463+09:00",
         "attempts": 1
       }
     },
@@ -1735,11 +1735,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.470642+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.821220+09:00",
         "attempts": 1
       }
     },
@@ -1784,11 +1784,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.582640+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.867389+09:00",
         "attempts": 1
       }
     },
@@ -1834,11 +1834,11 @@
         "intelligence_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.578985+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.925902+09:00",
         "attempts": 1
       }
     },
@@ -1884,11 +1884,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.620806+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.975415+09:00",
         "attempts": 1
       }
     },
@@ -1933,11 +1933,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.716276+09:00",
+        "retrieved_at": "2026-12-30T00:58:34.964696+09:00",
         "attempts": 1
       }
     },
@@ -1982,11 +1982,11 @@
       "universe_sources": [
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.748962+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.008502+09:00",
         "attempts": 1
       }
     },
@@ -2031,11 +2031,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.751589+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.074644+09:00",
         "attempts": 1
       }
     },
@@ -2080,11 +2080,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.845897+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.115058+09:00",
         "attempts": 1
       }
     },
@@ -2129,11 +2129,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.894476+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.142964+09:00",
         "attempts": 1
       }
     },
@@ -2178,11 +2178,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.915599+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.225196+09:00",
         "attempts": 1
       }
     },
@@ -2230,11 +2230,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:49.938895+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.196655+09:00",
         "attempts": 1
       }
     },
@@ -2279,11 +2279,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:50.039903+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.221347+09:00",
         "attempts": 1
       }
     },
@@ -2329,11 +2329,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:50.018280+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.514686+09:00",
         "attempts": 1
       }
     },
@@ -2379,11 +2379,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:50.105205+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.312066+09:00",
         "attempts": 1
       }
     },
@@ -2430,11 +2430,11 @@
       "universe_sources": [
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:50.117670+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.316563+09:00",
         "attempts": 1
       }
     },
@@ -2480,11 +2480,11 @@
         "intelligence_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:50.158226+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.401136+09:00",
         "attempts": 1
       }
     },
@@ -2530,11 +2530,11 @@
         "independent_watchlist",
         "watchlist_master"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:50.225400+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.392849+09:00",
         "attempts": 1
       }
     },
@@ -2579,11 +2579,11 @@
       "universe_sources": [
         "independent_watchlist"
       ],
-      "retained_from": "2026-12-29T23:04:58.290247+09:00",
+      "retained_from": "2026-12-30T00:39:50.368778+09:00",
       "latest_attempt": {
         "status": "missing_or_stale",
         "error": null,
-        "retrieved_at": "2026-12-30T00:39:50.243758+09:00",
+        "retrieved_at": "2026-12-30T00:58:35.513368+09:00",
         "attempts": 1
       }
     }
