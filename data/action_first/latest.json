@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-29T07:24:28.175125+00:00",
+  "generated_at_utc": "2026-12-29T20:09:27.384074+00:00",
   "risk_level": "NORMAL",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [],
@@ -16,44 +16,44 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-29T07:14:25+00:00",
+      "as_of_utc": "2026-12-29T19:59:20+00:00",
       "age_minutes": 10.1,
-      "price": 60920.0,
+      "price": 60695.0,
       "previous_close": 60945.0,
-      "change_pct": -0.041
+      "change_pct": -0.41
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-28T22:15:59+00:00",
-      "age_minutes": 548.5,
-      "price": 25090.63,
-      "previous_close": 24888.18,
-      "change_pct": 0.813
+      "as_of_utc": "2026-12-29T20:09:24+00:00",
+      "age_minutes": 0.1,
+      "price": 24915.191,
+      "previous_close": 25017.28,
+      "change_pct": -0.408
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-28T21:36:52+00:00",
-      "age_minutes": 587.6,
-      "price": 7418.97,
-      "previous_close": 7301.33,
-      "change_pct": 1.611
+      "as_of_utc": "2026-12-29T20:09:26+00:00",
+      "age_minutes": 0.0,
+      "price": 7391.33,
+      "previous_close": 7349.16,
+      "change_pct": 0.574
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-28T21:15:01+00:00",
-      "age_minutes": 609.5,
-      "price": 15.43,
-      "previous_close": 17.35,
-      "change_pct": -11.066
+      "as_of_utc": "2026-12-29T19:54:16+00:00",
+      "age_minutes": 15.2,
+      "price": 15.61,
+      "previous_close": 15.68,
+      "change_pct": -0.446
     }
   },
   "recommended_actions": [
