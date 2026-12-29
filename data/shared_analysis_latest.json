@@ -1,129 +1,129 @@
 {
   "schema_version": 1,
-  "snapshot_id": "834346ba4f2a078453e5ab07",
-  "generated_at_jst": "2026-12-30T00:59:09.582442+09:00",
-  "source_commit": "51ee5080112472870c58797233ef60c9af91c033",
+  "snapshot_id": "8cf18b9634e059b6a3ab3937",
+  "generated_at_jst": "2026-12-30T01:31:01.182041+09:00",
+  "source_commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
   "expected_jpx_session": "2026-12-29",
   "scope": "public research evidence only; no private portfolio",
   "status": "complete_price_only",
   "sources": {
     "prices": {
       "path": "data/watch_close.json",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
-      "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
       "status": "available"
     },
     "screening": {
       "path": "data/screening_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "f911ea8b401c8fe9a39da0fceb3ba16966030e2716e5ad0b4c5f08be278cca66",
       "status": "available"
     },
     "screening_quality": {
       "path": "data/quality_report.json",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "4c1e5f7086c3fcd2d87c3015d78a4b58bda9298d26070896dd03b11f7e6b934b",
       "status": "available"
     },
     "fundamentals_primary": {
       "path": "data/fundamentals_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "acca4819de2518aef6a1817c6b165615cb8e1f57f103f0b7c0e61c58482fc2a1",
       "status": "available"
     },
     "company_valuation": {
       "path": "data/intelligence/company_snapshot_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "6fb0e0f526e67149be2db8592457ee91daab8a56387f4a7ab638e5772c1d4031",
       "status": "available"
     },
     "company_targets": {
       "path": "data/intelligence/intelligence_targets_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "eadc8607efe216c47eead087d7e630db47ebbf386fc71f74a088281fd2135beb",
       "status": "available"
     },
     "events": {
       "path": "data/intelligence/company_events_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "49ab63037a15db550b1805ca71f73a3242445502887afe1426caa7cff87eb1af",
       "status": "available"
     },
     "event_source_health": {
       "path": "data/intelligence/source_health_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "0ac675b80eaba353bc7c6e3c4f7d6971228b9f3575def006e1794b4b71e22d16",
       "status": "available"
     },
     "supply_demand": {
       "path": "data/supply_demand/supply_demand_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "c8ffc03893dac70462838729634ffb5018f6e6cbf14df7394b01c5d6cb8856b1",
       "status": "available"
     },
     "supply_summary": {
       "path": "data/supply_demand/supply_demand_summary_latest.json",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "5283ceacc4b7c4e8524fb2bb4fab4f665507944cecdd8c91d1aa2a0ea2a0f132",
       "status": "available"
     },
     "jpx_margin_raw": {
       "path": "data/regime/jpx_margin_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "c19fc10c714310a18a8bbfbe2fbf96c05051eeb10e13bda07c4eceb5cc3ed711",
       "status": "available"
     },
     "jpx_source_index": {
       "path": "data/regime/jpx_source_index_latest.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "f5acd6fad82a0dad12bcffb42576f6d199ac0ebb863b670fd3f8097f6e2c4668",
       "status": "available"
     },
     "market_regime": {
       "path": "data/regime/market_regime_latest.json",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "944cd5461aeb768c07fdcc4ac991ddb5ffbd0fb347b840f0c4cceebe8144e30c",
       "status": "available"
     },
     "market_coverage": {
       "path": "data/data_coverage_latest.json",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "94546c1cc19c5b1b770ee92eca044193b97a7f9b6e7338c701108daf6445fe50",
       "status": "available"
     },
     "decision_context": {
       "path": "data/decision_context_latest.json",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "fdc709a18a3423a810a6fc4a6e03efdf735d45729e459b22ff50d0b0c3b0f886",
       "status": "available"
     },
     "system_health": {
       "path": "data/health/latest.json",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "b6770aa1f447a513198f2fc9f678edf46d53ef4ddfe20a6d28032f8733f8f92c",
       "status": "available"
     },
     "public_corporate_actions": {
       "path": "config/public_corporate_actions.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "f327f59e68b8e38d833870e099c93619d3cf887498fa51348d3842b340545fa3",
       "status": "available"
     },
     "research_watchlist": {
       "path": "config/independent_watchlist.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "32192d48616f42a145d8282f9fa844db9ce1d1298cc5acc42aafea377abf0e7f",
       "status": "available"
     },
     "master_watchlist": {
       "path": "config/watchlist_master.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "e6362dc55ec1e05741a088daa23807ecc154b3b6a776adcbe11f77680d4b2593",
       "status": "available"
     },
     "intelligence_watchlist": {
       "path": "config/intelligence_watchlist.csv",
-      "commit": "51ee5080112472870c58797233ef60c9af91c033",
+      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
       "sha256": "20476f3e96a22e43d50e2cfd8bfc86f3215ef2a06bbc807ee770a7fa0382965f",
       "status": "available"
     }
@@ -141,7 +141,7 @@
       "state": "complete",
       "source_status": "complete",
       "source_expected_date": "2026-12-29",
-      "source_generated_at": "2026-12-30T00:58:35.625857+09:00"
+      "source_generated_at": "2026-12-30T01:30:22.878495+09:00"
     },
     "company_targets": {
       "covered_count": 51,
@@ -503,18 +503,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.796092+09:00",
+          "retrieved_at": "2026-12-30T01:30:09.787296+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -572,18 +572,18 @@
           "intelligence_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.772492+09:00",
+          "retrieved_at": "2026-12-30T01:30:09.731639+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -640,18 +640,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.841119+09:00",
+          "retrieved_at": "2026-12-30T01:30:09.752067+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -709,18 +709,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.846391+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.002671+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -779,18 +779,18 @@
           "intelligence_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.894698+09:00",
+          "retrieved_at": "2026-12-30T01:30:09.956359+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -848,18 +848,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.931477+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.010128+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -918,18 +918,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.949179+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.258283+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -986,18 +986,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:33.978903+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.289132+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1057,18 +1057,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.111810+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.235266+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1125,18 +1125,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.068098+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.494192+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1193,18 +1193,18 @@
         "universe_sources": [
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.078663+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.446322+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1263,18 +1263,18 @@
           "intelligence_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.217361+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.469905+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1332,18 +1332,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.200102+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.658397+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1400,18 +1400,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.297438+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.646035+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1468,18 +1468,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.277071+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.668251+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1538,18 +1538,18 @@
           "intelligence_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.326602+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.882149+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1607,18 +1607,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.399571+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.847703+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1675,18 +1675,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.371112+09:00",
+          "retrieved_at": "2026-12-30T01:30:10.850473+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1743,18 +1743,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.414480+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.075645+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1811,18 +1811,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.458178+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.042000+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1880,18 +1880,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.487356+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.090870+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -1948,18 +1948,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.504421+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.270217+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2017,18 +2017,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.524957+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.252629+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2085,18 +2085,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.556955+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.379948+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2153,18 +2153,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.576506+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.516936+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2221,18 +2221,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.601218+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.462214+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2292,18 +2292,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.654579+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.568742+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2360,18 +2360,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.645068+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.654303+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2430,18 +2430,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.704213+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.706283+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2506,18 +2506,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.726937+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.945218+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2586,18 +2586,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.742961+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.842121+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2654,18 +2654,18 @@
         "universe_sources": [
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.779965+09:00",
+          "retrieved_at": "2026-12-30T01:30:11.897001+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2723,18 +2723,18 @@
           "intelligence_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.832463+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.128323+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2792,18 +2792,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.821220+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.090773+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2860,18 +2860,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.867389+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.138530+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2929,18 +2929,18 @@
           "intelligence_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.925902+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.294363+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -2998,18 +2998,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.975415+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.325892+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3066,18 +3066,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:34.964696+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.350842+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3134,18 +3134,18 @@
         "universe_sources": [
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.008502+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.510166+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3202,18 +3202,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.074644+09:00",
+          "retrieved_at": "2026-12-30T01:30:22.836302+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3270,18 +3270,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.115058+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.553860+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3338,18 +3338,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.142964+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.795039+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3406,18 +3406,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.225196+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.783511+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3477,18 +3477,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.196655+09:00",
+          "retrieved_at": "2026-12-30T01:30:13.127709+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3545,18 +3545,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.221347+09:00",
+          "retrieved_at": "2026-12-30T01:30:12.990453+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3614,18 +3614,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.514686+09:00",
+          "retrieved_at": "2026-12-30T01:30:13.225320+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3683,18 +3683,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.312066+09:00",
+          "retrieved_at": "2026-12-30T01:30:13.341673+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3753,18 +3753,18 @@
         "universe_sources": [
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.316563+09:00",
+          "retrieved_at": "2026-12-30T01:30:13.429641+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3822,18 +3822,18 @@
           "intelligence_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.401136+09:00",
+          "retrieved_at": "2026-12-30T01:30:13.552702+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3891,18 +3891,18 @@
           "independent_watchlist",
           "watchlist_master"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.392849+09:00",
+          "retrieved_at": "2026-12-30T01:30:13.600516+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
@@ -3959,18 +3959,18 @@
         "universe_sources": [
           "independent_watchlist"
         ],
-        "retained_from": "2026-12-30T00:39:50.368778+09:00",
+        "retained_from": "2026-12-30T00:58:35.625857+09:00",
         "latest_attempt": {
           "status": "missing_or_stale",
           "error": null,
-          "retrieved_at": "2026-12-30T00:58:35.513368+09:00",
+          "retrieved_at": "2026-12-30T01:30:13.752537+09:00",
           "attempts": 1
         }
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "51ee5080112472870c58797233ef60c9af91c033",
-        "sha256": "1cf077002df0b8b06819dfa4487d45cda7ba5f45d3977cbbd8c677fd681b0dec",
+        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
       "comparison_assessment": {
