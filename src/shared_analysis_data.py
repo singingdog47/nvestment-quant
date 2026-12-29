@@ -17,10 +17,10 @@ import re
 from zoneinfo import ZoneInfo
 
 try:
-    from src.independent_watch_close import load_codes, collection_session
+    from src.independent_watch_close import load_codes, collection_session, load_public_actions, apply_public_actions, ACTION_PATH
     from src.jpx_market_calendar import is_jpx_session
 except ModuleNotFoundError:
-    from independent_watch_close import load_codes, collection_session
+    from independent_watch_close import load_codes, collection_session, load_public_actions, apply_public_actions, ACTION_PATH
     from jpx_market_calendar import is_jpx_session
 
 JST = ZoneInfo("Asia/Tokyo")
@@ -43,6 +43,7 @@ PATHS = {
     "market_coverage": "data/data_coverage_latest.json",
     "decision_context": "data/decision_context_latest.json",
     "system_health": "data/health/latest.json",
+    "public_corporate_actions": ACTION_PATH,
     "research_watchlist": "config/independent_watchlist.csv",
     "master_watchlist": "config/watchlist_master.csv",
     "intelligence_watchlist": "config/intelligence_watchlist.csv",
@@ -145,7 +146,7 @@ def margin_coverage(rows, index):
             "note": "No normalized security-level margin balances; source sample may not cover all securities."}
 
 
-def corporate_action_evidence(events, target, current, historical):
+def corporate_action_evidence(events, target, current, historical, actions):
     pattern = re.compile(r"株式分割|株式併合|新株予約権|ライツ[・ ]?オファリング|"
                          r"stock split|reverse split|rights (?:issue|offering)|warrants?", re.I)
     candidates = []
@@ -159,6 +160,8 @@ def corporate_action_evidence(events, target, current, historical):
     splits = {c: h["quote"].get("split_dates") for c, h in historical.items()
               if h["quote"].get("split_dates")}
     return {"state": "unverified", "provider_split_dates": splits,
+            "verified_manual_actions": [a for a in actions if a["code"] in target],
+            "comparison_blocked_codes": sorted(c for c,h in current.items() if h["comparison_assessment"].get("known_action_blocked_periods")),
             "event_candidates": candidates,
             "current_prices_with_provider_split_check": sum(
                 "split_dates" in h["quote"] for h in current.values()),
@@ -183,6 +186,7 @@ def build(root, source_commit, now=None, previous=None):
     now = (now or dt.datetime.now(JST)).astimezone(JST)
     day = completed_session(now)
     target = load_codes(root)
+    actions = load_public_actions(root)
     previous = safe_previous(previous)
     objects, refs = {}, {}
     for key in PATHS:
@@ -217,7 +221,13 @@ def build(root, source_commit, now=None, previous=None):
                 historical[code] = {"quote": pq, "source_ref": prior["source_ref"]}
         if code in historical and historical[code]["quote"]["price_date"] == str(day):
             h = historical[code]
-            current[code] = dict(h, status=("current_source" if h["source_ref"]["commit"] == source_commit
+            assessed = apply_public_actions(h["quote"],actions,day)
+            current[code] = dict(h, comparison_assessment={
+                "known_action_blocked_periods": assessed.get("known_action_blocked_periods",[]),
+                "known_public_actions": assessed.get("known_public_actions",[]),
+                "returns_pct": assessed.get("returns_pct",{}),
+                "volume_ratio": assessed.get("volume_ratio"),
+            }, status=("current_source" if h["source_ref"]["commit"] == source_commit
                                             else "retained_verified_same_session"))
         else:
             missing.append(code)
@@ -235,7 +245,7 @@ def build(root, source_commit, now=None, previous=None):
     price_coverage = {"expected_jpx_session": str(day), "target_count": len(target),
                       "current_count": len(current), "missing_codes": missing,
                       "volume_count": sum(number(v["quote"].get("volume")) for v in current.values()),
-                      "return_20d_count": sum("20" in (v["quote"].get("returns_pct") or {}) for v in current.values()),
+                      "return_20d_count": sum("20" in (v["comparison_assessment"].get("returns_pct") or {}) for v in current.values()),
                       "retained_same_session_count": sum(v["status"] != "current_source" for v in current.values()),
                       "state": "complete" if not missing else ("partial" if current else "missing"),
                       "source_status": watch.get("status", "missing"),
@@ -271,7 +281,7 @@ def build(root, source_commit, now=None, previous=None):
             "price_as_of": dated_strings(supply,"price_as_of"),
             "note": "Short-interest is not Japanese exchange margin balance; missing margin remains unverified"},
         "jpx_margin": margin_coverage(objects["jpx_margin_raw"], objects["jpx_source_index"]),
-        "corporate_actions": corporate_action_evidence(events,target_set,current,historical),
+        "corporate_actions": corporate_action_evidence(events,target_set,current,historical,actions),
         "events": {"matched_company_count":len(jp_codes(events,target_set)),
                    "event_rows": len(events), "completeness": "unverified",
                    "source_health": [{k:h.get(k) for k in ("source","status","records","fetched_at","source_tier")}
@@ -303,7 +313,7 @@ def build(root, source_commit, now=None, previous=None):
                 break
 
     # One version ID for the underlying evidence, not a time-based pseudo refresh.
-    identity = {"evidence_contract_revision":2,"expected_jpx_session":str(day),
+    identity = {"evidence_contract_revision":3,"expected_jpx_session":str(day),
                 "hashes":{k:v.get("sha256",v["status"]) for k,v in refs.items()},
                 "retained":{c:(h["source_ref"]["sha256"],h["quote"]["price_date"])
                             for c,h in historical.items()}}
@@ -320,7 +330,7 @@ def build(root, source_commit, now=None, previous=None):
                 "dates":"Respect actual observation dates, not generated_at; current prior session before close",
                 "price":"Use price_observations for completed JP research prices; not executable quote",
                 "other":"Read allowlisted pinned files and coverage; missing is unknown, not adverse or zero",
-                "corporate_actions":"Verify effective/ex-right dates, ratio, separate entitlement and broker execution; no automatic holdings or P&L changes from a price discontinuity or news title.",
+                "corporate_actions":"Use comparison_assessment for returns/volume ratios; raw quote unchanged. Verify effective/ex-right dates, ratio, separate entitlement and broker execution; no automatic holdings or P&L changes from a price discontinuity or news title.",
                 "private":"Join latest authorized Drive originals/decision ledgers locally; never publish holdings or user-specific analysis",
                 "interpretation":"Independent analysis; no trade or portfolio allocation instruction",
             }}

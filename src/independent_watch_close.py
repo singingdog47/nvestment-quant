@@ -24,6 +24,8 @@ except ModuleNotFoundError:
 
 JST = ZoneInfo("Asia/Tokyo")
 FILES = ("independent_watchlist", "watchlist_master", "intelligence_watchlist")
+ACTION_PATH = "config/public_corporate_actions.csv"
+ACTION_TYPES = {"stock_split", "reverse_split", "warrant_allotment", "share_allotment"}
 BENCHMARKS = {"nikkei225": "^N225", "topix_etf_proxy": "1306.T"}
 SOURCE = "Yahoo Finance daily chart (secondary; not exchange-certified)"
 CLOSE_TIME = dt.time(15, 30)
@@ -71,6 +73,67 @@ def load_codes(root):
     if not sources:
         raise ValueError("Empty public watchlist")
     return {c: sorted(set(s)) for c, s in sorted(sources.items())}
+
+
+def load_public_actions(root):
+    """Manually verified public events, NOT a complete corporate-action feed."""
+    path = pathlib.Path(root) / ACTION_PATH
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        required = {"market", "code", "action_type", "ex_date", "effective_date",
+                    "ratio_from", "ratio_to", "source_url", "calendar_source_url"}
+        if not required.issubset(reader.fieldnames or []):
+            raise ValueError("Invalid corporate action register headers")
+        rows, seen = [], set()
+        for row in reader:
+            day, effective = (dt.date.fromisoformat(row[k]) for k in ("ex_date", "effective_date"))
+            key = (row["code"], row["action_type"], day)
+            if (row["market"] != "JP" or not CODE.fullmatch(row["code"])
+                    or row["action_type"] not in ACTION_TYPES or day > effective
+                    or not is_jpx_session(day) or key in seen
+                    or not all(number(float(row[k]), True) for k in ("ratio_from", "ratio_to"))
+                    or not all(row[k].startswith("https://") for k in ("source_url", "calendar_source_url"))):
+                raise ValueError("Invalid or duplicate public corporate action")
+            seen.add(key)
+            rows.append({k: row[k] for k in sorted(required)})
+    return rows
+
+
+def apply_public_actions(row, actions, day):
+    """Retain raw close; suppress unadjusted comparisons crossing a known action."""
+    if not isinstance(row, dict) or row.get("status") != "dated_quote":
+        return row
+    row = dict(row)
+    applicable = [a for a in actions if a["code"] + ".T" == row.get("ticker")
+                  and dt.date.fromisoformat(a["ex_date"]) <= day]
+    blocked = set(row.get("known_action_blocked_periods", []))
+    base_dates = row.get("comparison_base_dates", {})
+    # Legacy retained quotes without base-day evidence cannot establish
+    # comparability if a relevant action may have occurred in the lookback.
+    for n in (1, 5, 20):
+        base = base_dates.get(str(n))
+        if n == 1 and base is None:
+            base = row.get("previous_price_date")
+        if base is None:
+            if applicable:
+                blocked.add(n)
+        elif any(dt.date.fromisoformat(base) < dt.date.fromisoformat(a["ex_date"]) <= day
+                 for a in applicable):
+            blocked.add(n)
+    row["known_action_blocked_periods"] = sorted(blocked)
+    row["known_public_actions"] = applicable
+    row["returns_pct"] = {k:v for k,v in row.get("returns_pct",{}).items()
+                          if int(k) not in blocked}
+    row["relative_to_topix_etf_proxy_pct_points"] = {
+        k:v for k,v in row.get("relative_to_topix_etf_proxy_pct_points",{}).items()
+        if int(k) not in blocked}
+    if 20 in blocked:
+        row["volume_ratio"] = None
+    if 1 in blocked:
+        row["previous_close_comparison"] = "known_corporate_action_crossing_not_comparable"
+    return row
 
 
 def as_jst(ts):
@@ -125,10 +188,12 @@ def summarize(result, ticker, day, received):
     split_dates = sorted({as_jst(e["date"]).date() for e in
                           (result.get("events", {}).get("splits") or {}).values()})
     returns = {}
+    comparison_base_dates = {}
     blocked = []
     for n in (1, 5, 20):
         if len(prices) <= n:
             continue
+        comparison_base_dates[str(n)] = dates[-1-n].isoformat()
         if any(dates[-1-n] < s <= day for s in split_dates):
             blocked.append(n)
         else:
@@ -148,6 +213,7 @@ def summarize(result, ticker, day, received):
                 previous_price_date=dates[-2].isoformat() if len(prices) > 1 else None,
                 volume=vols[-1], volume_ratio=volume_ratio, returns_pct=returns,
                 split_dates=[d.isoformat() for d in split_dates], split_blocked_periods=blocked,
+                comparison_base_dates=comparison_base_dates,
                 history_count=len(prices),
                 previous_close_comparison=("split_crossing_not_comparable" if 1 in blocked
                                            else "corporate_action_check_required"),
@@ -222,8 +288,9 @@ def retain_same_day(rows, previous, day):
     return rows
 
 
-def snapshot(codes, rows, benchmarks, day, started, previous=None):
+def snapshot(codes, rows, benchmarks, day, started, previous=None, actions=()):
     rows = retain_same_day(rows, previous or {}, day)
+    rows = {c: apply_public_actions(r,actions,day) for c,r in rows.items()}
     for code, row in rows.items():
         row["universe_sources"] = codes[code]
         ref = benchmarks.get("topix_etf_proxy", {})
@@ -248,6 +315,8 @@ def snapshot(codes, rows, benchmarks, day, started, previous=None):
             "benchmarks": benchmarks,
             "coverage_scope": "public research universe only; not private PF",
             "credit_status": "not_collected", "ir_status": "not_collected",
+            "corporate_action_coverage": "partial_manual_register_and_provider_splits; not comprehensive",
+            "corporate_action_blocked_codes": [c for c,r in rows.items() if r.get("known_action_blocked_periods")],
             "quotes": rows}
 
 
@@ -289,6 +358,7 @@ def main():
         print(session.isoformat() if session else "none")
         return
     codes = load_codes(args.root)
+    actions = load_public_actions(args.root)
     if args.audit_session:
         print("Verified price coverage:", audit_coverage(read_previous(args.output), codes, args.audit_session))
         return
@@ -307,7 +377,7 @@ def main():
         raise SystemExit("Collection session changed during collection; no mixed-session release")
     rows = {c: results[c] for c in codes}
     benchmarks = {k: results[k] for k in BENCHMARKS}
-    output = snapshot(codes, rows, benchmarks, day, started, read_previous(args.output))
+    output = snapshot(codes, rows, benchmarks, day, started, read_previous(args.output), actions)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.output.with_suffix(".tmp")
     temporary.write_text(json.dumps(output, ensure_ascii=False, indent=2,
