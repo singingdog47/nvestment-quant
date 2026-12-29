@@ -6,12 +6,12 @@ Generated quality score: **0.669** / actionable=False
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-28T17:52:50+00:00",
-  "generated_at_utc": "2026-12-28T17:52:50+00:00",
+  "generated_at": "2026-12-29T04:14:04+00:00",
+  "generated_at_utc": "2026-12-29T04:14:04+00:00",
   "date_jst": "2026-12-29",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 56.3,
+  "regime_score": 55.96,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -30,28 +30,28 @@ Generated quality score: **0.669** / actionable=False
     "THIN_LIQUIDITY"
   ],
   "components": {
-    "trend": 56.643474628396476,
-    "stress": 79.03000011444092,
+    "trend": 55.24234779996932,
+    "stress": 81.76999977111817,
     "participation": 43.41188762479684,
-    "liquidity": 32.821314454037754,
+    "liquidity": 28.787906831730073,
     "positioning": 59.422081278935224
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 15.90999984741211,
+    "vix": 15.430000305175781,
     "hy_oas": 3.53,
     "ig_oas": 0.96,
-    "treasury_volatility_proxy": 79.29,
-    "treasury_volatility_percentile_rank": 0.6151,
-    "treasury_volatility_stress_score": 53.87,
-    "treasury_volatility_as_of_date": "2026-12-24",
+    "treasury_volatility_proxy": 73.87,
+    "treasury_volatility_percentile_rank": 0.4881,
+    "treasury_volatility_stress_score": 63.39,
+    "treasury_volatility_as_of_date": "2026-12-28",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9498,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-28T17:52:47.963574+00:00",
     "nfci": -0.438,
-    "volume_ratio20_mean": 0.4938828613509437,
+    "volume_ratio20_mean": 0.39304767079325187,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -94,7 +94,7 @@ Generated quality score: **0.669** / actionable=False
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60245.0390625,
+        "spot": 60491.41015625,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -150,7 +150,7 @@ Generated quality score: **0.669** / actionable=False
 
 ## Integration health
 {
-  "generated_at": "2026-12-28T17:53:55+00:00",
+  "generated_at": "2026-12-29T04:15:16+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -161,25 +161,25 @@ Generated quality score: **0.669** / actionable=False
     "v1_3_screening": {
       "status": "ok",
       "path": "data/screening_latest.csv",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_screening_full": {
       "status": "ok",
       "path": "data/screening_full.csv.gz",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_quality": {
       "status": "ok",
       "path": "data/quality_report.json",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_daily_report": {
       "status": "ok",
       "path": "data/daily_report.md",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "fundamentals": {
@@ -194,10 +194,10 @@ Generated quality score: **0.669** / actionable=False
 
 ## Source health
 - TDnet: not_implemented / records=0 / tier=primary / Authorised TDnet feed not configured; disclosure coverage unverified
-- EDINET: ok / records=10 / tier=primary
-- SEC: partial / records=25 / tier=primary / RCBC:CIK missing
+- EDINET: ok / records=8 / tier=primary
+- SEC: partial / records=24 / tier=primary / RCBC:CIK missing
 - CompanyIR: missing / records=0 / tier=primary / official pages checked=0/62; not full disclosure coverage | 
-- NewsRSS: ok / records=56 / tier=secondary
+- NewsRSS: ok / records=52 / tier=secondary
 - yfinance: ok / records=79 / tier=secondary
 
 ## v1.3 Daily Quant Screen report (existing output; preserved)
@@ -274,9 +274,7 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 ## Critical / high company events
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Mon, 07 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Thu, 24 Dec 2026 | mna | ほくほくフィナンシャルグループ[8377]：連結子会社による孫会社の吸収合併に関するお知らせ 2026年12月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE5aeUN2aGRDYnZqSWZNNmgyNDZtdElSaHdOSkkyUXhjNUQwSVpvdGJFbWw5emVLd2JkTUtjTVhsNXJCTzBqSDRwWS1TdXlXbXoyVWdUN3Iwbm1sQjNUSHJQRFJVRXhldnpSUHc?oc=5
-- [CRITICAL] 3635 コーエーテクモホールディングス | Tue, 15 Dec 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5
 - [CRITICAL] 8622 水戸証券 | Tue, 28 Apr 2026 | earnings | 水戸証券[8622]：2026年３月期決算短信〔日本基準〕(非連結) 2026年4月28日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UWpSZ2ZPQk5zd0k2Y0lfMzZuZUx3TTVLT2kxY000UElhaEc2MmViNEc2Zl9SZ2hIYVVHTmtfSTd3Uk9DVmdmM050WlJhcUFpVktoYjk2c1FSM3VmcWV5bklLQXg4OFFVX2c?oc=5
-- [HIGH] NHI National Health Investors, Inc. Common Stock | 2026-11-13 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/877860/000087786026000230/nhi-20261109.htm
 - [HIGH] CMBT CMB.TECH NV Ordinary Shares | 2026-11-17 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1604481/000091957426008175/p15156436_6-k.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_6-k.htm
 - [HIGH] SBLK Star Bulk Carriers Corp. - Common Shares | 2026-11-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1386716/000095015726001277/form6-k.htm
@@ -299,8 +297,6 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] HAFN Hafnia Limited Common Shares | 2026-12-16 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1815779/000114036126048276/ef20087829_6k.htm
 - [HIGH] HAFN Hafnia Limited Common Shares | 2026-12-17 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1815779/000114036126048395/ef20087911_6k.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008512/p15187020_6-k.htm
-- [HIGH] 6965 浜松ホトニクス | 2026-12-22 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZPV3
-- [HIGH] 6072 ERTH Group Co.,Ltd. | 2026-12-22 | filing | 訂正有価証券届出書（参照方式） | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZPU7
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-12-22 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526506922/ck0002017206-20261222.htm
 - [HIGH] 8766 東京海上ホールディングス | 2026-12-23 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQ2F
 - [HIGH] 3563 FOOD & LIFE COMPANIES | 2026-12-23 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQ0G
