@@ -17,10 +17,10 @@ import re
 from zoneinfo import ZoneInfo
 
 try:
-    from src.independent_watch_close import load_codes
+    from src.independent_watch_close import load_codes, collection_session
     from src.jpx_market_calendar import is_jpx_session
 except ModuleNotFoundError:
-    from independent_watch_close import load_codes
+    from independent_watch_close import load_codes, collection_session
     from jpx_market_calendar import is_jpx_session
 
 JST = ZoneInfo("Asia/Tokyo")
@@ -37,6 +37,8 @@ PATHS = {
     "event_source_health": "data/intelligence/source_health_latest.csv",
     "supply_demand": "data/supply_demand/supply_demand_latest.csv",
     "supply_summary": "data/supply_demand/supply_demand_summary_latest.json",
+    "jpx_margin_raw": "data/regime/jpx_margin_latest.csv",
+    "jpx_source_index": "data/regime/jpx_source_index_latest.csv",
     "market_regime": "data/regime/market_regime_latest.json",
     "market_coverage": "data/data_coverage_latest.json",
     "decision_context": "data/decision_context_latest.json",
@@ -86,7 +88,7 @@ def valid_close(row, code, day, now):
     fetched = timestamp(row.get("retrieved_at"))
     if not t or not fetched or t.date() != day or not t <= fetched <= now:
         return False
-    if fetched.date() != day or fetched.time() < dt.time(15, 50):
+    if collection_session(fetched) != day:
         return False
     if t.time() < dt.time(15, 30):
         end = timestamp(row.get("session_end"))
@@ -123,6 +125,45 @@ def jp_codes(rows, target, predicate=lambda r: True):
 
 def dated_strings(rows, key):
     return sorted({str(r.get(key)) for r in (rows or []) if r.get(key)})
+
+
+def margin_coverage(rows, index):
+    # This raw JPX download can cover only a subset of securities and
+    # has no validated normalized credit-balance schema yet.
+    matches = [r for r in (index or []) if r.get("dataset") == "margin"]
+    record = matches[0] if len(matches) == 1 else {}
+    try:
+        reported = int(record["rows"])
+    except (KeyError, ValueError, TypeError):
+        reported = None
+    saved = len(rows or [])
+    state = ("missing" if not saved or reported is None else
+             "row_count_mismatch" if reported != saved else "raw_only_unverified")
+    return {"state": state, "source_rows": reported, "saved_rows": saved,
+            "source_url": record.get("download_url"), "retrieved_at": record.get("fetched_at"),
+            "verified_security_balance_count": 0,
+            "note": "No normalized security-level margin balances; source sample may not cover all securities."}
+
+
+def corporate_action_evidence(events, target, current, historical):
+    pattern = re.compile(r"株式分割|株式併合|新株予約権|ライツ[・ ]?オファリング|"
+                         r"stock split|reverse split|rights (?:issue|offering)|warrants?", re.I)
+    candidates = []
+    for r in events:
+        code = str(r.get("code", "")).strip().upper()
+        title = r.get("title") or ""
+        if code not in target or r.get("market") not in ("JP", None) or not pattern.search(title):
+            continue
+        candidates.append({k: r.get(k) for k in ("code", "event_date", "title", "source",
+                                                  "source_url", "source_tier", "data_status")})
+    splits = {c: h["quote"].get("split_dates") for c, h in historical.items()
+              if h["quote"].get("split_dates")}
+    return {"state": "unverified", "provider_split_dates": splits,
+            "event_candidates": candidates,
+            "current_prices_with_provider_split_check": sum(
+                "split_dates" in h["quote"] for h in current.values()),
+            "note": "Announcement dates are not effective/ex-right dates. Rights holdings, split entitlement, "
+                    "cost basis and order adjustments require verified corporate action terms and private broker originals."}
 
 
 def safe_previous(value):
@@ -200,27 +241,37 @@ def build(root, source_commit, now=None, previous=None):
                       "source_status": watch.get("status", "missing"),
                       "source_expected_date": watch.get("expected_date"),
                       "source_generated_at": watch.get("generated_at")}
+    primary_codes = jp_codes(primary,target_set,lambda r:
+        r.get("source_tier")=="primary" and bool(r.get("document_id")) and bool(r.get("filed_date"))
+        and any(number(r.get(k)) for k in ("net_sales_jpy","assets_jpy","liabilities_jpy")))
+    valuation_codes = jp_codes(valuations,target_set,lambda r:
+        any(number(r.get(k),True) for k in ("yf_trailing_pe","yf_forward_pe","yf_pbr")))
+    supply_codes = jp_codes(supply,target_set)
+    dated_short_codes = jp_codes(supply,target_set,lambda r:
+        bool(r.get("short_interest_as_of")) and number(r.get("shares_short")))
     coverage = {
         "prices": price_coverage,
         "company_targets": {"covered_count": len(jp_codes(targets,target_set)),
                             "missing_codes": sorted(target_set-jp_codes(targets,target_set))},
         "fundamentals_primary": {
-            "covered_count": len(jp_codes(primary,target_set,lambda r:
-                r.get("source_tier")=="primary" and bool(r.get("document_id")) and bool(r.get("filed_date"))
-                and any(number(r.get(k)) for k in ("net_sales_jpy","assets_jpy","liabilities_jpy")))),
+            "covered_count": len(primary_codes),
+            "missing_codes": sorted(target_set-primary_codes),
             "filed_dates": dated_strings(primary,"filed_date"),
             "note": "Filing observations, not a guarantee for latest period or complete statements"},
         "company_valuation": {
-            "covered_count": len(jp_codes(valuations,target_set,lambda r:
-                any(number(r.get(k),True) for k in ("yf_trailing_pe","yf_forward_pe","yf_pbr")))),
+            "covered_count": len(valuation_codes),
+            "missing_codes": sorted(target_set-valuation_codes),
             "retrieved_at": dated_strings(valuations,"fetched_at"),
             "note": "Secondary valuation and own price timestamp; never substitute as verified session close"},
         "supply_demand": {
-            "target_rows_count": len(jp_codes(supply,target_set)),
-            "dated_short_interest_count": len(jp_codes(supply,target_set,lambda r:
-                bool(r.get("short_interest_as_of")) and number(r.get("shares_short")))),
+            "target_rows_count": len(supply_codes),
+            "missing_codes": sorted(target_set-supply_codes),
+            "dated_short_interest_count": len(dated_short_codes),
+            "missing_dated_short_interest_codes": sorted(target_set-dated_short_codes),
             "price_as_of": dated_strings(supply,"price_as_of"),
             "note": "Short-interest is not Japanese exchange margin balance; missing margin remains unverified"},
+        "jpx_margin": margin_coverage(objects["jpx_margin_raw"], objects["jpx_source_index"]),
+        "corporate_actions": corporate_action_evidence(events,target_set,current,historical),
         "events": {"matched_company_count":len(jp_codes(events,target_set)),
                    "event_rows": len(events), "completeness": "unverified",
                    "source_health": [{k:h.get(k) for k in ("source","status","records","fetched_at","source_tier")}
@@ -252,7 +303,7 @@ def build(root, source_commit, now=None, previous=None):
                 break
 
     # One version ID for the underlying evidence, not a time-based pseudo refresh.
-    identity = {"expected_jpx_session":str(day),
+    identity = {"evidence_contract_revision":2,"expected_jpx_session":str(day),
                 "hashes":{k:v.get("sha256",v["status"]) for k,v in refs.items()},
                 "retained":{c:(h["source_ref"]["sha256"],h["quote"]["price_date"])
                             for c,h in historical.items()}}
@@ -269,6 +320,7 @@ def build(root, source_commit, now=None, previous=None):
                 "dates":"Respect actual observation dates, not generated_at; current prior session before close",
                 "price":"Use price_observations for completed JP research prices; not executable quote",
                 "other":"Read allowlisted pinned files and coverage; missing is unknown, not adverse or zero",
+                "corporate_actions":"Verify effective/ex-right dates, ratio, separate entitlement and broker execution; no automatic holdings or P&L changes from a price discontinuity or news title.",
                 "private":"Join latest authorized Drive originals/decision ledgers locally; never publish holdings or user-specific analysis",
                 "interpretation":"Independent analysis; no trade or portfolio allocation instruction",
             }}
