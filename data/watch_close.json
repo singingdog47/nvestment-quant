@@ -2,8 +2,8 @@
   "schema_version": 2,
   "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
   "expected_date": "2026-12-30",
-  "started_at": "2026-12-30T23:55:52.239384+09:00",
-  "generated_at": "2026-12-30T23:55:53.918326+09:00",
+  "started_at": "2026-12-31T00:35:52.938985+09:00",
+  "generated_at": "2026-12-31T00:35:55.381425+09:00",
   "status": "complete",
   "total": 51,
   "attempted_count": 51,
@@ -16,71 +16,23 @@
     "20": 50
   },
   "missing_codes": [],
-  "retained_count": 0,
+  "retained_count": 51,
   "early_last_trade_codes": [],
   "benchmarks": {
     "nikkei225": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
       "ticker": "^N225",
-      "retrieved_at": "2026-12-30T23:55:53.775658+09:00",
-      "price_date": "2026-12-30",
-      "status": "dated_quote",
-      "market_time": "2026-12-30T15:45:03+09:00",
-      "session_end": "2026-12-30T15:30:00+09:00",
-      "last_trade_before_close": false,
-      "close_verification": "provider_last_trade_at_or_after_close",
-      "close": 61060.4609375,
-      "previous_close": 60755.80859375,
-      "previous_price_date": "2026-12-29",
-      "volume": 0,
-      "volume_ratio": 0.0,
-      "returns_pct": {
-        "1": 0.501,
-        "5": 1.435,
-        "20": 0.705
-      },
-      "split_dates": [],
-      "split_blocked_periods": [],
-      "comparison_base_dates": {
-        "1": "2026-12-29",
-        "5": "2026-12-23",
-        "20": "2026-12-02"
-      },
-      "history_count": 63,
-      "previous_close_comparison": "corporate_action_check_required",
-      "corporate_action_coverage": "provider_splits_only; rights_and_other_actions_unverified",
+      "retrieved_at": "2026-12-31T00:35:55.331430+09:00",
+      "price_date": "2026-12-29",
+      "status": "missing_or_stale",
       "attempts": 1
     },
     "topix_etf_proxy": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
       "ticker": "1306.T",
-      "retrieved_at": "2026-12-30T23:55:53.837761+09:00",
-      "price_date": "2026-12-30",
-      "status": "dated_quote",
-      "market_time": "2026-12-30T15:30:00+09:00",
-      "session_end": "2026-12-30T15:30:00+09:00",
-      "last_trade_before_close": false,
-      "close_verification": "provider_last_trade_at_or_after_close",
-      "close": 419.29998779296875,
-      "previous_close": 417.5,
-      "previous_price_date": "2026-12-29",
-      "volume": 8658820,
-      "volume_ratio": 0.5203,
-      "returns_pct": {
-        "1": 0.431,
-        "5": 2.393,
-        "20": 1.797
-      },
-      "split_dates": [],
-      "split_blocked_periods": [],
-      "comparison_base_dates": {
-        "1": "2026-12-29",
-        "5": "2026-12-23",
-        "20": "2026-12-02"
-      },
-      "history_count": 63,
-      "previous_close_comparison": "corporate_action_check_required",
-      "corporate_action_coverage": "provider_splits_only; rights_and_other_actions_unverified",
+      "retrieved_at": "2026-12-31T00:35:55.296115+09:00",
+      "price_date": "2026-12-29",
+      "status": "missing_or_stale",
       "attempts": 1
     }
   },
@@ -132,7 +84,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.147192+09:00",
+        "attempts": 1
+      }
     },
     "215A": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -175,7 +134,14 @@
       "universe_sources": [
         "intelligence_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.061134+09:00",
+        "attempts": 1
+      }
     },
     "2326": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -217,7 +183,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.123887+09:00",
+        "attempts": 1
+      }
     },
     "2585": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -260,7 +233,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.172381+09:00",
+        "attempts": 1
+      }
     },
     "2726": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -304,7 +284,14 @@
         "independent_watchlist",
         "intelligence_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.282037+09:00",
+        "attempts": 1
+      }
     },
     "2802": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -347,7 +334,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.247663+09:00",
+        "attempts": 1
+      }
     },
     "285A": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -389,7 +383,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.306026+09:00",
+        "attempts": 1
+      }
     },
     "2929": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -431,7 +432,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.401086+09:00",
+        "attempts": 1
+      }
     },
     "3099": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -474,7 +482,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.416832+09:00",
+        "attempts": 1
+      }
     },
     "3395": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -516,7 +531,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.440812+09:00",
+        "attempts": 1
+      }
     },
     "3563": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -558,7 +580,14 @@
       },
       "universe_sources": [
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.496865+09:00",
+        "attempts": 1
+      }
     },
     "3635": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -602,7 +631,14 @@
         "independent_watchlist",
         "intelligence_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.574801+09:00",
+        "attempts": 1
+      }
     },
     "3678": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -645,7 +681,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.572580+09:00",
+        "attempts": 1
+      }
     },
     "3778": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -687,7 +730,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.634674+09:00",
+        "attempts": 1
+      }
     },
     "3991": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -729,7 +779,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.755748+09:00",
+        "attempts": 1
+      }
     },
     "4063": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -773,7 +830,14 @@
         "independent_watchlist",
         "intelligence_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.677151+09:00",
+        "attempts": 1
+      }
     },
     "409A": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -816,7 +880,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.756200+09:00",
+        "attempts": 1
+      }
     },
     "4490": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -858,7 +929,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.769085+09:00",
+        "attempts": 1
+      }
     },
     "4666": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -900,7 +978,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.858834+09:00",
+        "attempts": 1
+      }
     },
     "4689": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -942,7 +1027,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.946251+09:00",
+        "attempts": 1
+      }
     },
     "4996": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -985,7 +1077,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:53.904277+09:00",
+        "attempts": 1
+      }
     },
     "5013": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1027,7 +1126,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.004117+09:00",
+        "attempts": 1
+      }
     },
     "5032": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1070,7 +1176,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.050834+09:00",
+        "attempts": 1
+      }
     },
     "5132": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1112,7 +1225,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.121260+09:00",
+        "attempts": 1
+      }
     },
     "5590": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1154,7 +1274,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.132393+09:00",
+        "attempts": 1
+      }
     },
     "5591": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1196,7 +1323,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.173996+09:00",
+        "attempts": 1
+      }
     },
     "5706": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1239,7 +1373,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.272900+09:00",
+        "attempts": 1
+      }
     },
     "5838": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1281,7 +1422,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.209651+09:00",
+        "attempts": 1
+      }
     },
     "6036": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1325,7 +1473,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.317467+09:00",
+        "attempts": 1
+      }
     },
     "6072": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1378,7 +1533,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.300040+09:00",
+        "attempts": 1
+      }
     },
     "6235": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1420,7 +1582,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.359993+09:00",
+        "attempts": 1
+      }
     },
     "6561": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1462,7 +1631,14 @@
       },
       "universe_sources": [
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.445199+09:00",
+        "attempts": 1
+      }
     },
     "6701": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1505,7 +1681,14 @@
       "universe_sources": [
         "intelligence_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.476396+09:00",
+        "attempts": 1
+      }
     },
     "6750": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1548,7 +1731,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.534375+09:00",
+        "attempts": 1
+      }
     },
     "6958": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1590,7 +1780,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.598815+09:00",
+        "attempts": 1
+      }
     },
     "6965": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1633,7 +1830,14 @@
       "universe_sources": [
         "intelligence_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.565085+09:00",
+        "attempts": 1
+      }
     },
     "6976": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1676,7 +1880,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.673046+09:00",
+        "attempts": 1
+      }
     },
     "7552": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1718,7 +1929,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.671981+09:00",
+        "attempts": 1
+      }
     },
     "7564": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1760,7 +1978,14 @@
       },
       "universe_sources": [
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.705067+09:00",
+        "attempts": 1
+      }
     },
     "7832": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1802,7 +2027,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.805526+09:00",
+        "attempts": 1
+      }
     },
     "7906": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1844,7 +2076,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.772218+09:00",
+        "attempts": 1
+      }
     },
     "7974": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1886,7 +2125,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.821142+09:00",
+        "attempts": 1
+      }
     },
     "8136": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1928,7 +2174,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:55.026876+09:00",
+        "attempts": 1
+      }
     },
     "8377": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -1971,7 +2224,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.920002+09:00",
+        "attempts": 1
+      }
     },
     "8473": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -2013,7 +2273,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:54.979816+09:00",
+        "attempts": 1
+      }
     },
     "8622": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -2056,7 +2323,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:55.066136+09:00",
+        "attempts": 1
+      }
     },
     "8737": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -2099,7 +2373,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:55.098499+09:00",
+        "attempts": 1
+      }
     },
     "8766": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -2141,7 +2422,14 @@
       },
       "universe_sources": [
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:55.203220+09:00",
+        "attempts": 1
+      }
     },
     "9433": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -2184,7 +2472,14 @@
       "universe_sources": [
         "intelligence_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:55.197328+09:00",
+        "attempts": 1
+      }
     },
     "9553": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -2227,7 +2522,14 @@
       "universe_sources": [
         "independent_watchlist",
         "watchlist_master"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:55.201491+09:00",
+        "attempts": 1
+      }
     },
     "9697": {
       "source": "Yahoo Finance daily chart (secondary; not exchange-certified)",
@@ -2269,7 +2571,14 @@
       },
       "universe_sources": [
         "independent_watchlist"
-      ]
+      ],
+      "retained_from": "2026-12-30T23:55:53.918326+09:00",
+      "latest_attempt": {
+        "status": "missing_or_stale",
+        "error": null,
+        "retrieved_at": "2026-12-31T00:35:55.338618+09:00",
+        "attempts": 1
+      }
     }
   }
 }
