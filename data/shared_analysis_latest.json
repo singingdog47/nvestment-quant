@@ -1,129 +1,129 @@
 {
   "schema_version": 1,
-  "snapshot_id": "8cf18b9634e059b6a3ab3937",
-  "generated_at_jst": "2026-12-30T01:31:01.182041+09:00",
-  "source_commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+  "snapshot_id": "f837a6aa0fc4097f6b9fb7d7",
+  "generated_at_jst": "2026-12-30T11:45:47.477459+09:00",
+  "source_commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
   "expected_jpx_session": "2026-12-29",
   "scope": "public research evidence only; no private portfolio",
   "status": "complete_price_only",
   "sources": {
     "prices": {
       "path": "data/watch_close.json",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
       "status": "available"
     },
     "screening": {
       "path": "data/screening_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "f911ea8b401c8fe9a39da0fceb3ba16966030e2716e5ad0b4c5f08be278cca66",
       "status": "available"
     },
     "screening_quality": {
       "path": "data/quality_report.json",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "4c1e5f7086c3fcd2d87c3015d78a4b58bda9298d26070896dd03b11f7e6b934b",
       "status": "available"
     },
     "fundamentals_primary": {
       "path": "data/fundamentals_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "acca4819de2518aef6a1817c6b165615cb8e1f57f103f0b7c0e61c58482fc2a1",
       "status": "available"
     },
     "company_valuation": {
       "path": "data/intelligence/company_snapshot_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "6fb0e0f526e67149be2db8592457ee91daab8a56387f4a7ab638e5772c1d4031",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "18a72fe178536eea41914fa5fc6ba41da3722090efc7b62a4ef0fb1dc25f7979",
       "status": "available"
     },
     "company_targets": {
       "path": "data/intelligence/intelligence_targets_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "eadc8607efe216c47eead087d7e630db47ebbf386fc71f74a088281fd2135beb",
       "status": "available"
     },
     "events": {
       "path": "data/intelligence/company_events_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "49ab63037a15db550b1805ca71f73a3242445502887afe1426caa7cff87eb1af",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "2f26737e3661d353df0c46d5c6c3b5c6b16f67715122b3019913b40de1cff7d0",
       "status": "available"
     },
     "event_source_health": {
       "path": "data/intelligence/source_health_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "0ac675b80eaba353bc7c6e3c4f7d6971228b9f3575def006e1794b4b71e22d16",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "84d2a38971a7f4123671f3fad8de359e12c7fb03d4b6cff58f344d94f7021d55",
       "status": "available"
     },
     "supply_demand": {
       "path": "data/supply_demand/supply_demand_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "c8ffc03893dac70462838729634ffb5018f6e6cbf14df7394b01c5d6cb8856b1",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "d7fd0ef80a21eed80c00b8fb79094d107c029af594a57d0553eab31464fa907b",
       "status": "available"
     },
     "supply_summary": {
       "path": "data/supply_demand/supply_demand_summary_latest.json",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "5283ceacc4b7c4e8524fb2bb4fab4f665507944cecdd8c91d1aa2a0ea2a0f132",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "52dbbe4976d5082485115eac817c69ace6a58d0a3aeb257424fea1c5805dfdf5",
       "status": "available"
     },
     "jpx_margin_raw": {
       "path": "data/regime/jpx_margin_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "c19fc10c714310a18a8bbfbe2fbf96c05051eeb10e13bda07c4eceb5cc3ed711",
       "status": "available"
     },
     "jpx_source_index": {
       "path": "data/regime/jpx_source_index_latest.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "f5acd6fad82a0dad12bcffb42576f6d199ac0ebb863b670fd3f8097f6e2c4668",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "da7814d60eff19711726ebd13106a3bd68a7603d9751e57e73d140ef7d995f3f",
       "status": "available"
     },
     "market_regime": {
       "path": "data/regime/market_regime_latest.json",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "944cd5461aeb768c07fdcc4ac991ddb5ffbd0fb347b840f0c4cceebe8144e30c",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "410f2f78b997049ccb2aa763365ac7b482336596826eea9bfe10e6eada1b3bab",
       "status": "available"
     },
     "market_coverage": {
       "path": "data/data_coverage_latest.json",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "94546c1cc19c5b1b770ee92eca044193b97a7f9b6e7338c701108daf6445fe50",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "93252bc4bb1ba91980d34bef94136a634cd39e811812c38f8c2c9a18d2699c7f",
       "status": "available"
     },
     "decision_context": {
       "path": "data/decision_context_latest.json",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "fdc709a18a3423a810a6fc4a6e03efdf735d45729e459b22ff50d0b0c3b0f886",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "f49e2563640996b1ae784127f7d99764b88189045181a8bf43c02a65eb1a3909",
       "status": "available"
     },
     "system_health": {
       "path": "data/health/latest.json",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
-      "sha256": "b6770aa1f447a513198f2fc9f678edf46d53ef4ddfe20a6d28032f8733f8f92c",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
+      "sha256": "3cea636f429fc1212016a2601ea05a6e6d32888a2d38e2f06f8c7def7f6d2d38",
       "status": "available"
     },
     "public_corporate_actions": {
       "path": "config/public_corporate_actions.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "f327f59e68b8e38d833870e099c93619d3cf887498fa51348d3842b340545fa3",
       "status": "available"
     },
     "research_watchlist": {
       "path": "config/independent_watchlist.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "32192d48616f42a145d8282f9fa844db9ce1d1298cc5acc42aafea377abf0e7f",
       "status": "available"
     },
     "master_watchlist": {
       "path": "config/watchlist_master.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "e6362dc55ec1e05741a088daa23807ecc154b3b6a776adcbe11f77680d4b2593",
       "status": "available"
     },
     "intelligence_watchlist": {
       "path": "config/intelligence_watchlist.csv",
-      "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+      "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
       "sha256": "20476f3e96a22e43d50e2cfd8bfc86f3215ef2a06bbc807ee770a7fa0382965f",
       "status": "available"
     }
@@ -212,7 +212,7 @@
       "covered_count": 51,
       "missing_codes": [],
       "retrieved_at": [
-        "2026-12-29T15:49:49+00:00"
+        "2026-12-30T02:44:57+00:00"
       ],
       "note": "Secondary valuation and own price timestamp; never substitute as verified session close"
     },
@@ -274,21 +274,41 @@
         "9697"
       ],
       "price_as_of": [
-        "2026-12-29T06:30:00+00:00",
-        "2026-12-29T15:41:57+00:00",
-        "2026-12-29T15:43:12+00:00",
-        "2026-12-29T15:47:16+00:00",
-        "2026-12-29T15:48:38+00:00",
-        "2026-12-29T15:48:53+00:00",
-        "2026-12-29T15:49:06+00:00",
-        "2026-12-29T15:49:09+00:00",
-        "2026-12-29T15:49:25+00:00",
-        "2026-12-29T15:49:46+00:00",
-        "2026-12-29T15:49:48+00:00",
-        "2026-12-29T15:49:53+00:00",
-        "2026-12-29T15:49:59+00:00",
-        "2026-12-29T15:50:01+00:00",
-        "2026-12-29T15:50:02+00:00"
+        "2026-12-29T21:00:00+00:00",
+        "2026-12-29T21:00:01+00:00",
+        "2026-12-29T21:00:02+00:00",
+        "2026-12-30T00:48:02+00:00",
+        "2026-12-30T01:59:19+00:00",
+        "2026-12-30T02:10:51+00:00",
+        "2026-12-30T02:22:54+00:00",
+        "2026-12-30T02:23:24+00:00",
+        "2026-12-30T02:24:05+00:00",
+        "2026-12-30T02:24:30+00:00",
+        "2026-12-30T02:24:39+00:00",
+        "2026-12-30T02:25:06+00:00",
+        "2026-12-30T02:26:36+00:00",
+        "2026-12-30T02:27:38+00:00",
+        "2026-12-30T02:27:56+00:00",
+        "2026-12-30T02:27:57+00:00",
+        "2026-12-30T02:28:15+00:00",
+        "2026-12-30T02:28:29+00:00",
+        "2026-12-30T02:28:53+00:00",
+        "2026-12-30T02:29:00+00:00",
+        "2026-12-30T02:29:04+00:00",
+        "2026-12-30T02:29:17+00:00",
+        "2026-12-30T02:29:24+00:00",
+        "2026-12-30T02:29:30+00:00",
+        "2026-12-30T02:29:32+00:00",
+        "2026-12-30T02:29:34+00:00",
+        "2026-12-30T02:29:48+00:00",
+        "2026-12-30T02:29:49+00:00",
+        "2026-12-30T02:29:53+00:00",
+        "2026-12-30T02:29:54+00:00",
+        "2026-12-30T02:29:55+00:00",
+        "2026-12-30T02:29:56+00:00",
+        "2026-12-30T02:29:57+00:00",
+        "2026-12-30T02:29:59+00:00",
+        "2026-12-30T02:30:00+00:00"
       ],
       "note": "Short-interest is not Japanese exchange margin balance; missing margin remains unverified"
     },
@@ -297,7 +317,7 @@
       "source_rows": 435,
       "saved_rows": 435,
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/margin/tvdivq0000001r92-att/20261228_mtdaily.xlsx",
-      "retrieved_at": "2026-12-29T15:49:30+00:00",
+      "retrieved_at": "2026-12-30T02:44:40+00:00",
       "verified_security_balance_count": 0,
       "note": "No normalized security-level margin balances; source sample may not cover all securities."
     },
@@ -339,55 +359,65 @@
       "comparison_blocked_codes": [
         "6072"
       ],
-      "event_candidates": [],
+      "event_candidates": [
+        {
+          "code": "3635",
+          "event_date": "Tue, 15 Dec 2026",
+          "title": "コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "source": "Google News RSS",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5",
+          "source_tier": "secondary",
+          "data_status": "unverified"
+        }
+      ],
       "current_prices_with_provider_split_check": 51,
       "note": "Announcement dates are not effective/ex-right dates. Rights holdings, split entitlement, cost basis and order adjustments require verified corporate action terms and private broker originals."
     },
     "events": {
-      "matched_company_count": 15,
-      "event_rows": 85,
+      "matched_company_count": 14,
+      "event_rows": 74,
       "completeness": "unverified",
       "source_health": [
         {
           "source": "TDnet",
           "status": "not_implemented",
           "records": "0",
-          "fetched_at": "2026-12-29T15:49:34+00:00",
+          "fetched_at": "2026-12-30T02:44:44+00:00",
           "source_tier": "primary"
         },
         {
           "source": "EDINET",
           "status": "ok",
-          "records": "8",
-          "fetched_at": "2026-12-29T15:49:34+00:00",
+          "records": "4",
+          "fetched_at": "2026-12-30T02:44:44+00:00",
           "source_tier": "primary"
         },
         {
           "source": "SEC",
           "status": "partial",
           "records": "20",
-          "fetched_at": "2026-12-29T15:49:41+00:00",
+          "fetched_at": "2026-12-30T02:44:48+00:00",
           "source_tier": "primary"
         },
         {
           "source": "CompanyIR",
           "status": "missing",
           "records": "0",
-          "fetched_at": "2026-12-29T15:49:43+00:00",
+          "fetched_at": "2026-12-30T02:44:52+00:00",
           "source_tier": "primary"
         },
         {
           "source": "NewsRSS",
           "status": "ok",
-          "records": "57",
-          "fetched_at": "2026-12-29T15:49:43+00:00",
+          "records": "50",
+          "fetched_at": "2026-12-30T02:44:52+00:00",
           "source_tier": "secondary"
         },
         {
           "source": "yfinance",
           "status": "ok",
           "records": "79",
-          "fetched_at": "2026-12-29T15:50:05+00:00",
+          "fetched_at": "2026-12-30T02:45:06+00:00",
           "source_tier": "secondary"
         }
       ],
@@ -401,7 +431,7 @@
       "note": "Research ranking only; price_date may be missing"
     },
     "market_regime": {
-      "generated_at": "2026-12-29T15:48:52+00:00",
+      "generated_at": "2026-12-30T02:44:03+00:00",
       "date_jst": "2026-12-30",
       "data_status": "ok",
       "note": "Component timestamps and proxy labels remain in source"
@@ -513,7 +543,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -582,7 +612,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -650,7 +680,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -719,7 +749,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -789,7 +819,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -858,7 +888,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -928,7 +958,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -996,7 +1026,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1067,7 +1097,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1135,7 +1165,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1203,7 +1233,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1273,7 +1303,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1342,7 +1372,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1410,7 +1440,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1478,7 +1508,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1548,7 +1578,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1617,7 +1647,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1685,7 +1715,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1753,7 +1783,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1821,7 +1851,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1890,7 +1920,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -1958,7 +1988,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2027,7 +2057,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2095,7 +2125,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2163,7 +2193,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2231,7 +2261,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2302,7 +2332,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2370,7 +2400,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2440,7 +2470,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2516,7 +2546,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2596,7 +2626,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2664,7 +2694,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2733,7 +2763,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2802,7 +2832,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2870,7 +2900,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -2939,7 +2969,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3008,7 +3038,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3076,7 +3106,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3144,7 +3174,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3212,7 +3242,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3280,7 +3310,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3348,7 +3378,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3416,7 +3446,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3487,7 +3517,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3555,7 +3585,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3624,7 +3654,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3693,7 +3723,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3763,7 +3793,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3832,7 +3862,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3901,7 +3931,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
@@ -3969,7 +3999,7 @@
       },
       "source_ref": {
         "path": "data/watch_close.json",
-        "commit": "c6c6fd69b12ae50dc8a687a807d74afe9986b8a9",
+        "commit": "6396329e1a7070d6abbf7dc68861b1f47a5fbb31",
         "sha256": "baec4a81d58a0f8950182177860fc9fa75c5592168e2ae1a3bd94aed59e3c9a4",
         "status": "available"
       },
