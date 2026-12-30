@@ -1,50 +1,38 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-29T15:50:06+00:00
+Generated: 2026-12-30T02:45:07+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 5
-- WATCH: 14
+- WARNING: 3
+- WATCH: 10
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [東京海上ホールディングス]: 東京海上ホールディングス、上限2800億円の自社株買い開始当初に275億円投じる - Tokyo Brief
-  - New company event detected for 東京海上ホールディングス.
-- **WARNING** COMPANY_EVENT/EVENT_FILING [Canadian Natural Resources Limited Common Stock]: SEC 6-K filing
-  - New company event detected for Canadian Natural Resources Limited Common Stock.
-- **WARNING** COMPANY_EVENT/EVENT_REGULATORY [NEC]: 【行政DXホワイトペーパー】2040年に向けたデジタル共創ガバメント - NEC
-  - New company event detected for NEC.
+- **WARNING** COMPANY_EVENT/EVENT_FINANCING [コーエーテクモホールディングス]: コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for コーエーテクモホールディングス.
 - **WARNING** DATA_QUALITY/NOT_ACTIONABLE: Data quality blocks investment conclusions
   - Data quality is not actionable; missing data must not be converted into buy/sell conclusions.
 - **WARNING** LIQUIDITY/THIN_LIQUIDITY: Thin liquidity flag active
   - Market Regime Engine reports thin_liquidity_flag=true.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじから「開運!?Oriens福袋 2027」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - ANYCOLOR株式会社
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじから「Card Supply MODE+」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - PR TIMES
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじから「MAIMOTO＆RIKIICHI -Imaginary Day Off-」グッズが登場！2027年1月1日(金・祝)12時より販売開始！ - PR TIMES
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ(株)【5032】：決算情報 - Yahoo!ファイナンス
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：株つぶやき - Yahoo!ファイナンス
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: FOOD＆LIFE（3563）FY2027 月次情報（11月期） - 四季報オンライン
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: コミックマーケット109出展！(12/29～31:東京国際展示場) - コーエーテクモゲームス
-  - New company event detected for コーエーテクモホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: マーケット速報 - 山陽新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 世界の通信政策分析から変化の兆しを読み解く 経営判断を支えるシンクタンク部門の専門性 - 株式会社KDDI総合研究所
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 「KDDIのカーボンニュートラルへの取り組み」と題して、KDDI（株）市村 豪氏、兵田 聡氏によるセミナーを2023年4月19日（水）に開催!! - PR TIMES
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開（1/2 ページ） - ITmedia
+  - New company event detected for KDDI.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: つくば市におけるLLMと画像分析技術を活用した防災・減災に関する実証実験の概要及びカメラ画像の取り扱いについて - NEC
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇 - 日本経済新聞
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 前場コメント No.2 ＮＥＣ、ＮＴＴ、商船三井、アドバンテ、ＨｉＪｏＪｏ、ゲンキードラ(トレーダーズ・ウェブ) - Yahoo!ファイナンス
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 北海道の食文化と大地に根ざした工芸が集結。日本橋三越本店「北海道展 2027」1月7日（木）から開催 - PR TIMES
   - New company event detected for 三越伊勢丹ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 創立９０周年記念特集 第３部 信越化学工業、ＱＳＴ基板 - 化学工業日報 電子版
-  - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: マーケット速報 - 山陽新聞
-  - New company event detected for 浜松ホトニクス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 「特集・謎多き浜ホト」「データセンター800V」 注目5本 - 日経テックフォーサイト - 日本経済新聞
-  - New company event detected for 浜松ホトニクス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: CTO「無理」を4人で打破 浜松ホトニクス、目線10年先へ - 日経テックフォーサイト - 日本経済新聞
-  - New company event detected for 浜松ホトニクス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス主役へ 「光でなければ成り立たない」 - 日経テックフォーサイト - 日本経済新聞
-  - New company event detected for 浜松ホトニクス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 丸野社長「浜松ホトニクスらしさ」の取捨選択 業績悪化を機に - 日経テックフォーサイト - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 浜松ホトニクス主役へ 「光でなければ成り立たない」、V字回復の先 - 日経クロステック
   - New company event detected for 浜松ホトニクス.
 - **WATCH** LIQUIDITY/LIQUIDITY_SOFT: Market liquidity is soft
   - Liquidity component fell below 40/100.
