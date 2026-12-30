@@ -1,24 +1,24 @@
 # Investment Quant Validation Learning v2.1
 
-Generated: 2026-12-29T15:50:27+00:00
+Generated: 2026-12-30T15:15:18+00:00
 
 This is a diagnostic learning layer. It does not automatically change factor weights or issue orders.
 
 ## Model-change gate
-- Matured absolute-return observations: 1707
-- Benchmark-relative observations: 1680
+- Matured absolute-return observations: 1726
+- Benchmark-relative observations: 1699
 - Minimum benchmark-relative observations for review: 60
 - Eligible for human model-change review: True
 
 ## Findings
 - [WATCH] regime / CONSTRUCTIVE|1m (n=442): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
 - [WATCH] rank_bucket / top1|1m (n=135): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [WATCH] rank_bucket / top1|1w (n=157): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [WATCH] rank_bucket / top1|3m (n=45): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [INFO] rank_bucket / top10|3m (n=95): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
+- [WATCH] rank_bucket / top1|1w (n=158): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
+- [WATCH] rank_bucket / top1|3m (n=48): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
+- [INFO] rank_bucket / top10|3m (n=101): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
 - [WATCH] rank_bucket / top3|1m (n=260): Benchmark-relative performance is historically weak; review assumptions before increasing its influence.
-- [INFO] rank_bucket / top3|1w (n=304): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
-- [INFO] rank_bucket / top3|3m (n=90): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
+- [INFO] rank_bucket / top3|1w (n=306): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
+- [INFO] rank_bucket / top3|3m (n=96): Benchmark-relative performance is historically positive; retain for monitoring, not automatic promotion.
 
 ## Known limits
 - Benchmark assignment is deterministic: Japanese equities use 1306.T (TOPIX-linked ETF proxy); explicit US markets use SPY (S&P 500 ETF proxy). Unknown markets are left without a benchmark rather than inferred.

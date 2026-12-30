@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T02:45:07+00:00",
+  "generated_at": "2026-12-30T15:15:09+00:00",
   "regime_label": "NEUTRAL",
-  "vix": 15.550000190734863,
-  "regime_score": 54.15,
-  "quality_score": 0.669,
+  "vix": 15.460000038146973,
+  "regime_score": 53.72,
+  "quality_score": 0.675,
   "primary_source_health": 0.667
 }
