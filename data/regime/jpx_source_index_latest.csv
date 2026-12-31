@@ -1,4 +1,4 @@
 ﻿dataset,page_url,download_url,rows,columns,numeric_values,data_status,validation_error,fetched_at
-investor_type,https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/index.html,https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx,13,59,449,ok,,2026-12-31T02:46:51+00:00
-short_selling,https://www.jpx.co.jp/markets/statistics-equities/short-selling/index.html,https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000006c4e-att/261230-m.pdf,1,10,9,ok,,2026-12-31T02:46:51+00:00
-margin,https://www.jpx.co.jp/english/markets/statistics-equities/margin/index.html,https://www.jpx.co.jp/english/markets/statistics-equities/margin/tvdivq0000001r92-att/20261229_mtdaily.xlsx,420,23,5958,ok,,2026-12-31T02:46:51+00:00
+investor_type,https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/index.html,https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx,13,59,449,ok,,2026-12-31T15:20:07+00:00
+short_selling,https://www.jpx.co.jp/markets/statistics-equities/short-selling/index.html,https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000006c4e-att/261230-m.pdf,1,10,9,ok,,2026-12-31T15:20:07+00:00
+margin,https://www.jpx.co.jp/english/markets/statistics-equities/margin/index.html,https://www.jpx.co.jp/english/markets/statistics-equities/margin/tvdivq0000001r92-att/20261229_mtdaily.xlsx,420,23,5958,ok,,2026-12-31T15:20:07+00:00

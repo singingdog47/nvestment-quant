@@ -78,7 +78,70 @@
   },
   "market_regime": "NEUTRAL",
   "model_version": "1.7.0",
-  "outcomes": {},
+  "outcomes": {
+    "1w": {
+      "average_benchmark_return": -0.01971004445277047,
+      "average_excess_return": 0.033201701539262274,
+      "average_return": 0.013491657086491804,
+      "benchmark_coverage_n": 4,
+      "evaluated_at": "2026-12-31T15:20:35+00:00",
+      "n": 4,
+      "symbols": [
+        {
+          "benchmark_return": -0.01971004445277047,
+          "benchmark_symbol": "SPY",
+          "end_price": 43.87009811401367,
+          "evaluated_price_date": "2026-12-31",
+          "excess_return": -0.007991658726744233,
+          "max_down": -0.027701703179514703,
+          "max_up": 0.00022167855645505163,
+          "rank": 1.0,
+          "return": -0.027701703179514703,
+          "start_price": 45.119998931884766,
+          "symbol": "LTC"
+        },
+        {
+          "benchmark_return": -0.01971004445277047,
+          "benchmark_symbol": "SPY",
+          "end_price": 25.549999237060547,
+          "evaluated_price_date": "2026-12-31",
+          "excess_return": 0.09009120652905556,
+          "max_down": 0.0,
+          "max_up": 0.07038116207628509,
+          "rank": 2.0,
+          "return": 0.07038116207628509,
+          "start_price": 23.8700008392334,
+          "symbol": "DHT"
+        },
+        {
+          "benchmark_return": -0.01971004445277047,
+          "benchmark_symbol": "SPY",
+          "end_price": 84.55000305175781,
+          "evaluated_price_date": "2026-12-31",
+          "excess_return": 0.05981340402362467,
+          "max_down": 0.0,
+          "max_up": 0.043055725926698374,
+          "rank": 3.0,
+          "return": 0.0401033595708542,
+          "start_price": 81.29000091552734,
+          "symbol": "STNG"
+        },
+        {
+          "benchmark_return": -0.01971004445277047,
+          "benchmark_symbol": "SPY",
+          "end_price": 24.940000534057617,
+          "evaluated_price_date": "2026-12-31",
+          "excess_return": -0.0091061456688869,
+          "max_down": -0.02881619012165737,
+          "max_up": 0.0,
+          "rank": 5.0,
+          "return": -0.02881619012165737,
+          "start_price": 25.68000030517578,
+          "symbol": "CARE"
+        }
+      ]
+    }
+  },
   "policy_guardrails": {
     "absolute_defense_cash_jpy": 500000,
     "cash_target_range": [
