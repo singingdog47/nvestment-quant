@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-31T19:58:56.109968+00:00",
+  "generated_at_utc": "2026-12-31T21:27:38.715481+00:00",
   "risk_level": "CAUTION",
   "market_decision": "NO_FORCED_TRADE",
   "risk_drivers": [
@@ -19,44 +19,44 @@
       "ticker": "NIY=F",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-31T19:04:53+00:00",
-      "age_minutes": 54.1,
-      "price": 60005.0,
+      "as_of_utc": "2026-12-31T21:03:31+00:00",
+      "age_minutes": 24.1,
+      "price": 60185.0,
       "previous_close": 60615.0,
-      "change_pct": -1.006
+      "change_pct": -0.709
     },
     "NASDAQ": {
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-31T19:58:55+00:00",
+      "as_of_utc": "2026-12-31T21:27:36+00:00",
       "age_minutes": 0.0,
-      "price": 24430.092,
+      "price": 24493.168,
       "previous_close": 25028.96,
-      "change_pct": -2.393
+      "change_pct": -2.141
     },
     "SP500": {
       "name": "SP500",
       "ticker": "^GSPC",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-31T19:58:55+00:00",
-      "age_minutes": 0.0,
-      "price": 7249.92,
+      "as_of_utc": "2026-12-31T21:20:01+00:00",
+      "age_minutes": 7.6,
+      "price": 7265.61,
       "previous_close": 7378.44,
-      "change_pct": -1.742
+      "change_pct": -1.529
     },
     "VIX": {
       "name": "VIX",
       "ticker": "^VIX",
       "source": "Yahoo Finance chart (unofficial, secondary)",
       "status": "OK",
-      "as_of_utc": "2026-12-31T19:43:46+00:00",
-      "age_minutes": 15.2,
-      "price": 18.42,
+      "as_of_utc": "2026-12-31T21:12:31+00:00",
+      "age_minutes": 15.1,
+      "price": 17.63,
       "previous_close": 15.43,
-      "change_pct": 19.378
+      "change_pct": 14.258
     }
   },
   "recommended_actions": [
