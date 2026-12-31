@@ -1,53 +1,51 @@
 # Exception Alerts v1.9.1
 
-Generated: 2026-12-30T15:15:09+00:00
+Generated: 2026-12-31T02:47:20+00:00
 Highest severity: **WARNING**
 
 ## Counts
 - CRITICAL: 0
-- WARNING: 5
-- WATCH: 14
+- WARNING: 3
+- WATCH: 15
 - INFO: 0
 
 ## Alerts
-- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [NEC]: レキット、4.25億ドル和解でNEC訴訟リスクを軽減 自社株買いを停止 - BigGo ファイナンス
-  - New company event detected for NEC.
-- **WARNING** COMPANY_EVENT/EVENT_FILING [Mechanics Bancorp - Class A Common Stock]: SEC 8-K filing
-  - New company event detected for Mechanics Bancorp - Class A Common Stock.
+- **WARNING** COMPANY_EVENT/EVENT_BUYBACK [水戸証券]: 水戸証券[8622]：自己株式取得に係る事項の決定に関するお知らせ 2026年10月29日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for 水戸証券.
+- **WARNING** COMPANY_EVENT/EVENT_GUIDANCE [ANYCOLOR]: ANYCOLOR（5032）、VTuberのライブや関連グッズが好調、2Q売上高・営業利益が想定超え 通期予想を上方修正 - ログミーFinance
+  - New company event detected for ANYCOLOR.
 - **WARNING** DATA_QUALITY/NOT_ACTIONABLE: Data quality blocks investment conclusions
   - Data quality is not actionable; missing data must not be converted into buy/sell conclusions.
-- **WARNING** LIQUIDITY/LIQUIDITY_WEAK: Market liquidity is weak
-  - Liquidity component fell below 25/100.
-- **WARNING** LIQUIDITY/THIN_LIQUIDITY: Thin liquidity flag active
-  - Market Regime Engine reports thin_liquidity_flag=true.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: にじさんじより新年の幕開けを彩る新グッズが2027年1月1日(金・祝)12時より発売！期間限定で送料負担キャンペーンも同時開催！ | ANYCOLOR株式会社のプレスリリース - PR TIMES
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: 加賀美ハヤト(VTuberグループ「にじさんじ」所属)、YouTubeチャンネル登録者数100万人突破！ - PR TIMES
   - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ANYCOLOR]: ＡＮＹＣＯＬＯＲ、「にじさんじ」新春グッズ７シリーズを元日発売、送料負担キャンペーンも - 企業情報オンライン
-  - New company event detected for ANYCOLOR.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: ＦＯＯＤ＆ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ[3563]：独立役員届出書 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 【2026年版】FOOD & LIFE COMPANIES 企業戦略│売上高5000億円突破へ、海外急成長、京樽譲渡で経営集中 - 流通ニュース
   - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: FOOD & LIFE COMPANIES（3563）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお金の経済メディア
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 今年1年のご褒美に。今日も、スシろー！「特ネタ大とろ」がなんと半額！税込180円～で登場 “あわび”は税込110円～、“生本ずわい蟹”も税込150円～！ | 株式会社FOOD & LIFE COMPANIESのプレスリリース - PR TIMES
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: 「スシロー」のFOOD & LIFE COMPANIES、11月の既存店客数は▲1.6％で株価が9％超安。株主優待は100株で年2,200円分 - Yahoo!ニュース
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [FOOD & LIFE COMPANIES]: FOOD & LIFE COMPANIESが反発、前日比1.46%高の4923円で引ける - 재경일보
-  - New company event detected for FOOD & LIFE COMPANIES.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: au以外でも使える？ 写真は送れる？ 「INFOBAR ZERO」でできること、できないこと - Spark Journal by KDDI
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 情報セキュリティとプライバシーの保護 - KDDI
   - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [KDDI]: 人混み「コミケ109」に挑むKDDIとソフトバンク　ネットワーク品質対策の内容を明らかに - ITmedia Mobile - ITmedia
-  - New company event detected for KDDI.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ほくほくフィナンシャルグループ]: マーケット速報 - 北國新聞
-  - New company event detected for ほくほくフィナンシャルグループ.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業、浸水防止用シートを開発 - リフォーム産業新聞
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: ITバブル期以来の高値圏､NECのCFOが語る｢利益2倍｣への道筋 - 四季報オンライン
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: 信頼できるAIで、事業は進化する : BluStellar AI - NEC
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [NEC]: NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞
+  - New company event detected for NEC.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: 「KT App 2026-27年末年始キャンペーン」開催！人気タイトルのグッズが満載のプレゼント＆KT Appくじ、連携ウィークリーミッションポイントも期間限定で2倍に - コーエーテクモゲームス
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [コーエーテクモホールディングス]: マーケット速報 - 山陽新聞
+  - New company event detected for コーエーテクモホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [ライフドリンク カンパニー]: ライフドリンクカンパニー（2585）、2027年3月期は増産+20％、増収+37％、営業増益+22％を目指す - ログミーFinance
+  - New company event detected for ライフドリンク カンパニー.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 三越伊勢丹ホールディングス[3099]：第18回定時株主総会招集ご通知および株主総会資料 2026年5月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [三越伊勢丹ホールディングス]: 画像2 / 5＞【69%OFFで3099円！Amazon特選タイムセール】ベストセラー1位の電熱ベスト！通勤・通学・屋外作業・雪山で大活躍 - ウォーカープラス
+  - New company event detected for 三越伊勢丹ホールディングス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [信越化学工業]: 信越化学工業株式会社に、「Loglass AI IR」を提供開始 | 株式会社ログラスのプレスリリース - PR TIMES
   - New company event detected for 信越化学工業.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングスが反発、前日比1.50%高の597.2円で引ける - 재경일보
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [東京海上ホールディングス]: 東京海上ホールディングス(株)【8766】：株つぶやき - Yahoo!ファイナンス
-  - New company event detected for 東京海上ホールディングス.
-- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [水戸証券]: 水戸証券(株)【8622】：決算情報 - Yahoo!ファイナンス
-  - New company event detected for 水戸証券.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: CTO「無理」を4人で打破 浜松ホトニクス、目線10年先へ - 日経テックフォーサイト - 日本経済新聞
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** COMPANY_EVENT/EVENT_DISCLOSURE [浜松ホトニクス]: 【浜松ホトニクス FY2026 Q3 決算説明会】半導体向けが27年600億円へ、レーザー事業は28年黒字化目処 社長「上振れも」 - BigGo ファイナンス
+  - New company event detected for 浜松ホトニクス.
+- **WATCH** LIQUIDITY/LIQUIDITY_SOFT: Market liquidity is soft
+  - Liquidity component fell below 40/100.
 
 ## Governance
 - Alerts are deterministic exception flags, not buy/sell signals.

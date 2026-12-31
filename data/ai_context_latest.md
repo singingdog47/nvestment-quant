@@ -6,12 +6,12 @@ Generated quality score: **0.675** / actionable=False
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-30T15:14:05+00:00",
-  "generated_at_utc": "2026-12-30T15:14:05+00:00",
+  "generated_at": "2026-12-31T02:46:14+00:00",
+  "generated_at_utc": "2026-12-31T02:46:14+00:00",
   "date_jst": "2026-12-31",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 53.72,
+  "regime_score": 53.82,
   "confidence": 1.0,
   "actionable": true,
   "actionability": {
@@ -23,35 +23,33 @@ Generated quality score: **0.675** / actionable=False
   },
   "overheated_flag": false,
   "stress_flag": false,
-  "thin_liquidity_flag": true,
+  "thin_liquidity_flag": false,
   "treasury_volatility_shock_flag": false,
   "sq_execution_caution_flag": false,
-  "regime_flags": [
-    "THIN_LIQUIDITY"
-  ],
+  "regime_flags": [],
   "components": {
-    "trend": 50.570316603096984,
-    "stress": 81.89249997138977,
+    "trend": 39.85497342136502,
+    "stress": 86.37750022888184,
     "participation": 43.20424988388295,
-    "liquidity": 23.29206138200779,
-    "positioning": 59.422081278935224
+    "liquidity": 38.101101569148,
+    "positioning": 59.14256477969286
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 15.460000038146973,
+    "vix": 16.81999969482422,
     "hy_oas": 3.51,
     "ig_oas": 0.96,
-    "treasury_volatility_proxy": 73.414,
-    "treasury_volatility_percentile_rank": 0.4841,
-    "treasury_volatility_stress_score": 63.69,
-    "treasury_volatility_as_of_date": "2026-12-29",
+    "treasury_volatility_proxy": 61.237,
+    "treasury_volatility_percentile_rank": 0.1905,
+    "treasury_volatility_stress_score": 85.71,
+    "treasury_volatility_as_of_date": "2026-12-30",
     "treasury_volatility_status": "ok",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9493,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-30T15:14:03.572527+00:00",
     "nfci": -0.458,
-    "volume_ratio20_mean": 0.2521515345501948,
+    "volume_ratio20_mean": 0.6223775392287001,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
       "cftc_normalized_values": 22
@@ -94,7 +92,7 @@ Generated quality score: **0.675** / actionable=False
       "execution_stance": "NORMAL",
       "directional_bias": "UNDETERMINED",
       "price_structure": {
-        "spot": 60755.80859375,
+        "spot": 61060.4609375,
         "put_wall": null,
         "call_wall": null,
         "magnet_strike": null,
@@ -137,8 +135,8 @@ Generated quality score: **0.675** / actionable=False
   "regime_label": "neutral",
   "absolute_defense_cash_jpy": 500000,
   "cash_target_range": [
-    0.15,
-    0.18
+    0.08,
+    0.12
   ],
   "max_single_stock_weight": 0.05,
   "lifestyle_bucket_max_weight": 0.05,
@@ -150,7 +148,7 @@ Generated quality score: **0.675** / actionable=False
 
 ## Integration health
 {
-  "generated_at": "2026-12-30T15:15:08+00:00",
+  "generated_at": "2026-12-31T02:47:20+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -194,7 +192,7 @@ Generated quality score: **0.675** / actionable=False
 
 ## Source health
 - TDnet: not_implemented / records=0 / tier=primary / Authorised TDnet feed not configured; disclosure coverage unverified
-- EDINET: ok / records=4 / tier=primary
+- EDINET: ok / records=2 / tier=primary
 - SEC: ok / records=21 / tier=primary
 - CompanyIR: missing / records=0 / tier=primary / official pages checked=0/62; not full disclosure coverage | 
 - NewsRSS: ok / records=57 / tier=secondary
@@ -273,8 +271,8 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 ## Critical / high company events
 - [CRITICAL] 8377 ほくほくフィナンシャルグループ | Mon, 07 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
+- [CRITICAL] 5032 ANYCOLOR | Thu, 10 Dec 2026 | guidance | ANYCOLOR（5032）、VTuberのライブや関連グッズが好調、2Q売上高・営業利益が想定超え 通期予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE9STVIxNUpGLWl6N1lLWXQzcW9fN1loWE9PRnpTbWdLZ01QclBtN0RfTExSVThZUnRxM0hEWE1YeHI3emZtLVNQNGt1NUJPaF9yRnc?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Tue, 15 Dec 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5
-- [CRITICAL] 8622 水戸証券 | Tue, 28 Apr 2026 | earnings | 水戸証券[8622]：2026年３月期決算短信〔日本基準〕(非連結) 2026年4月28日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UWpSZ2ZPQk5zd0k2Y0lfMzZuZUx3TTVLT2kxY000UElhaEc2MmViNEc2Zl9SZ2hIYVVHTmtfSTd3Uk9DVmdmM050WlJhcUFpVktoYjk2c1FSM3VmcWV5bklLQXg4OFFVX2c?oc=5
 - [HIGH] CNQ Canadian Natural Resources Limited Common Stock | 2026-11-16 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1017413/000101741326000054/a11162026advantageacqcover.htm
 - [HIGH] CMBT CMB.TECH NV Ordinary Shares | 2026-11-17 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1604481/000091957426008175/p15156436_6-k.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_6-k.htm
@@ -295,13 +293,10 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-16 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008490/p15185288_6-k.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-12-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008512/p15187020_6-k.htm
 - [HIGH] MRP Millrose Properties, Inc. Class A Common Stock | 2026-12-22 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/2017206/000119312526506922/ck0002017206-20261222.htm
-- [HIGH] 6196 Strike Group Co.,Ltd. | 2026-12-24 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQKT
-- [HIGH] 1967 YAMATO CORPORATION | 2026-12-24 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQKN
 - [HIGH] 5132 pluszero,Inc. | 2026-12-28 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZQZK
 - [HIGH] 285A Kioxia Holdings Corporation | 2026-12-28 | filing | 臨時報告書 | EDINET (primary) | status=ok | https://disclosure2.edinet-fsa.go.jp/WEEK0010.aspx?docID=S100ZR2V
 - [HIGH] IRWD Ironwood Pharmaceuticals, Inc. - Class A Common Stock | 2026-12-28 | filing | SEC 8-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1446847/000110465926140789/tm2632600d1_8k.htm
-- [HIGH] 3099 三越伊勢丹ホールディングス | Tue, 01 Dec 2026 | buyback | 三越伊勢丹ホールディングス[3099]：自己株式の取得状況（途中経過）に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQVVtYzY3cy05QkFGOVNwNnZLX3g0MlgzTWdXMER4anpHazQ0MWh0d2VtYl9ZZE9vb2o0cnNyN0JZbUh2enhrZlBjc1U5LXBjUWtjVWdBc3VOTENUOUstU1U1WVVJUjlSU2c?oc=5
-- [HIGH] 6701 NEC | Wed, 30 Dec 2026 | buyback | レキット、4.25億ドル和解でNEC訴訟リスクを軽減 自社株買いを停止 - BigGo ファイナンス | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMidEFVX3lxTFBLb2FNVkJiNzY3NE91QWdOdmwtMlpQRDU2R3BEcnNNc1FnWHRrZzZJQU5aOEl2SnZLcmtRdU9TOFdEY3E2bUVfZTdGR2ZPb3Y4ampDYVFibWNQbnpKQVpZNnBQcThSWWRfUXduTzcxTmxKZk1I?oc=5
+- [HIGH] 8622 水戸証券 | Thu, 29 Oct 2026 | buyback | 水戸証券[8622]：自己株式取得に係る事項の決定に関するお知らせ 2026年10月29日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBlWVpzZ2F1LVBfVnlmNUxuenN4SjBCUGJ0aUZaMUF2X0FEU2k3VWdWRjZPYWlhZmhDUDd2cHByMnZnUGxiMFVVZFBuSjZRTDBrbXJiMG1iYV9TbGkxel85TXhPLU1TV1hlNFE?oc=5
 
 ## Mandatory AI rules
 - Primary source > secondary news > model inference.

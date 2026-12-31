@@ -1,6 +1,6 @@
 # Supply / Demand Context v1.0
 
-Generated (UTC): 2026-12-30T15:15:08+00:00
+Generated (UTC): 2026-12-31T02:47:20+00:00
 Data status: **ok**
 Scope: public watchlist plus screening leaders; private portfolio excluded
 
@@ -16,16 +16,16 @@ Scope: public watchlist plus screening leaders; private portfolio excluded
 
 ## Notable contexts
 
-- [JP] ワークマン: TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER (float=25.5%, float turnover=2.3%, volume ratio=0.5862230399001265)
-- [JP] pluszero,Inc.: VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION (float=40.6%, float turnover=2.0%, volume ratio=1.732559064513563)
-- [JP] ERTH Group Co.,Ltd.: HIGH_FLOAT_TURNOVER|VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION (float=49.8%, float turnover=11.9%, volume ratio=1.50061888185161)
-- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING|SHORT_INTEREST_RISING (float=98.0%, float turnover=1.3%, volume ratio=0.027690009932790534)
-- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING|SHORT_INTEREST_RISING (float=80.9%, float turnover=3.3%, volume ratio=0.1196808476966078)
-- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.4%, float turnover=0.9%, volume ratio=0.04744614984521363)
-- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.02356407277729487)
-- [US] Mechanics Bancorp - Class A Common Stock: TIGHT_FLOAT|SHORT_CROWDING (float=22.4%, float turnover=1.2%, volume ratio=0.04059111915514242)
-- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_CROWDING (float=99.3%, float turnover=1.8%, volume ratio=0.0636232660003958)
-- [US] Chord Energy Corporation - Common Stock: SHORT_CROWDING (float=99.0%, float turnover=1.6%, volume ratio=0.029989793480857348)
+- [JP] ワークマン: TIGHT_FLOAT|HIGH_FLOAT_TURNOVER|TIGHT_FLOAT_HIGH_TURNOVER (float=25.5%, float turnover=2.3%, volume ratio=0.5901613590041467)
+- [JP] pluszero,Inc.: HIGH_FLOAT_TURNOVER|VOLUME_EXPANSION|PRICE_DOWN_ON_VOLUME_EXPANSION (float=40.6%, float turnover=2.0%, volume ratio=1.7123179974213025)
+- [US] LTC Properties, Inc. Common Stock: SHORT_CROWDING|SHORT_INTEREST_RISING (float=98.0%, float turnover=1.3%, volume ratio=0.5994475338403649)
+- [US] DHT Holdings, Inc.: HIGH_FLOAT_TURNOVER|SHORT_CROWDING|SHORT_INTEREST_RISING (float=80.9%, float turnover=3.3%, volume ratio=0.7343265132661497)
+- [US] Carter Bankshares, Inc. - Common Stock: SHORT_CROWDING (float=97.4%, float turnover=0.9%, volume ratio=0.4818332308092402)
+- [US] National Health Investors, Inc. Common Stock: SHORT_CROWDING (float=97.6%, float turnover=0.8%, volume ratio=0.8645052275847502)
+- [US] Mechanics Bancorp - Class A Common Stock: TIGHT_FLOAT|SHORT_CROWDING (float=22.4%, float turnover=1.2%, volume ratio=1.1226009945702788)
+- [US] Millrose Properties, Inc. Class A Common Stock: SHORT_CROWDING (float=99.3%, float turnover=1.8%, volume ratio=0.7481686420196747)
+- [US] Chord Energy Corporation - Common Stock: SHORT_CROWDING (float=99.0%, float turnover=1.6%, volume ratio=0.560322217155156)
+- [US] Canadian Natural Resources Limited Common Stock: SHORT_CROWDING|SHORT_INTEREST_RISING (float=97.6%, float turnover=0.3%, volume ratio=0.6975785698421781)
 
 ## Governance
 
