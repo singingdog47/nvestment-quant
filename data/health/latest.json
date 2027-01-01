@@ -1,38 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2027-01-01T02:47:36.329578+00:00",
+  "generated_at_utc": "2027-01-01T07:50:12.756742+00:00",
   "mode": "OBSERVATION_ONLY",
   "overall_status": "ACTION_REQUIRED",
-  "incident_signature": "9f6b9a7d1966600e",
+  "incident_signature": "0260701960d6a133",
   "incidents": [
-    {
-      "key": "ai_ma:snapshot_lag",
-      "component": "ai_ma",
-      "severity": "WARNING",
-      "kind": "DATA_INCIDENT",
-      "message_ja": "最新結果がJPXの完了した2営業日以上更新されていません。実行履歴を確認してください。"
-    },
-    {
-      "key": "challenger1:snapshot_lag",
-      "component": "challenger1",
-      "severity": "WARNING",
-      "kind": "DATA_INCIDENT",
-      "message_ja": "最新結果がJPXの完了した2営業日以上更新されていません。実行履歴を確認してください。"
-    },
-    {
-      "key": "challenger1_5m:snapshot_lag",
-      "component": "challenger1_5m",
-      "severity": "WARNING",
-      "kind": "DATA_INCIDENT",
-      "message_ja": "最新結果がJPXの完了した2営業日以上更新されていません。実行履歴を確認してください。"
-    },
-    {
-      "key": "challenger2:snapshot_lag",
-      "component": "challenger2",
-      "severity": "WARNING",
-      "kind": "DATA_INCIDENT",
-      "message_ja": "最新結果がJPXの完了した2営業日以上更新されていません。実行履歴を確認してください。"
-    },
     {
       "key": "pipeline:invalid_generation_time",
       "component": "pipeline",
@@ -43,28 +15,32 @@
   ],
   "components": {
     "challenger1": {
-      "status": "STALE",
+      "status": "PAUSED_BY_POLICY",
       "as_of_date": "2026-11-05",
       "blockers": [],
-      "mode": "SHADOW_ONLY"
+      "mode": "SHADOW_ONLY",
+      "note": "Frozen on 2026-11-06; historical evidence retained; no execution."
     },
     "challenger1_5m": {
-      "status": "STALE",
+      "status": "PAUSED_BY_POLICY",
       "as_of_date": "2026-11-05",
       "blockers": [],
-      "mode": "SHADOW_ONLY"
+      "mode": "SHADOW_ONLY",
+      "note": "Frozen on 2026-11-06; historical evidence retained; no execution."
     },
     "challenger2": {
-      "status": "STALE",
+      "status": "PAUSED_BY_POLICY",
       "as_of_date": "2026-10-29",
       "blockers": [],
-      "mode": "SHADOW_ONLY"
+      "mode": "SHADOW_ONLY",
+      "note": "Frozen on 2026-11-06; historical evidence retained; no execution."
     },
     "ai_ma": {
-      "status": "STALE",
+      "status": "PAUSED_BY_POLICY",
       "as_of_date": "2026-11-05",
       "blockers": [],
-      "mode": "SHADOW_ONLY"
+      "mode": "SHADOW_ONLY",
+      "note": "Frozen on 2026-11-06; historical evidence retained; no execution."
     },
     "regime": {
       "status": "HEALTHY",
