@@ -1,21 +1,20 @@
 # 売買判断優先・市場急変チェック
 
-生成（UTC）：2027-01-01T07:14:50.916947+00:00
-**危機判定：CAUTION**
-**判断：NO_FORCED_TRADE**
+生成（UTC）：2027-01-01T20:03:27.647772+00:00
+**危機判定：UNVERIFIED**
+**判断：VERIFY_DATA**
 
 ## 急変要因
-- NASDAQが-2%以下
-- S&P500が-1.5%以下
+- 確認済み急変トリガーなし。未取得データは安全の証拠ではない
 
 ## データ基準時刻・品質
 - NIKKEI_FUT: UNVERIFIED / N/A% / 2026-12-31T21:59:58+00:00 / stale or future timestamp; excluded from decisions
-- NASDAQ: OK / -2.141% / 2026-12-31T22:15:59+00:00 / 
-- SP500: OK / -1.529% / 2026-12-31T21:30:26+00:00 / 
-- VIX: OK / 14.647% / 2026-12-31T21:15:01+00:00 / 
+- NASDAQ: UNVERIFIED / N/A% / 2026-12-31T22:15:59+00:00 / stale or future timestamp; excluded from decisions
+- SP500: UNVERIFIED / N/A% / 2026-12-31T21:30:26+00:00 / stale or future timestamp; excluded from decisions
+- VIX: UNVERIFIED / N/A% / 2026-12-31T21:15:01+00:00 / stale or future timestamp; excluded from decisions
 
 ## 売買判断まとめ
-- 新規買いは期待値とリスクを再検討
-- 保有銘柄の損失制限条件を点検
+- データ未確認。安全と断定しない
+- 板・取引所の先物・信頼できる現在値で照合
 
 **個別銘柄・数量・成行/指値は非公開PF、注文履歴、最新板を照合して決定。自動売買なし。**
