@@ -95,6 +95,25 @@ class WatchTests(unittest.TestCase):
         self.assertEqual(w.collection_session(dt.datetime(2026,12,31,3,tzinfo=JST)),
                          dt.date(2026,12,30))
 
+    def test_holiday_audit_targets_actual_completed_session(self):
+        new_year = dt.datetime(2027, 1, 1, 17, tzinfo=JST)
+        self.assertIsNone(w.collection_session(new_year))
+        self.assertEqual(w.latest_completed_session(new_year), dt.date(2026,12,30))
+
+    def test_benchmark_retention_does_not_relabel_old_day(self):
+        row = w.summarize(fixture(), "285A.T", DAY, NOW)
+        benchmark = dict(row, ticker="1306.T")
+        prior = w.snapshot({"285A":["test"]}, {"285A":dict(row)},
+                           {"topix_etf_proxy":benchmark}, DAY, NOW)
+        bad = {"status":"missing_or_stale"}
+        data = w.snapshot({"285A":["test"]}, {"285A":dict(row)},
+                          {"topix_etf_proxy":bad}, DAY, NOW, prior)
+        self.assertTrue(data["benchmark_coverage"]["topix_etf_proxy"])
+        self.assertIn("retained_from", data["benchmarks"]["topix_etf_proxy"])
+        no_benchmark = w.snapshot({"285A":["test"]}, {"285A":dict(prior["quotes"]["285A"])},
+                                  {"topix_etf_proxy":bad}, DAY, NOW)
+        self.assertNotIn("relative_to_topix_etf_proxy_pct_points", no_benchmark["quotes"]["285A"])
+
     def test_stale(self):
         r = fixture()
         r["timestamp"].pop()

@@ -23,6 +23,8 @@ INPUTS = {
     "ai_ma": "data/ai_ma_shadow/latest.json",
     "regime": "data/regime/market_regime_latest.json",
 }
+PAUSED_RESEARCH = frozenset({"challenger1", "challenger1_5m", "challenger2", "ai_ma"})
+# Production workflows explicitly frozen at user request 2026-11-06.
 ARCHIVED_V2 = "data/shadow_swing_v2/latest.json"
 DATA_CODES = (
     "missing", "unavailable", "stale", "outdated", "invalid",
@@ -81,7 +83,7 @@ def read_pipeline_report(path: Path):
     except (ValueError, TypeError, OverflowError):
         return None
     session = jst.date()
-    after_close = (jst.hour, jst.minute) >= (15, 30)
+    after_close = is_jpx_session(session) and (jst.hour, jst.minute) >= (15, 30)
     # A scheduled JPX post-close pipeline may be delivered after midnight.
     # Before 09:00 JST, its latest completed session is yesterday only when
     # yesterday was an actual JPX trading day. Never attribute to a holiday.
@@ -94,11 +96,20 @@ def read_pipeline_report(path: Path):
     }
 
 
-def summarize(now: datetime, inputs: dict) -> dict:
+def summarize(now: datetime, inputs: dict, *, paused_research=()) -> dict:
     """Pure function: stable issue keys enable transition-only ChatGPT alerts."""
     incidents = []
     components = {}
     for component, path in INPUTS.items():
+        if component in paused_research:
+            data = inputs.get(component) or {}
+            components[component] = {
+                "status": "PAUSED_BY_POLICY",
+                "as_of_date": data.get("as_of_date") or data.get("date_jst") or data.get("date"),
+                "blockers": [], "mode": "SHADOW_ONLY",
+                "note": "Frozen on 2026-11-06; historical evidence retained; no execution."
+            }
+            continue
         # The independently funded 5m fork starts on Nov 4. Do not raise a
         # missing-snapshot alarm during the Nov 3 JPX holiday or before its
         # first completed post-close session (23:45 JST grace).
@@ -160,6 +171,8 @@ def summarize(now: datetime, inputs: dict) -> dict:
     # Two completed JPX sessions without a snapshot warrant investigation.
     # An archived v2 is intentionally excluded from freshness checks.
     for component, meta in components.items():
+        if meta["status"] == "PAUSED_BY_POLICY":
+            continue
         day = meta.get("as_of_date")
         if not day:
             continue
@@ -265,7 +278,7 @@ def main():
     now = datetime.now(timezone.utc)
     data = {name: read_json(ROOT / path) for name, path in INPUTS.items()}
     data["pipeline"] = read_pipeline_report(ROOT / "data/integrated_report_latest.md")
-    report = summarize(now, data)
+    report = summarize(now, data, paused_research=PAUSED_RESEARCH)
     output = ROOT / "data/health/latest.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",

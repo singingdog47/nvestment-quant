@@ -226,7 +226,7 @@ def build_private_matrix(
                       "existing_policy_gate": gate,
                       "blocking_conditions": blocks,
                       "cash_flow_status": capital_state,
-                      "1_in_1_out_review": "required_for_any_satellite_replacement",
+                      "buy_and_sell_independent": True,
                       "sell_tax_cost": "not_calculated_without_price_and_tax_confirmation"},
         "holding_count": len(items), "holdings": items,
         "privacy": "PRIVATE_EPHEMERAL_NOT_PUBLIC_REPOSITORY",

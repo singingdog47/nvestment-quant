@@ -20,7 +20,7 @@ class _FakeHttpError(Exception):
 def _run_with_upload(tmp_path, monkeypatch, upload):
     monkeypatch.setattr(risk, "build_investment_state", lambda *args: {"test": True})
     monkeypatch.setattr(risk, "write_investment_state", lambda state, path: path)
-    monkeypatch.setattr(risk, "upload_or_replace", upload)
+    monkeypatch.setattr(risk, "replace_verified_private_output", upload)
     return risk._write_shared_investment_state(tmp_path, {}, {}, {})
 
 

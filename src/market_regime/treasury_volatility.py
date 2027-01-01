@@ -180,12 +180,21 @@ def _load_cached_proxy(cache_path, max_cache_age_days: int):
 
 def fetch_treasury_volatility(cfg: dict, cache_path=None):
     fetched = now_iso()
-    current_year = datetime.now(timezone.utc).year
+    now = datetime.now(timezone.utc)
+    current_year = now.year
     frames = []
     urls = []
+    missing_current_archive = False
     try:
         for year in (current_year - 1, current_year):
-            response = _get_with_retry(year)
+            try:
+                response = _get_with_retry(year)
+            except requests.HTTPError as exc:
+                if (year == current_year and now.month == 1 and now.day <= 14
+                        and getattr(getattr(exc, "response", None), "status_code", None) == 404 and frames):
+                    missing_current_archive = True
+                    continue
+                raise
             urls.append(getattr(response, "url", BASE))
             frames.append(parse_treasury_xml(response.content))
         yields = pd.concat(frames, ignore_index=True).drop_duplicates("date", keep="last")
@@ -195,9 +204,13 @@ def fetch_treasury_volatility(cfg: dict, cache_path=None):
             percentile_lookback_days=int(cfg.get("percentile_lookback_days", 252)),
             minimum_observations=int(cfg.get("minimum_observations", 60)),
         )
+        if missing_current_archive:
+            result["data_status"] = "stale"
+            result["stale_reason"] = "current_year_archive_not_published"
+            history["data_status"] = "stale"
         health = [{
             "source": "USTreasury:daily_treasury_yield_curve",
-            "status": "ok",
+            "status": "stale" if missing_current_archive else "ok",
             "transport_status": "ok",
             "content_status": "valid",
             "records": len(yields),
@@ -205,7 +218,7 @@ def fetch_treasury_volatility(cfg: dict, cache_path=None):
             "fetched_at": fetched,
             "source_url": SOURCE_URL,
             "request_urls": urls,
-            "error": "",
+            "error": "current_year_archive_not_published" if missing_current_archive else "",
             "source_tier": "primary",
         }]
         return result, history, health

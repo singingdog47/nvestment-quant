@@ -90,7 +90,7 @@ def assess_sources(candidates, private_dir: Path, *, now=None):
 
 
 def main():
-    from src.private_drive import download_recent_files, download_latest_assetbalance, upload_or_replace, download_named
+    from src.private_drive import download_recent_files, download_latest_assetbalance, upload_or_replace, download_named, replace_verified_private_output
     from src.private_decision_monitor import run_monitor
     private_dir = Path(".private/readiness")
     public = {"runtime_status": "FAILED", "writeback": "FAILED"}
@@ -100,6 +100,9 @@ def main():
         if latest and not any(m.get("id") == latest[1].get("id") for _, m in candidates):
             candidates.append(latest)
         report = assess_sources(candidates, private_dir)
+        state_sync = replace_verified_private_output(
+            private_dir / "investment_state_latest.json", "investment_state_latest.json",
+            bootstrap_only=True)
         path = private_dir / "private_readiness_latest.json"
         path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         path.chmod(0o600)
@@ -110,7 +113,7 @@ def main():
         public = {"runtime_status": "PASSED", "writeback": "SUCCESS", "data_ready": report["data_ready"],
                   "analysis_ready": report["analysis_ready"],
                   "capital_planning_ready": report["capital_planning_ready"],
-                  "execution_ready": False}
+                  "execution_ready": False, "investment_state_bootstrap": state_sync}
         public["decision_monitor"] = run_monitor(private_dir / "monitor", writeback=True)
         if public["decision_monitor"]["writeback"] != "SUCCESS" or public["decision_monitor"]["status"] in {"MISSING_JOURNAL", "UNAVAILABLE_OR_INVALID"}:
             public["runtime_status"] = "FAILED"

@@ -139,8 +139,8 @@ def detect_public_alerts(
     primary_health = _float(quality.get("primary_source_health"))
     if actionable is False:
         sev = "CRITICAL" if quality_score is not None and quality_score < 0.25 else "WARNING"
-        _add(alerts, sev, "DATA_QUALITY", "NOT_ACTIONABLE", "Data quality blocks investment conclusions",
-             "Data quality is not actionable; missing data must not be converted into buy/sell conclusions.",
+        _add(alerts, sev, "DATA_QUALITY", "NOT_ACTIONABLE", "Data quality incomplete; review affected conclusions",
+             "Analyze available observations; do not fabricate missing facts or authorize unsupported execution.",
              quality_score, 0.25 if sev == "CRITICAL" else None, source="data_quality_latest.json")
     if primary_health is not None and primary_health < 0.5:
         _add(alerts, "WARNING", "DATA_QUALITY", "PRIMARY_SOURCE_HEALTH", "Primary-source health is low",

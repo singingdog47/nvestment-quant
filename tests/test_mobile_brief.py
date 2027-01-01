@@ -97,7 +97,7 @@ def test_mobile_brief_holds_orders_when_regime_is_not_actionable(tmp_path: Path)
     public_path, _ = build_mobile_brief(tmp_path)
     text = public_path.read_text(encoding="utf-8")
     assert "市場レジームの重要データが不足" in text
-    assert "新規注文は信用・金融環境を確認できるまで保留" in text
+    assert "信用・金融環境の未確認部分は該当する結論の確度に反映" in text
 
 
 def test_mobile_brief_surfaces_sq_as_execution_only(tmp_path: Path) -> None:

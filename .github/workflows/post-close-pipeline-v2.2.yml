@@ -18,9 +18,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  session-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      eligible: ${{ steps.session.outputs.eligible }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: session
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY_GATE'
+          import os
+          from datetime import datetime, timezone
+          from tools.post_close_watchdog_gate import target_session
+          session = target_session(datetime.now(timezone.utc))
+          eligible = session is not None
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              print("eligible=" + str(eligible).lower(), file=f)
+          print("JPX target session:", session, "- no new completed session; no report overwrite" if not eligible else "")
+          PY_GATE
   post-close:
+    needs: session-gate
+    if: needs.session-gate.outputs.eligible == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 330
+    outputs:
+      public_published: ${{ steps.publish.outputs.published }}
     env:
       MAX_TICKERS: ${{ inputs.max_tickers || '0' }}
       OUTPUT_TOP_N: '100'
@@ -141,6 +168,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
       - name: Commit public-safe outputs once
+        id: publish
         if: success()
         run: |
           git config user.name "github-actions[bot]"
@@ -148,18 +176,30 @@ jobs:
           git add -- data/fundamentals_latest.csv data/screening_latest.csv data/screening_full.csv.gz data/quality_report.json data/data_coverage_latest.json data/daily_report.md data/integrated_report_latest.md data/mobile_brief_latest.md data/regime data/intelligence data/supply_demand/supply_demand_latest.csv data/supply_demand/supply_demand_summary_latest.json data/supply_demand/supply_demand_summary_latest.md data/supply_demand/supply_demand_history.csv data/horizon_outlook data/alerts data/state data/ai_context_latest.md data/decision_context_latest.json data/validation data/paypay_swing
           if git diff --cached --quiet; then
             echo "No post-close output changes to commit."
+            echo "published=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "data: refresh integrated post-close pipeline v2.13"
           git pull --rebase
           git push
+          echo "published=true" >> "$GITHUB_OUTPUT"
+      - name: Verify private investment state publication status
+        if: steps.private_config.outputs.configured == 'true'
+        run: |
+          python - <<'PY_STATUS'
+          import json
+          from pathlib import Path
+          status = json.loads(Path(".private/runtime_status.json").read_text())
+          if status.get("investment_state_drive_writeback_status") != "ok":
+              raise SystemExit("Private state publication not verified; public outputs published separately")
+          PY_STATUS
 
   # Paper-child dispatch frozen 2026-11-06 at user request.
   # Main market screening/reporting and fallback remain unchanged.
 
   fallback-public-report:
     needs: post-close
-    if: ${{ always() && needs.post-close.result == 'failure' }}
+    if: ${{ always() && needs.post-close.result == 'failure' && needs.post-close.outputs.public_published != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 330
     permissions:

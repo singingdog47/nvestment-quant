@@ -17,6 +17,15 @@ def healthy():
 
 
 class HealthReportTests(unittest.TestCase):
+    def test_user_frozen_research_is_not_a_data_incident(self):
+        inputs = healthy()
+        inputs["challenger1"]["date"] = "2026-10-01"
+        inputs["challenger2"] = None
+        result = summarize(NOW, inputs, paused_research={"challenger1", "challenger2"})
+        self.assertEqual(result["components"]["challenger1"]["status"], "PAUSED_BY_POLICY")
+        self.assertEqual(result["components"]["challenger2"]["status"], "PAUSED_BY_POLICY")
+        self.assertFalse(any(i["component"].startswith("challenger") for i in result["incidents"]))
+
     def test_risk_pause_is_not_incident(self):
         inputs = healthy()
         inputs["challenger1"]["market_data_blockers"] = ["market_stress_no_new_entries"]

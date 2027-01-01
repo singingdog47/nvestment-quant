@@ -191,7 +191,7 @@ def build_outlook(
             "hypothesis": "Sector and positioning rotation may outlast an index bounce; corporate earnings and revised guidance must corroborate.",
             "confirmation": "Observe relative sector returns and dated positioning/credit data for 20-60 sessions.",
             "invalidation": "Rotation reverses for several weeks or earnings/credit assumptions change materially.",
-            "trade_policy": "Review 1-in-1-out replacements, position concentration, and portfolio correlations; no model-driven orders.",
+            "trade_policy": "Review independent buy, sell and hold alternatives, position concentration, and portfolio correlations; no model-driven orders.",
         },
         {
             "name": "long", **DEFAULT_CONFIG["long"], "view": "FUNDAMENTALS_NOT_ESTABLISHED",

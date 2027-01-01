@@ -369,3 +369,63 @@ def upload_or_replace(
     else:
         result = service.files().create(body={"name": target, "parents": [folder]}, media_body=media, fields="id").execute()
     return str(result["id"])
+
+
+def verified_private_output_target(name: str):
+    """Existing owner-created output only; reject ambiguous/broad permissions.
+
+    Do not create a file under a service account (it may have no storage quota).
+    Never infer privacy from the parent alone.
+    """
+    service = _service()
+    folder = _folder_id()
+    safe = _escape_drive_query(name)
+    q = f"'{folder}' in parents and name='{safe}' and trashed=false"
+    page = service.files().list(q=q, spaces="drive", fields="nextPageToken,files(id,name)", pageSize=10).execute()
+    matches = page.get("files", [])
+    if len(matches) != 1 or page.get("nextPageToken"):
+        raise ValueError("private generated target missing or ambiguous; owner must provision exactly one")
+    fid = str(matches[0]["id"])
+    meta = service.files().get(
+        fileId=fid, fields="id,name,parents,trashed,capabilities(canEdit),permissions(type,role,emailAddress)"
+    ).execute()
+    perm = meta.get("permissions") or []
+    writer_email = _credentials().service_account_email
+    if (meta.get("name") != name or folder not in (meta.get("parents") or [])
+            or meta.get("trashed") or not (meta.get("capabilities") or {}).get("canEdit")
+            or sum(p.get("type") == "user" and p.get("role") == "owner" for p in perm) != 1
+            or not any(p.get("type") == "user" and p.get("role") == "writer"
+                       and p.get("emailAddress") == writer_email for p in perm)
+            or any(p.get("type") != "user" or (p.get("role") != "owner" and
+                       (p.get("emailAddress") != writer_email or p.get("role") != "writer")) for p in perm)):
+        raise ValueError("private generated target permissions not verified")
+    return fid
+
+
+def replace_verified_private_output(local_path, name: str, mime_type="application/json",
+                                    *, bootstrap_only=False):
+    """Replace an exact private target and verify bytes; never create or widen access.
+
+    Bootstrap is a one-time write only when the owner-created placeholder still
+    explicitly represents unavailable data. Existing generated snapshots remain.
+    """
+    from googleapiclient.http import MediaFileUpload
+    fid = verified_private_output_target(name)
+    original = _download_bytes(fid)
+    if bootstrap_only:
+        prior = json.loads(original)
+        if prior.get("status") != "UNAVAILABLE_INITIALIZATION":
+            return "already_initialized"
+    path = Path(local_path)
+    data = path.read_bytes()
+    state = json.loads(data)
+    if not state.get("source_as_of") or state.get("privacy") != "private":
+        raise ValueError("generated state lacks private dated source")
+    if _download_bytes(fid) != original:
+        raise ValueError("private target changed during validation")
+    _service().files().update(fileId=fid,
+        media_body=MediaFileUpload(str(path), mimetype=mime_type, resumable=False),
+        fields="id").execute()
+    if verified_private_output_target(name) != fid or _download_bytes(fid) != data:
+        raise ValueError("private generated target readback mismatch")
+    return "verified"

@@ -101,8 +101,8 @@ def _top_screening(path: Path, limit: int = 10) -> list[dict[str, Any]]:
 def _recommended_action(context: dict[str, Any]) -> str:
     policy = context.get("policy_guardrails") or {}
     gate = str(policy.get("decision_gate") or "").upper()
-    if gate.startswith("BLOCK"):
-        return "WAIT_DATA_QUALITY"
+    if gate.startswith("BLOCK") or gate == "PARTIAL_EVIDENCE_REVIEW":
+        return "PARTIAL_EVIDENCE_REVIEW"
     explicit = context.get("recommended_action")
     if explicit:
         return str(explicit)
@@ -173,8 +173,8 @@ def capture_decision_snapshot(
         "market_evidence": regime.get("evidence", {}),
         "policy_guardrails": {
             "absolute_defense_cash_jpy": policy.get("absolute_defense_cash_jpy"),
-            "cash_target_range": policy.get("cash_target_range"),
-            "max_single_stock_weight": policy.get("max_single_stock_weight"),
+            "policy_revision": policy.get("policy_revision"),
+            "analysis_allowed": True,
         },
         "quality": quality,
         "actual_human_action": None,

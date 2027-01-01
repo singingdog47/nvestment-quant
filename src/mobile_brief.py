@@ -182,20 +182,20 @@ def _public_story(root: Path) -> tuple[list[str], dict[str, Any]]:
     sq_date = str(sq.get("next_major_sq_date") or "不明")
 
     if not quality_actionable or gate.startswith("BLOCK"):
-        headline = "今日は売買判断を止め、データ品質の確認を優先します。"
-        action = "新規注文は保留です。欠損や時刻を確認し、正常なデータで再実行してください。"
+        headline = "データに欠損があります。確認済みの根拠で分析を継続します。"
+        action = "保有・追加・縮小・売却・現金を比較し、不足する根拠と執行前に確認すべき事項を明示します。"
     elif highest in {"CRITICAL", "WARNING"}:
-        headline = "新規購入より、既存ポジションのリスク確認を優先する日です。"
-        action = "警告対象と保有銘柄の重なりを確認し、解消するまで新規資金は入れません。"
+        headline = "警告の内容と既存ポジション・新規候補のリスクを比較する日です。"
+        action = "警告対象との重複と個別の根拠を確認し、売買は独立した選択肢として評価します。"
     elif not regime_actionable:
         headline = "分析は継続できますが、市場レジームの重要データが不足しています。"
-        action = "候補の調査は継続し、新規注文は信用・金融環境を確認できるまで保留します。"
+        action = "候補の調査を継続し、信用・金融環境の未確認部分は該当する結論の確度に反映します。"
     elif (liquidity is not None and liquidity < 40) or concentrated:
         headline = "相場は落ち着いていますが、今日は買い急がず候補を絞る日です。"
-        action = "現状維持を基本に、保有テーマと重ならない候補だけを1銘柄ずつ調べます。"
+        action = "保有テーマとの相関・流動性と代替候補を比較します。"
     else:
-        headline = "地合いは前向きです。分散を改善する候補だけを選別します。"
-        action = "一度に複数を買わず、最新決算と現在価格を確認した候補だけを小さく検討します。"
+        headline = "地合いと個別リスクを踏まえて候補を比較します。"
+        action = "最新決算・現在価格・資金需要・期待収益を確認し、保有と新規候補を同じ基準で評価します。"
 
     if sq_active and sq_caution >= 6 and quality_actionable and regime_actionable and highest not in {"CRITICAL", "WARNING"}:
         action += " メジャーSQの短期需給は銘柄評価ではなく執行だけに反映し、成行を避け、分割・深めの指値を優先します。"

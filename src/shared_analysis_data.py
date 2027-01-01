@@ -128,9 +128,13 @@ def dated_strings(rows, key):
     return sorted({str(r.get(key)) for r in (rows or []) if r.get(key)})
 
 
-def margin_coverage(rows, index):
-    # This raw JPX download can cover only a subset of securities and
-    # has no validated normalized credit-balance schema yet.
+def margin_coverage(rows, index, target=(), now=None):
+    """Normalize only the recognized JPX daily-publication table.
+
+    This is a restricted population, not market-wide credit balance.
+    Validate the declared date and units, identity and totals against breakdown.
+    Unmatched securities or malformed rows are unknown, never zero.
+    """
     matches = [r for r in (index or []) if r.get("dataset") == "margin"]
     record = matches[0] if len(matches) == 1 else {}
     try:
@@ -140,10 +144,75 @@ def margin_coverage(rows, index):
     saved = len(rows or [])
     state = ("missing" if not saved or reported is None else
              "row_count_mismatch" if reported != saved else "raw_only_unverified")
-    return {"state": state, "source_rows": reported, "saved_rows": saved,
+    base = {"state": state, "source_rows": reported, "saved_rows": saved,
             "source_url": record.get("download_url"), "retrieved_at": record.get("fetched_at"),
-            "verified_security_balance_count": 0,
-            "note": "No normalized security-level margin balances; source sample may not cover all securities."}
+            "verified_security_balance_count": 0, "target_covered_count": 0,
+            "missing_target_codes": sorted(target), "observations": {},
+            "note": "JPX daily-publication subset only; unmatched stocks or unrecognized schema are unknown."}
+    if state != "raw_only_unverified":
+        return base
+    source = str(record.get("download_url") or "")
+    source_match = re.fullmatch(r"https://www\.jpx\.co\.jp/[^?#]+/(20[0-9]{6})_mtdaily\.xlsx", source)
+    if not source_match:
+        return base
+    try:
+        day = dt.datetime.strptime(source_match.group(1), "%Y%m%d").date()
+    except ValueError:
+        return base
+    fetched = timestamp(record.get("fetched_at"))
+    if not fetched or not is_jpx_session(day) or fetched.date() < day or (now and fetched > now):
+        return base
+    # The source file declares both the application date and the share unit.
+    if not any(str(r.get("1 銘柄欄:") or "").strip() == "as of " + day.strftime("%Y/%m/%d") + " application based" for r in rows):
+        return base
+    if not any("(Unit:1Share)" in str(r.get("Unnamed: 22") or "") for r in rows):
+        return base
+    if not any(str(r.get("Unnamed: 6") or "").strip() == "コード"
+               and "Outstanding Sales" in str(r.get("Unnamed: 8") or "")
+               and "Outstanding Purchases" in str(r.get("Unnamed: 11") or "") for r in rows):
+        return base
+    def integer(v, signed=False):
+        v = str(v or "").strip().replace(",", "").replace("▲", "-")
+        if not re.fullmatch(r"-?[0-9]+", v):
+            raise ValueError("not an integer")
+        n = int(v)
+        if n < 0 and not signed:
+            raise ValueError("negative balance")
+        return n
+    out, duplicates, invalid = {}, set(), 0
+    for r in rows:
+        raw = str(r.get("Unnamed: 6") or "").strip()
+        if not re.fullmatch(r"[0-9][0-9A-Z]{3}0", raw):
+            continue
+        code = raw[:-1]
+        try:
+            if not re.fullmatch(r"JP[A-Z0-9]{10}", str(r.get("Unnamed: 7") or "")):
+                raise ValueError("ISIN missing")
+            s, p = integer(r.get("Unnamed: 8")), integer(r.get("Unnamed: 11"))
+            sn, ss = integer(r.get("Unnamed: 15")), integer(r.get("Unnamed: 17"))
+            pn, ps = integer(r.get("Unnamed: 19")), integer(r.get("Unnamed: 21"))
+            if s != sn + ss or p != pn + ps:
+                raise ValueError("breakdown mismatch")
+            ds, dp = integer(r.get("Unnamed: 9"), True), integer(r.get("Unnamed: 12"), True)
+        except ValueError:
+            invalid += 1
+            duplicates.add(code)
+            continue
+        if code in out:
+            duplicates.add(code)
+        out[code] = {"code": code, "as_of_date": str(day), "unit": "shares",
+                     "sell_balance": s, "buy_balance": p, "sell_daily_change": ds,
+                     "buy_daily_change": dp, "buy_to_sell_ratio": p/s if s else None,
+                     "source_url": source, "retrieved_at": record["fetched_at"],
+                     "status": "verified_table_row",
+                     "scope": "JPX issues subject to daily publication"}
+    out = {c:v for c,v in out.items() if c not in duplicates}
+    selected = {c:v for c,v in out.items() if c in target}
+    base.update(state="normalized_subset" if out else "raw_only_unverified",
+                verified_security_balance_count=len(out), target_covered_count=len(selected),
+                missing_target_codes=sorted(set(target)-set(selected)), observations=selected,
+                as_of_date=str(day), invalid_rows=invalid, ambiguous_codes=sorted(duplicates))
+    return base
 
 
 def corporate_action_evidence(events, target, current, historical, actions):
@@ -246,7 +315,7 @@ def build(root, source_commit, now=None, previous=None):
                       "current_count": len(current), "missing_codes": missing,
                       "volume_count": sum(number(v["quote"].get("volume")) for v in current.values()),
                       "return_20d_count": sum("20" in (v["comparison_assessment"].get("returns_pct") or {}) for v in current.values()),
-                      "retained_same_session_count": sum(v["status"] != "current_source" for v in current.values()),
+                      "retained_same_session_count": sum(v["status"] != "current_source" or bool(v.get("quote", {}).get("retained_from")) for v in current.values()),
                       "state": "complete" if not missing else ("partial" if current else "missing"),
                       "source_status": watch.get("status", "missing"),
                       "source_expected_date": watch.get("expected_date"),
@@ -280,7 +349,7 @@ def build(root, source_commit, now=None, previous=None):
             "missing_dated_short_interest_codes": sorted(target_set-dated_short_codes),
             "price_as_of": dated_strings(supply,"price_as_of"),
             "note": "Short-interest is not Japanese exchange margin balance; missing margin remains unverified"},
-        "jpx_margin": margin_coverage(objects["jpx_margin_raw"], objects["jpx_source_index"]),
+        "jpx_margin": margin_coverage(objects["jpx_margin_raw"], objects["jpx_source_index"], target_set, now),
         "corporate_actions": corporate_action_evidence(events,target_set,current,historical,actions),
         "events": {"matched_company_count":len(jp_codes(events,target_set)),
                    "event_rows": len(events), "completeness": "unverified",
@@ -313,7 +382,7 @@ def build(root, source_commit, now=None, previous=None):
                 break
 
     # One version ID for the underlying evidence, not a time-based pseudo refresh.
-    identity = {"evidence_contract_revision":3,"expected_jpx_session":str(day),
+    identity = {"evidence_contract_revision":4,"expected_jpx_session":str(day),
                 "hashes":{k:v.get("sha256",v["status"]) for k,v in refs.items()},
                 "retained":{c:(h["source_ref"]["sha256"],h["quote"]["price_date"])
                             for c,h in historical.items()}}

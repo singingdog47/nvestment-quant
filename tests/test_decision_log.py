@@ -40,7 +40,7 @@ def test_capture_decision_snapshot(tmp_path: Path):
     record = json.loads(out.read_text(encoding="utf-8"))
 
     assert record["market_regime"] == "CONSTRUCTIVE"
-    assert record["recommended_action"] == "WAIT_DATA_QUALITY"
+    assert record["recommended_action"] == "PARTIAL_EVIDENCE_REVIEW"
     assert record["top_screening"][0]["ticker"] == "8001.T"
     assert record["top_screening"][0]["factors"]["value_score"] == 80.0
     assert record["actual_human_action"] is None
