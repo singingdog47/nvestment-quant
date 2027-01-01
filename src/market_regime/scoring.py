@@ -94,6 +94,7 @@ def score_regime(market_df, fred_df, breadth, jpx_health, cftc_df, weights, trea
     healthy_jpx=sum(1 for h in jpx_health if h.get("status")=="ok") if jpx_health else 0
     pos_values=[]
     if cftc_df is not None and len(cftc_df):
+        cftc_df = cftc_df[cftc_df["data_status"].eq("ok")] if "data_status" in cftc_df else cftc_df
         for c in ("asset_mgr_net_pct_oi","lev_money_net_pct_oi"):
             if c in cftc_df.columns:
                 vals=cftc_df[c].dropna().astype(float)

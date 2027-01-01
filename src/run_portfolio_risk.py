@@ -27,6 +27,7 @@ from private_drive import (
     encode_json_cell,
     file_sha256,
     upload_or_replace,
+    replace_verified_private_output,
 )
 from private_ingestion_audit import audit_private_snapshot
 from portfolio_risk import main as run_risk
@@ -286,7 +287,7 @@ def _write_shared_investment_state(
     http_status = None
     if _truthy_env("INVESTMENT_STATE_DRIVE_WRITEBACK", "true"):
         try:
-            upload_or_replace(path, "investment_state_latest.json", "application/json")
+            replace_verified_private_output(path, "investment_state_latest.json", "application/json")
             written = True
             writeback_status = "ok"
         except Exception as exc:
@@ -521,34 +522,17 @@ def main() -> None:
     except Exception as exc:
         history = {"status": "error", "written": False, "error_type": type(exc).__name__}
         print("WARNING: private history writeback failed: " + type(exc).__name__)
-    print(json.dumps({
-        "status": "ok",
-        "source_file": manifest.get("source_file"),
-        "source_as_of": manifest.get("source_as_of"),
-        "target_date": manifest.get("target_date"),
-        "rows_kept": manifest.get("rows_kept"),
-        "weight_sum": manifest.get("weight_sum"),
-        "account_input_status": account_inputs.get("status"),
-        "account_input_types": sorted((account_inputs.get("inputs") or {}).keys()),
-        "account_selection_policy": account_inputs.get("selection_policy"),
-        "portfolio_policy_status": policy_payload.get("status"),
-        "horizon_private_status": horizon_private.get("status"),
-        "horizon_private_count": horizon_private.get("holding_count"),
-        "investment_state_drive_writeback": shared_state.get("drive_writeback"),
-        "investment_state_drive_writeback_status": shared_state.get("drive_writeback_status"),
-        "investment_state_drive_writeback_http_status": shared_state.get("drive_writeback_http_status"),
-        "investment_state_open_orders": (shared_state.get("state") or {}).get("open_orders", {}).get("count"),
+    operational = {
+        "status": "ok" if shared_state["drive_writeback_status"] != "error" else "private_state_writeback_error",
+        "investment_state_drive_writeback_status": shared_state["drive_writeback_status"],
+        "investment_state_drive_writeback_http_status": shared_state["drive_writeback_http_status"],
         "portfolio_valuation_status": valuation_payload.get("status"),
-        "portfolio_valuation_mode": valuation_payload.get("analysis_mode"),
         "monthly_performance_status": monthly_payload.get("status"),
-        "monthly_twr_status": (monthly_payload.get("performance") or {}).get("twr_status"),
-        "private_alerts_written": private_alerts_written,
-        "drive_writeback": writeback,
-        "history_writeback": history,
-        "privacy_mode": "private_drive_sheet_history" if history.get("written") else (
-            "private_drive_writeback" if writeback else "ephemeral_runner_only"
-        ),
-    }, ensure_ascii=False, indent=2))
+        "history_writeback_status": history.get("status")
+    }
+    (private_dir / "runtime_status.json").write_text(json.dumps(operational), encoding="utf-8")
+    print(json.dumps(operational, ensure_ascii=False, indent=2))
+
 
 
 if __name__ == "__main__":

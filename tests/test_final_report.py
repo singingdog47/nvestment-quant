@@ -4,7 +4,7 @@ from pathlib import Path
 from final_report import build_final_report
 
 
-def test_final_report_blocks_when_quality_not_actionable(tmp_path: Path):
+def test_final_report_continues_review_when_quality_not_actionable(tmp_path: Path):
     (tmp_path / 'data/regime').mkdir(parents=True)
     (tmp_path / 'data/alerts').mkdir(parents=True)
     (tmp_path / 'data/validation').mkdir(parents=True)
@@ -18,7 +18,9 @@ def test_final_report_blocks_when_quality_not_actionable(tmp_path: Path):
     (tmp_path / 'data/screening_latest.csv').write_text('rank,name,ticker,total_score\n1,Example,1111.T,80\n', encoding='utf-8')
     public_path, private_path = build_final_report(tmp_path)
     text = public_path.read_text(encoding='utf-8')
-    assert 'WAIT / DATA QUALITY REVIEW' in text
+    assert 'CONTINUE EVIDENCE-BASED REVIEW / DATA GAPS' in text
+    assert 'Overall analysis mode: `PARTIAL_EVIDENCE_REVIEW`' in text
+    assert 'WAIT / DATA QUALITY REVIEW' not in text
     assert 'Example' in text
     assert private_path is None
 

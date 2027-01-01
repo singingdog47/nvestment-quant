@@ -1,2 +1,7 @@
 market,code,ticker,name,ir_url,regulator_url,sector_source_url,notes
 # Optional overrides only. Leave blank unless a company needs a dedicated official page.
+JP,8136,8136.T,Sanrio,https://corporate.sanrio.co.jp/ir/news,,,Official public IR listing; page-change signal only
+JP,4063,4063.T,Shin-Etsu Chemical,https://www.shinetsu.co.jp/jp/ir/,,,Official public IR listing; page-change signal only
+JP,2326,2326.T,Digital Arts,https://www.daj.jp/ir/news/,,,Official public IR listing; page-change signal only
+JP,285A,285A.T,Kioxia Holdings,https://www.kioxia-holdings.com/ja-jp/ir/news.html,,,Official public IR listing; page-change signal only
+JP,3635,3635.T,Koei Tecmo Holdings,https://www.kth-cms.koeitecmo.co.jp/ir/ir-news/,,,Official public IR listing; page-change signal only

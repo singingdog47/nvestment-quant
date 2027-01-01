@@ -7,7 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from unittest.mock import patch
 
-from src.shared_analysis_data import build, completed_session, PATHS
+from src.shared_analysis_data import build, completed_session, PATHS, margin_coverage
 from src.company_intel.targets import build_targets
 
 JST=ZoneInfo("Asia/Tokyo")
@@ -80,6 +80,24 @@ class SharedTests(unittest.TestCase):
         self.watch["quotes"]["285A"]["retrieved_at"] = "2026-12-24T09:01:00+09:00"
         self.write("prices", self.watch)
         self.assertEqual(build(self.root,SHA1,NOW)["coverage"]["prices"]["current_count"], 1)
+
+    def test_jpx_daily_subset_requires_date_units_and_balance_breakdown(self):
+        row = {"Unnamed: 6":"285A0","Unnamed: 7":"JP1234567890","Unnamed: 8":"10",
+               "Unnamed: 9":"-1","Unnamed: 11":"25","Unnamed: 12":"3",
+               "Unnamed: 15":"4","Unnamed: 17":"6","Unnamed: 19":"5","Unnamed: 21":"20"}
+        rows=[{"1 銘柄欄:":"as of 2026/12/23 application based"},
+              {"Unnamed: 22":"(Unit:1Share)"},
+              {"Unnamed: 6":"コード","Unnamed: 8":"売残高 Outstanding Sales","Unnamed: 11":"買残高 Outstanding Purchases"},
+              row]
+        index=[{"dataset":"margin","rows":"4","fetched_at":"2026-12-24T09:00:00+09:00",
+                "download_url":"https://www.jpx.co.jp/example/20261223_mtdaily.xlsx"}]
+        data=margin_coverage(rows,index,{"285A","6072"},NOW)
+        self.assertEqual(data["state"],"normalized_subset")
+        self.assertEqual(data["target_covered_count"],1)
+        self.assertEqual(data["missing_target_codes"],["6072"])
+        self.assertEqual(data["observations"]["285A"]["buy_to_sell_ratio"],2.5)
+        row["Unnamed: 17"]="5"
+        self.assertEqual(margin_coverage(rows,index,{"285A"},NOW)["target_covered_count"],0)
 
     def test_credit_row_loss_and_unknown_corporate_actions(self):
         self.write("jpx_margin_raw", "code,raw\n285A,10\n")

@@ -70,16 +70,16 @@ def build_final_report(root: str | Path = ".") -> tuple[Path, Path | None]:
     quality_actionable = bool(quality.get("actionable"))
     regime_actionable = bool(regime.get("actionable"))
     if not quality_actionable or gate.startswith("BLOCK"):
-        analysis_mode = "BLOCKED"
+        analysis_mode = "PARTIAL_EVIDENCE_REVIEW"
     elif not regime_actionable:
         analysis_mode = "REVIEW_ONLY_PARTIAL_REGIME"
     else:
         analysis_mode = "OPEN_FOR_ANALYSIS"
     highest = alerts.get("highest_severity") or "INFO"
-    if analysis_mode == "BLOCKED":
-        priority = "WAIT / DATA QUALITY REVIEW"
+    if analysis_mode == "PARTIAL_EVIDENCE_REVIEW":
+        priority = "CONTINUE EVIDENCE-BASED REVIEW / DATA GAPS"
     elif highest in {"CRITICAL", "WARNING"}:
-        priority = "RISK REVIEW BEFORE NEW ACTION"
+        priority = "REVIEW RISKS AND ALTERNATIVES"
     elif not regime_actionable:
         priority = "PARTIAL REGIME / REVIEW ONLY"
     else:
@@ -98,6 +98,7 @@ def build_final_report(root: str | Path = ".") -> tuple[Path, Path | None]:
         f"- Screening / intelligence data actionable: `{quality_actionable}`",
         f"- Regime context actionable: `{regime_actionable}`",
         f"- Overall analysis mode: `{analysis_mode}`",
+        "- 欠損は該当する結論の確度・執行確認にのみ反映し、保有・追加・縮小・売却・現金・候補比較の分析を一律停止しません。",
         "",
         "## 2. 市場レジーム",
         f"- Regime: **{regime.get('regime_label', 'unknown')}**",
@@ -130,7 +131,7 @@ def build_final_report(root: str | Path = ".") -> tuple[Path, Path | None]:
         lines.append(
             f"- {item.get('name')} / {item.get('label')}: {item.get('view')}; "
             f"仮説={item.get('hypothesis')}; 反証={item.get('invalidation')}; "
-            f"方針={item.get('trade_policy')}"
+            f"方針={str(item.get('trade_policy') or '').replace('1-in-1-out replacements', 'independent buy, sell and hold alternatives')}"
         )
     forecasts = horizon.get("prospective_hypotheses") or []
     if forecasts:

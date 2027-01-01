@@ -61,11 +61,11 @@ def write_policy_report(portfolio_path: str | Path, account_inputs: dict[str, An
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "portfolio_policy_latest.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    lines = ["# Private Portfolio Policy v2.0", "", f"Generated: {payload['generated_at']}", "", "## Guardrails"]
+    lines = ["# Private Portfolio Policy v2.1", "", f"Generated: {payload['generated_at']}", "", "## Guardrails"]
     lines.append(f"- Actionable: {result['actionable']}")
     lines.append(f"- Blocks: {', '.join(result['blocks']) if result['blocks'] else 'none'}")
     lines.append(f"- Warnings: {', '.join(result['warnings']) if result['warnings'] else 'none'}")
     lines.append(f"- Observations: {', '.join(result['observations']) if result['observations'] else 'none'}")
-    lines += ["", "## Interpretation", "- Missing sleeve, tax, or account metadata is reported as missing; it is never inferred from a company name.", "- This report creates no trade orders.", "- Private output must not be committed or uploaded as a public artifact."]
+    lines += ["", "## Interpretation", "- Missing cash or tax facts are not inferred. Portfolio sleeves and counts are descriptive only.", "- This report creates no trade orders.", "- Private output must not be committed or uploaded as a public artifact."]
     (out / "portfolio_policy_latest.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     return payload

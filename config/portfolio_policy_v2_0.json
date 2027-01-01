@@ -1,34 +1,41 @@
 {
-  "version": "2.0.0",
-  "effective_date": "2026-08-27",
+  "version": "2.1.0",
+  "effective_date": "2026-12-18",
   "objective": {
     "primary": "continuously improve expected return per unit of risk while preserving household utility and long-term compounding",
     "wealth_target_jpy": 100000000,
     "wealth_target_horizon_years": 10,
     "wealth_target_is_required_return_constraint": false,
-    "base_monthly_contribution_jpy": 150000,
-    "additional_monthly_contribution_jpy": null,
-    "additional_contribution_treatment": "upside_only_not_assumed"
+    "contribution_amount": "use latest verified user commitments; no fixed amount or automatic future deficit reservation"
   },
   "capital_buckets": {
-    "core": {"description": "long-term index and diversified core assets"},
-    "satellite_core": {"target_min": 0.70, "target_max": 0.75},
-    "lifestyle_benefit": {"target_min": 0.15, "target_max": 0.20, "benefit_value_method": "face_value_times_actual_utilization_rate"},
-    "exploration": {"target_min": 0.0, "target_max": 0.05, "new_capital_cost_cap_jpy": 500000, "one_in_one_out": true, "purpose": "real-money research option; not assumed to have superior expected return", "existing_overweight_treatment": "freeze_new_buys_do_not_force_sell_only_for_cap"},
-    "tactical_cash": {"target_min": 0.05, "target_max": 0.10},
-    "household_defensive_cash": {"minimum_jpy": 500000, "investable": false, "excluded_from_tactical_cash": true}
+    "core": {
+      "description": "long-term index and diversified core assets"
+    },
+    "satellite_core": {},
+    "lifestyle_benefit": {
+      "benefit_value_method": "face_value_times_actual_utilization_rate"
+    },
+    "exploration": {
+      "purpose": "optional research; no fixed allocation or investment premium"
+    },
+    "tactical_cash": {},
+    "household_defensive_cash": {
+      "minimum_jpy": 500000,
+      "investable": false,
+      "excluded_from_tactical_cash": true
+    }
   },
   "portfolio_rules": {
     "holding_count_target_is_hard_constraint": false,
-    "reference_holding_count_min": 16,
-    "reference_holding_count_max": 20,
     "forced_reduction_to_count_target": false,
-    "satellite_core_one_in_one_out": false,
-    "sell_rule": "sell or switch only when tax-adjusted expected benefit of replacement exceeds expected benefit of holding plus transaction friction",
+    "sell_rule": "evaluate holding, selling to cash and switching independently; compare tax-adjusted expected return, risk and costs",
     "sector_specific_scoring_required": true,
     "risk_contribution_required": true,
     "factor_concentration_required": true,
-    "tail_correlation_stress_required": true
+    "tail_correlation_stress_required": true,
+    "buy_and_sell_independent": true,
+    "fixed_allocation_or_position_limit": false
   },
   "tax_adjusted_filter": {
     "enabled": true,
@@ -39,7 +46,10 @@
   },
   "return_model": {
     "expected_return_definition_required": true,
-    "allowed_definitions": ["arithmetic_expected_return", "geometric_cagr"],
+    "allowed_definitions": [
+      "arithmetic_expected_return",
+      "geometric_cagr"
+    ],
     "volatility_drag_adjustment": "apply_only_when_definition_and_return_process_make_it_valid; never double-adjust CAGR",
     "exploration_expected_return_premium_assumed": false
   },
@@ -49,8 +59,16 @@
     "vehicle_purchase_financing_is_scenario_dependent": true
   },
   "decision_log_fields": [
-    "sleeve", "account_type", "tax_adjusted_switch_benefit", "expected_return_definition",
-    "risk_contribution", "factor_exposures", "sector_model", "investment_thesis_status",
-    "exploration_cost_basis", "exploration_cap_status", "benefit_utilization_rate"
+    "sleeve",
+    "account_type",
+    "tax_adjusted_switch_benefit",
+    "expected_return_definition",
+    "risk_contribution",
+    "factor_exposures",
+    "sector_model",
+    "investment_thesis_status",
+    "exploration_cost_basis",
+    "exploration_cap_status",
+    "benefit_utilization_rate"
   ]
 }

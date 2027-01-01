@@ -48,6 +48,19 @@ def collection_session(now):
     return None
 
 
+def latest_completed_session(now):
+    """Last session eligible for a closed-price observation, including holidays."""
+    if now.tzinfo is None:
+        raise ValueError("collection clock must be timezone-aware")
+    local = now.astimezone(JST)
+    day = local.date()
+    if local.time() < COLLECT_FROM:
+        day -= dt.timedelta(days=1)
+    while not is_jpx_session(day):
+        day -= dt.timedelta(days=1)
+    return day
+
+
 def number(x, positive=False):
     return (isinstance(x, (int, float)) and not isinstance(x, bool)
             and math.isfinite(x) and (x > 0 if positive else x >= 0))
@@ -289,10 +302,21 @@ def retain_same_day(rows, previous, day):
 
 
 def snapshot(codes, rows, benchmarks, day, started, previous=None, actions=()):
-    rows = retain_same_day(rows, previous or {}, day)
+    previous = previous or {}
+    rows = retain_same_day(rows, previous, day)
+    # A failed retry must not discard benchmark evidence from the same session.
+    benchmarks = dict(benchmarks)
+    if previous.get("schema_version") == 2 and previous.get("expected_date") == str(day):
+        for key, ticker in BENCHMARKS.items():
+            row = benchmarks.get(key, {})
+            old = previous.get("benchmarks", {}).get(key, {})
+            if not valid_current(row, day, ticker) and valid_current(old, day, ticker):
+                benchmarks[key] = dict(old, retained_from=previous.get("generated_at"),
+                    latest_attempt={k: row.get(k) for k in ("status", "error", "retrieved_at", "attempts")})
     rows = {c: apply_public_actions(r,actions,day) for c,r in rows.items()}
     for code, row in rows.items():
         row["universe_sources"] = codes[code]
+        row.pop("relative_to_topix_etf_proxy_pct_points", None)
         ref = benchmarks.get("topix_etf_proxy", {})
         if valid_current(row, day, code + ".T") and valid_current(ref, day, BENCHMARKS["topix_etf_proxy"]):
             row["relative_to_topix_etf_proxy_pct_points"] = {
@@ -313,6 +337,8 @@ def snapshot(codes, rows, benchmarks, day, started, previous=None, actions=()):
             "missing_codes": missing, "retained_count": sum("retained_from" in r for r in good),
             "early_last_trade_codes": [c for c,r in rows.items() if r.get("last_trade_before_close")],
             "benchmarks": benchmarks,
+            "benchmark_coverage": {key: valid_current(benchmarks.get(key, {}), day, ticker)
+                                   for key, ticker in BENCHMARKS.items()},
             "coverage_scope": "public research universe only; not private PF",
             "credit_status": "not_collected", "ir_status": "not_collected",
             "corporate_action_coverage": "partial_manual_register_and_provider_splits; not comprehensive",
@@ -352,6 +378,7 @@ def main():
     p.add_argument("--check-universe", action="store_true")
     p.add_argument("--audit-session", type=dt.date.fromisoformat)
     p.add_argument("--collection-session", action="store_true")
+    p.add_argument("--audit-latest-completed", action="store_true")
     args = p.parse_args()
     if args.collection_session:
         session = collection_session(dt.datetime.now(JST))
@@ -359,6 +386,11 @@ def main():
         return
     codes = load_codes(args.root)
     actions = load_public_actions(args.root)
+    if args.audit_latest_completed:
+        day = latest_completed_session(dt.datetime.now(JST))
+        print("No collection needed; audited latest completed session", day,
+              audit_coverage(read_previous(args.output), codes, day))
+        return
     if args.audit_session:
         print("Verified price coverage:", audit_coverage(read_previous(args.output), codes, args.audit_session))
         return

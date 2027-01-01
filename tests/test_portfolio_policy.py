@@ -1,7 +1,7 @@
 from src.portfolio_policy import evaluate_policy
 
 
-def test_exploration_cap_freezes_buys_without_forced_sale():
+def test_old_exploration_cap_and_holding_count_do_not_block():
     result = evaluate_policy({
         "household_defensive_cash_jpy": 600000,
         "exploration_new_capital_cost_jpy": 643000,
@@ -12,9 +12,12 @@ def test_exploration_cap_freezes_buys_without_forced_sale():
         "expected_return_definition": "geometric_cagr",
         "holding_count": 28,
     })
-    assert "freeze_new_exploration_buys" in result["blocks"]
-    assert "existing exploration overweight alone does not force a sale" in result["observations"]
-    assert "holding_count_outside_reference_range_no_forced_trade" in result["observations"]
+    assert "freeze_new_exploration_buys" not in result["blocks"]
+    assert result["actionable"] is True
+    assert result["analysis_allowed"] is True
+    assert result["execution_authorized"] is False
+    assert "exploration_ratio_observed" in result["observations"]
+    assert "holding_count_observed_no_fixed_target" in result["observations"]
 
 
 def test_defensive_cash_is_not_tactical_cash():
@@ -30,7 +33,7 @@ def test_defensive_cash_is_not_tactical_cash():
     assert "household_defensive_cash_below_minimum" in result["blocks"]
 
 
-def test_tax_adjusted_sell_requires_account_and_switch_benefit():
+def test_sale_to_cash_does_not_require_replacement_but_tax_requires_account():
     result = evaluate_policy({
         "household_defensive_cash_jpy": 600000,
         "exploration_new_capital_cost_jpy": 100000,
@@ -38,7 +41,9 @@ def test_tax_adjusted_sell_requires_account_and_switch_benefit():
         "expected_return_definition": "geometric_cagr",
     })
     assert "withhold_tax_adjusted_sell_conclusion" in result["blocks"]
-    assert "tax_adjusted_switch_benefit_required" in result["blocks"]
+    assert "tax_adjusted_switch_benefit_required" not in result["blocks"]
+    switch = evaluate_policy({"household_defensive_cash_jpy": 600000, "proposed_switch": True, "account_type": "taxable"})
+    assert "tax_adjusted_switch_benefit_required" in switch["blocks"]
 
 
 def test_prevent_double_volatility_drag():
@@ -49,3 +54,10 @@ def test_prevent_double_volatility_drag():
         "apply_volatility_drag": True,
     })
     assert "prevent_double_volatility_drag_adjustment" in result["blocks"]
+
+
+def test_unknown_reserve_not_zero_and_analysis_continues():
+    result = evaluate_policy({})
+    assert "household_defensive_cash_unverified" in result["warnings"]
+    assert "household_defensive_cash_below_minimum" not in result["blocks"]
+    assert result["analysis_allowed"] and not result["execution_authorized"]
