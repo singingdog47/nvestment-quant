@@ -6,13 +6,13 @@ Generated quality score: **0.675** / actionable=False
 {
   "version": "1.5.3",
   "engine_version": "1.5.3",
-  "generated_at": "2026-12-31T15:19:30+00:00",
-  "generated_at_utc": "2026-12-31T15:19:30+00:00",
+  "generated_at": "2027-01-01T02:45:40+00:00",
+  "generated_at_utc": "2027-01-01T02:45:40+00:00",
   "date_jst": "2027-01-01",
   "data_status": "ok",
   "regime_label": "NEUTRAL",
-  "regime_score": 50.71,
-  "confidence": 1.0,
+  "regime_score": 53.41,
+  "confidence": 0.838,
   "actionable": true,
   "actionability": {
     "minimum_confidence": 0.6,
@@ -23,45 +23,43 @@ Generated quality score: **0.675** / actionable=False
   },
   "overheated_flag": false,
   "stress_flag": false,
-  "thin_liquidity_flag": true,
+  "thin_liquidity_flag": false,
   "treasury_volatility_shock_flag": false,
   "sq_execution_caution_flag": false,
-  "regime_flags": [
-    "THIN_LIQUIDITY"
-  ],
+  "regime_flags": [],
   "components": {
-    "trend": 38.998473481380735,
-    "stress": 85.68499982833862,
+    "trend": 38.61951106423939,
+    "stress": 85.49666613260905,
     "participation": 41.55825299105587,
-    "liquidity": 22.44956741985694,
-    "positioning": 59.14256477969286
+    "liquidity": 45.341426508015196,
+    "positioning": null
   },
   "evidence": {
     "trend_series": 4,
-    "vix": 17.510000228881836,
+    "vix": 17.690000534057617,
     "hy_oas": 3.56,
     "ig_oas": 0.96,
     "treasury_volatility_proxy": 61.237,
     "treasury_volatility_percentile_rank": 0.1905,
-    "treasury_volatility_stress_score": 85.71,
+    "treasury_volatility_stress_score": null,
     "treasury_volatility_as_of_date": "2026-12-30",
-    "treasury_volatility_status": "ok",
+    "treasury_volatility_status": "stale",
     "treasury_volatility_is_ice_move": false,
     "breadth_n": 9493,
     "breadth_status": "ok",
     "breadth_source_as_of_utc": "2026-12-31T15:19:28.877351+00:00",
     "nfci": -0.458,
-    "volume_ratio20_mean": 0.23108918549642352,
+    "volume_ratio20_mean": 0.8033856627003798,
     "positioning_sources": {
       "jpx_raw_healthy": 4,
-      "cftc_normalized_values": 22
+      "cftc_normalized_values": 0
     },
     "component_coverage": {
       "trend": 1.0,
-      "stress": 1.0,
+      "stress": 0.75,
       "participation": 1.0,
       "liquidity": 1.0,
-      "positioning": 1.0
+      "positioning": 0.0
     },
     "critical_context_coverage": {
       "fred_credit_financial_conditions": 1.0,
@@ -69,7 +67,7 @@ Generated quality score: **0.675** / actionable=False
       "expected": 3,
       "multiplier": 1.0
     },
-    "base_weighted_coverage": 1.0,
+    "base_weighted_coverage": 0.838,
     "confidence_method": "weighted subcomponent coverage x critical FRED context multiplier",
     "jpx_official_turnover_date": "2026-12-30",
     "jpx_official_turnover_million_jpy": 6670083.0,
@@ -137,8 +135,8 @@ Generated quality score: **0.675** / actionable=False
   "regime_label": "neutral",
   "absolute_defense_cash_jpy": 500000,
   "cash_target_range": [
-    0.15,
-    0.18
+    0.08,
+    0.12
   ],
   "max_single_stock_weight": 0.05,
   "lifestyle_bucket_max_weight": 0.05,
@@ -150,7 +148,7 @@ Generated quality score: **0.675** / actionable=False
 
 ## Integration health
 {
-  "generated_at": "2026-12-31T15:20:35+00:00",
+  "generated_at": "2027-01-01T02:47:05+00:00",
   "components": {
     "market_regime": {
       "status": "ok",
@@ -161,31 +159,31 @@ Generated quality score: **0.675** / actionable=False
     "v1_3_screening": {
       "status": "ok",
       "path": "data/screening_latest.csv",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_screening_full": {
       "status": "ok",
       "path": "data/screening_full.csv.gz",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_quality": {
       "status": "ok",
       "path": "data/quality_report.json",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "v1_3_daily_report": {
       "status": "ok",
       "path": "data/daily_report.md",
-      "age_hours": 0.02,
+      "age_hours": 0.03,
       "stale_limit_hours": 36
     },
     "fundamentals": {
       "status": "ok",
       "path": "data/fundamentals_latest.csv",
-      "age_hours": 0.0,
+      "age_hours": 0.01,
       "stale_limit_hours": 3600
     }
   },
@@ -195,7 +193,7 @@ Generated quality score: **0.675** / actionable=False
 ## Source health
 - TDnet: not_implemented / records=0 / tier=primary / Authorised TDnet feed not configured; disclosure coverage unverified
 - EDINET: ok / records=2 / tier=primary
-- SEC: ok / records=20 / tier=primary
+- SEC: ok / records=19 / tier=primary
 - CompanyIR: missing / records=0 / tier=primary / official pages checked=0/62; not full disclosure coverage | 
 - NewsRSS: ok / records=57 / tier=secondary
 - yfinance: ok / records=79 / tier=secondary
@@ -272,9 +270,7 @@ No official cross-market earnings-calendar source is connected. Earnings-date al
 
 
 ## Critical / high company events
-- [CRITICAL] 8377 ほくほくフィナンシャルグループ | Mon, 07 Dec 2026 | guidance | ほくほくフィナンシャルグループ（8377）、資金利益の拡大で中間純利益は設立来の最高益 通期業績予想を上方修正 - ログミーFinance | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fel9EaDJnOEtQd09vMHdCV1pKVkZBTmlzZTMtNlY2aVU4TDNMNG1hcEhNRGFqYnRRVlRtNnBVQTVOaU9hWHNZdDVyZktGQlpRRmc?oc=5
 - [CRITICAL] 3635 コーエーテクモホールディングス | Tue, 15 Dec 2026 | financing | コーエーテクモホールディングス[3635]：ストック・オプション（第13回新株予約権）の発行内容確定に関するお知らせ 2026年12月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞 | Google News RSS (secondary) | status=unverified | https://news.google.com/rss/articles/CBMiakFVX3lxTFBLR09scUdJdVhzazl5UVFWbW9uVzdrMVNPQy1qNFlINjFwOFltOXdQNnhla2VwYXJhaUt3NjQwMl9pUkJjRGExLWVMd3dxeWZFSUVvVlhGUS1xVVAxRWxyMXRrZHIyUVJybGc?oc=5
-- [HIGH] CNQ Canadian Natural Resources Limited Common Stock | 2026-11-16 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1017413/000101741326000054/a11162026advantageacqcover.htm
 - [HIGH] CMBT CMB.TECH NV Ordinary Shares | 2026-11-17 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1604481/000091957426008175/p15156436_6-k.htm
 - [HIGH] TRMD TORM plc - Class A Common Stock | 2026-11-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_6-k.htm
 - [HIGH] SBLK Star Bulk Carriers Corp. - Common Shares | 2026-11-18 | filing | SEC 6-K filing | SEC EDGAR (primary) | status=ok | https://www.sec.gov/Archives/edgar/data/1386716/000095015726001277/form6-k.htm
